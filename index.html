@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Pamir English</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./assets/icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./assets/icons/icon-192.png" />
+  <meta name="theme-color" content="#4ADE80" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <style>
+    :root {
+      --bg: #FFFBF2;
+      --surface: #FFFFFF;
+      --text: #334155;
+      --muted: #64748B;
+      --green: #22C55E;
+      --green-dark: #16A34A;
+      --blue: #3B82F6;
+      --amber: #F59E0B;
+      --border: #E2E8F0;
+      --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 4px 10px -6px rgba(15, 23, 42, 0.04);
+    }
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Nunito", sans-serif;
+      overflow: hidden;
+      touch-action: manipulation;
+    }
+    #app {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding: env(safe-area-inset-top, 12px) env(safe-area-inset-right, 18px) env(safe-area-inset-bottom, 14px) env(safe-area-inset-left, 18px);
+    }
+    .screen {
+      display: none;
+      width: 100%;
+      height: 100%;
+      flex-direction: column;
+    }
+    .screen.active {
+      display: flex;
+    }
+
+    /* TOP BAR */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      flex-shrink: 0;
+      padding: 0 4px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #1E293B;
+    }
+    .brand img {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+    }
+    .timer-pill {
+      background: #FEF3C7;
+      color: #92400E;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      display: none;
+    }
+    .timer-pill.visible {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* PARENT LONG-PRESS LOCK */
+    .lock-btn {
+      position: relative;
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      border: 2px solid var(--border);
+      background: #FFFFFF;
+      font-size: 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .lock-progress {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      height: 100%;
+      width: 0%;
+      background: rgba(34, 197, 94, 0.25);
+      pointer-events: none;
+    }
+
+    /* LEVEL GRID */
+    .level-grid-wrap {
+      flex: 1;
+      overflow-y: auto;
+      padding: 8px 4px 16px;
+    }
+    .level-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 16px;
+    }
+    .level-card {
+      background: var(--surface);
+      border-radius: 24px;
+      padding: 14px 12px;
+      border: 3px solid transparent;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.14s ease;
+    }
+    .level-card:active {
+      transform: scale(0.96);
+    }
+    .level-icon-box {
+      width: 96px;
+      height: 96px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 8px;
+      overflow: hidden;
+    }
+    .level-icon-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .level-num {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .level-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #1E293B;
+      margin-top: 2px;
+    }
+    .level-stars {
+      margin-top: 6px;
+      font-size: 0.95rem;
+      min-height: 20px;
+    }
+
+    /* GAME SCREEN */
+    .game-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 82px;
+      flex-shrink: 0;
+    }
+    .home-btn {
+      width: 56px;
+      height: 56px;
+      border-radius: 18px;
+      border: 2px solid var(--border);
+      background: #FFFFFF;
+      font-size: 1.55rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+    }
+    .play-btn {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      border: none;
+      background: linear-gradient(180deg, #4ADE80 0%, #22C55E 100%);
+      color: #FFFFFF;
+      font-size: 2.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 10px 22px rgba(34, 197, 94, 0.35);
+      transition: transform 0.14s ease;
+    }
+    .play-btn:active {
+      transform: scale(0.93);
+    }
+    .play-btn.pulse {
+      animation: gentlePulse 1.3s infinite ease-in-out;
+    }
+    @keyframes gentlePulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.07); }
+    }
+    .dots-bar {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      min-width: 56px;
+      justify-content: flex-end;
+    }
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #E2E8F0;
+    }
+    .dot.done {
+      background: var(--green);
+    }
+    .dot.current {
+      background: var(--amber);
+      transform: scale(1.2);
+    }
+
+    /* 3 CARDS AREA */
+    .cards-stage {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      padding: 8px 12px;
+      min-height: 0;
+    }
+    .flashcard {
+      flex: 1;
+      max-width: 340px;
+      height: 100%;
+      max-height: 390px;
+      background: #FFFFFF;
+      border-radius: 28px;
+      border: 6px solid transparent;
+      box-shadow: var(--shadow);
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+      overflow: hidden;
+    }
+    .flashcard img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      pointer-events: none;
+    }
+    .flashcard.correct {
+      border-color: var(--green);
+      transform: scale(1.05);
+      box-shadow: 0 18px 34px rgba(34, 197, 94, 0.28);
+    }
+
+    /* BOTTOM CENTER NEXT BUTTON */
+    .game-bottom {
+      height: 86px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .next-btn {
+      display: none;
+      width: 136px;
+      height: 70px;
+      border-radius: 999px;
+      border: none;
+      background: linear-gradient(180deg, #4ADE80 0%, #16A34A 100%);
+      color: #FFFFFF;
+      font-size: 2.3rem;
+      font-weight: 900;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 12px 24px rgba(22, 163, 74, 0.35);
+      animation: popIn 0.22s ease-out;
+    }
+    .next-btn.visible {
+      display: flex;
+    }
+    .next-btn:active {
+      transform: scale(0.94);
+    }
+    @keyframes popIn {
+      0% { transform: scale(0.75); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    /* SLEEP SCREEN */
+    #sleep-screen {
+      background: #0F172A;
+      color: #F8FAFC;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 32px;
+    }
+    .sleep-moon {
+      font-size: 5rem;
+      margin-bottom: 16px;
+    }
+    .sleep-title {
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .sleep-sub {
+      font-size: 1.15rem;
+      color: #94A3B8;
+      margin-bottom: 28px;
+    }
+
+    /* PARENT MODAL */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      z-index: 100;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open {
+      display: flex;
+    }
+    .modal {
+      background: #FFFFFF;
+      width: 100%;
+      max-width: 760px;
+      max-height: 90vh;
+      border-radius: 24px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+    }
+    .modal-header {
+      padding: 16px 22px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .modal-header h2 {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      padding: 10px 22px;
+      background: #F8FAFC;
+      border-bottom: 1px solid var(--border);
+    }
+    .tab-btn {
+      padding: 8px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: #1E293B;
+      color: #FFFFFF;
+      border-color: #1E293B;
+    }
+    .modal-body {
+      padding: 18px 22px;
+      overflow-y: auto;
+      flex: 1;
+    }
+    .tab-pane {
+      display: none;
+    }
+    .tab-pane.active {
+      display: block;
+    }
+    .setting-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid #F1F5F9;
+      gap: 12px;
+    }
+    .btn {
+      padding: 10px 16px;
+      border-radius: 12px;
+      border: none;
+      font-weight: 700;
+      cursor: pointer;
+      background: #E2E8F0;
+      color: #1E293B;
+    }
+    .btn-primary {
+      background: var(--green);
+      color: #FFFFFF;
+    }
+    .btn-danger {
+      background: #EF4444;
+      color: #FFFFFF;
+    }
+    input[type="text"], select {
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid #CBD5E1;
+      font-size: 0.95rem;
+    }
+    .rec-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      background: #F8FAFC;
+      border-radius: 12px;
+      margin-bottom: 8px;
+    }
+    .card-slot-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .card-slot {
+      border: 2px dashed #CBD5E1;
+      border-radius: 16px;
+      padding: 12px;
+      text-align: center;
+      background: #F8FAFC;
+    }
+    .card-slot img {
+      width: 84px;
+      height: 84px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto 8px;
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <!-- HOME SCREEN -->
+    <section id="home-screen" class="screen active">
+      <header class="topbar">
+        <div class="brand">
+          <img src="./assets/icons/icon-192.png" alt="Pamir English" />
+          <span>Pamir English</span>
+        </div>
+        <div id="timer-badge" class="timer-pill">⏱ <span id="timer-text">15:00</span></div>
+        <button id="lock-btn" class="lock-btn" title="Ebeveyn Paneli (2.5 sn basılı tutun)">
+          <div id="lock-progress" class="lock-progress"></div>
+          <span>🔒</span>
+        </button>
+      </header>
+      <div class="level-grid-wrap">
+        <div id="level-grid" class="level-grid"></div>
+      </div>
+    </section>
+
+    <!-- GAME SCREEN -->
+    <section id="game-screen" class="screen">
+      <header class="game-top">
+        <button id="home-btn" class="home-btn" aria-label="Home">🏠</button>
+        <button id="play-btn" class="play-btn" aria-label="Play Sound">🔊</button>
+        <div id="dots-bar" class="dots-bar"></div>
+      </header>
+      <main id="cards-stage" class="cards-stage"></main>
+      <footer class="game-bottom">
+        <button id="next-btn" class="next-btn" aria-label="Next">➔</button>
+      </footer>
+    </section>
+
+    <!-- SLEEP CLOSURE SCREEN -->
+    <section id="sleep-screen" class="screen">
+      <div class="sleep-moon">🌙🧸</div>
+      <div class="sleep-title">Clean up time! Bye-bye Pamir!</div>
+      <div class="sleep-sub">See you tomorrow! Oyun saati tamamlandı.</div>
+      <button id="wake-lock-btn" class="lock-btn" style="background:#1E293B;border-color:#334155;color:#F8FAFC;">
+        <div id="wake-progress" class="lock-progress"></div>
+        <span>🔒</span>
+      </button>
+    </section>
+  </div>
+
+  <!-- PARENT PANEL MODAL -->
+  <div id="parent-modal" class="modal-backdrop">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>Ebeveyn Kontrolü & Stüdyo</h2>
+        <button id="close-modal-btn" class="btn">Kapat ✕</button>
+      </div>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="tab-settings">Ayarlar & Süre</button>
+        <button class="tab-btn" data-tab="tab-voice">Ses Kaydı</button>
+        <button class="tab-btn" data-tab="tab-editor">Bölüm Editörü</button>
+      </div>
+      <div class="modal-body">
+        <!-- TAB 1: SETTINGS -->
+        <div id="tab-settings" class="tab-pane active">
+          <div class="setting-row">
+            <div>
+              <strong>Ekran Süresi Limiti</strong><br/>
+              <small style="color:var(--muted)">Süre bitince sakin uyku ekranına geçer</small>
+            </div>
+            <div style="display:flex;gap:8px;align-items:center;">
+              <select id="time-limit-select">
+                <option value="0">Sınırsız</option>
+                <option value="5">5 Dakika</option>
+                <option value="10">10 Dakika</option>
+                <option value="15" selected>15 Dakika</option>
+                <option value="20">20 Dakika</option>
+              </select>
+              <button id="start-timer-btn" class="btn btn-primary">Başlat</button>
+              <button id="test-sleep-btn" class="btn">Uyku Ekranını Test Et</button>
+            </div>
+          </div>
+          <div class="setting-row">
+            <div>
+              <strong>Sesli Dönütler ("Good job!", "High five!")</strong><br/>
+              <small style="color:var(--muted)">Doğru karttan sonra kısa İngilizce övgü çalar</small>
+            </div>
+            <input id="praise-toggle" type="checkbox" checked style="width:22px;height:22px;" />
+          </div>
+          <div class="setting-row">
+            <div>
+              <strong>Otomatik Hatırlatma (7 sn)</strong><br/>
+              <small style="color:var(--muted)">7 saniye dokunulmazsa soruyu nazikçe tekrar okur</small>
+            </div>
+            <input id="autorepeat-toggle" type="checkbox" checked style="width:22px;height:22px;" />
+          </div>
+          <div class="setting-row">
+            <div>
+              <strong>Konuşma Hızı</strong><br/>
+              <small style="color:var(--muted)">Tarayıcı sesi kullanılıyorsa okuma hızı</small>
+            </div>
+            <select id="rate-select">
+              <option value="0.75">Çok Yavaş (0.75x)</option>
+              <option value="0.85" selected>3 Yaş İdeal (0.85x)</option>
+              <option value="1.0">Normal (1.0x)</option>
+            </select>
+          </div>
+          <div class="setting-row" style="border-bottom:none;">
+            <div>
+              <strong>İlerleme Yıldızlarını Sıfırla</strong>
+            </div>
+            <button id="reset-stars-btn" class="btn btn-danger">Sıfırla</button>
+          </div>
+        </div>
+
+        <!-- TAB 2: VOICE STUDIO -->
+        <div id="tab-voice" class="tab-pane">
+          <p style="margin-top:0;color:var(--muted);font-size:0.92rem;">
+            Mikrofona basılı tutup kendi sesinizle kayıt yapabilirsiniz. Kayıtlı sesler otomatik olarak yapay zekâ sesinin yerine geçer.
+          </p>
+          <div style="margin-bottom:12px;">
+            <select id="voice-level-select" style="width:100%;"></select>
+          </div>
+          <div id="voice-list"></div>
+        </div>
+
+        <!-- TAB 3: LEVEL EDITOR -->
+        <div id="tab-editor" class="tab-pane">
+          <p style="margin-top:0;color:var(--muted);font-size:0.92rem;">
+            Kreşte o hafta işlenen kelimeleri veya Pamir'in kendi oyuncak fotoğraflarını ekleyerek özel 3 kartlı bölüm oluşturun.
+          </p>
+          <div style="display:flex;gap:8px;margin-bottom:12px;">
+            <input id="custom-lvl-title" type="text" placeholder="Bölüm Adı (Örn: Pamir's Toys)" style="flex:1;" />
+            <input id="custom-q-prompt" type="text" placeholder="Soru Cümlesi (Örn: Yellow digger)" style="flex:1;" />
+          </div>
+          <div class="card-slot-grid">
+            <div class="card-slot">
+              <img id="preview-0" src="./assets/cards/digger.png" alt="Card 1" />
+              <input type="file" accept="image/*" onchange="handleSlotUpload(0, event)" style="width:100%;font-size:0.8rem;" />
+              <label style="display:block;margin-top:6px;font-weight:700;"><input type="radio" name="correct-slot" value="0" checked /> Doğru Cevap</label>
+            </div>
+            <div class="card-slot">
+              <img id="preview-1" src="./assets/cards/car.png" alt="Card 2" />
+              <input type="file" accept="image/*" onchange="handleSlotUpload(1, event)" style="width:100%;font-size:0.8rem;" />
+              <label style="display:block;margin-top:6px;font-weight:700;"><input type="radio" name="correct-slot" value="1" /> Doğru Cevap</label>
+            </div>
+            <div class="card-slot">
+              <img id="preview-2" src="./assets/cards/ball.png" alt="Card 3" />
+              <input type="file" accept="image/*" onchange="handleSlotUpload(2, event)" style="width:100%;font-size:0.8rem;" />
+              <label style="display:block;margin-top:6px;font-weight:700;"><input type="radio" name="correct-slot" value="2" /> Doğru Cevap</label>
+            </div>
+          </div>
+          <div style="margin-top:14px;display:flex;justify-content:flex-end;gap:8px;">
+            <button id="save-custom-btn" class="btn btn-primary">Özel Bölümü Kaydet</button>
+          </div>
+          <div id="custom-levels-list" style="margin-top:16px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./levels.js"></script>
+  <script>
+    // --- SERVICE WORKER REGISTRATION ---
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+
+    // --- INDEXEDDB FOR VOICE RECORDINGS ---
+    const DB_NAME = 'pamir_english_db';
+    const STORE_NAME = 'recordings';
+    function openDB() {
+      return new Promise((resolve, reject) => {
+        const req = indexedDB.open(DB_NAME, 1);
+        req.onupgradeneeded = () => req.result.createObjectStore(STORE_NAME);
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
+    async function saveRecording(key, blob) {
+      const db = await openDB();
+      return new Promise((res, rej) => {
+        const tx = db.transaction(STORE_NAME, 'readwrite');
+        tx.objectStore(STORE_NAME).put(blob, key);
+        tx.oncomplete = () => res();
+        tx.onerror = () => rej(tx.error);
+      });
+    }
+    async function getRecording(key) {
+      const db = await openDB();
+      return new Promise((res) => {
+        const tx = db.transaction(STORE_NAME, 'readonly');
+        const req = tx.objectStore(STORE_NAME).get(key);
+        req.onsuccess = () => res(req.result || null);
+        req.onerror = () => res(null);
+      });
+    }
+    async function deleteRecording(key) {
+      const db = await openDB();
+      return new Promise((res) => {
+        const tx = db.transaction(STORE_NAME, 'readwrite');
+        tx.objectStore(STORE_NAME).delete(key);
+        tx.oncomplete = () => res();
+      });
+    }
+
+    // --- STATE ---
+    let customLevels = JSON.parse(localStorage.getItem('pamir_custom_levels') || '[]');
+    let stars = JSON.parse(localStorage.getItem('pamir_stars') || '{}');
+    let settings = Object.assign({
+      praise: true,
+      autoRepeat: true,
+      rate: 0.85,
+      timeLimitMin: 15
+    }, JSON.parse(localStorage.getItem('pamir_settings') || '{}'));
+
+    let currentLevel = null;
+    let qIndex = 0;
+    let questionSolved = false;
+    let repeatTimer = null;
+    let sessionEndTimestamp = null;
+    let countdownInterval = null;
+    let currentAudioObj = null;
+
+    function allLevels() {
+      return [...window.DEFAULT_LEVELS, ...customLevels];
+    }
+
+    // --- WEB AUDIO CRYSTAL TRINK CHIME ---
+    let audioCtx = null;
+    function playTrink() {
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const now = audioCtx.currentTime;
+        [1046.5, 1318.5, 1568.0].forEach((freq, idx) => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, now + idx * 0.07);
+          gain.gain.setValueAtTime(0.001, now + idx * 0.07);
+          gain.gain.exponentialRampToValueAtTime(0.22, now + idx * 0.07 + 0.02);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.07 + 0.55);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now + idx * 0.07);
+          osc.stop(now + idx * 0.07 + 0.6);
+        });
+      } catch (e) {}
+    }
+
+    // --- SPEECH & AUDIO PLAYER (Priority: Parent DB -> local MP3 -> Web Speech API) ---
+    async function speakPhrase(text, audioKey) {
+      if (currentAudioObj) {
+        currentAudioObj.pause();
+        currentAudioObj = null;
+      }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+
+      // 1. Check parent recording in IndexedDB
+      if (audioKey) {
+        const blob = await getRecording(audioKey);
+        if (blob) {
+          const url = URL.createObjectURL(blob);
+          const audio = new Audio(url);
+          currentAudioObj = audio;
+          audio.play().catch(() => {});
+          return;
+        }
+      }
+
+      // 2. Try local studio MP3 in assets/audio/<audioKey>.mp3
+      if (audioKey) {
+        const playedMp3 = await new Promise((resolve) => {
+          const audio = new Audio(`./assets/audio/${audioKey}.mp3`);
+          currentAudioObj = audio;
+          audio.oncanplaythrough = () => {
+            audio.play().then(() => resolve(true)).catch(() => resolve(false));
+          };
+          audio.onerror = () => resolve(false);
+        });
+        if (playedMp3) return;
+      }
+
+      // 3. Fallback to browser Web Speech API
+      if ('speechSynthesis' in window) {
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = 'en-US';
+        utter.rate = parseFloat(settings.rate) || 0.85;
+        utter.pitch = 1.08;
+        const voices = window.speechSynthesis.getVoices();
+        const preferred = voices.find(v => v.lang.startsWith('en') && (v.name.includes('Jenny') || v.name.includes('Aria') || v.name.includes('Samantha') || v.name.includes('Google US English')));
+        if (preferred) utter.voice = preferred;
+        window.speechSynthesis.speak(utter);
+      }
+    }
+
+    // --- RENDER HOME GRID ---
+    function renderHome() {
+      const grid = document.getElementById('level-grid');
+      grid.innerHTML = '';
+      allLevels().forEach((lvl, idx) => {
+        const card = document.createElement('div');
+        card.className = 'level-card';
+        const starCount = stars[lvl.id] || 0;
+        card.innerHTML = `
+          <div class="level-icon-box" style="background:${lvl.color || '#E0F2FE'}">
+            <img src="${lvl.icon}" alt="${lvl.title}" />
+          </div>
+          <div class="level-num">Bölüm ${idx + 1}</div>
+          <div class="level-title">${lvl.title}</div>
+          <div class="level-stars">${starCount > 0 ? '⭐'.repeat(Math.min(starCount, 3)) : ''}</div>
+        `;
+        card.onclick = () => startLevel(lvl);
+        grid.appendChild(card);
+      });
+    }
+
+    function showScreen(id) {
+      document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+
+    // --- GAMEPLAY ---
+    function startLevel(lvl) {
+      currentLevel = lvl;
+      qIndex = 0;
+      showScreen('game-screen');
+      renderQuestion();
+    }
+
+    function getCardImageSrc(cardId) {
+      if (cardId.startsWith('data:') || cardId.startsWith('http') || cardId.startsWith('./')) {
+        return cardId;
+      }
+      return `./assets/cards/${cardId}.png`;
+    }
+
+    function renderQuestion() {
+      clearTimeout(repeatTimer);
+      questionSolved = false;
+      const nextBtn = document.getElementById('next-btn');
+      nextBtn.classList.remove('visible');
+
+      const q = currentLevel.questions[qIndex];
+      const dots = document.getElementById('dots-bar');
+      dots.innerHTML = currentLevel.questions.map((_, i) => {
+        const cls = i < qIndex ? 'dot done' : (i === qIndex ? 'dot current' : 'dot');
+        return `<span class="${cls}"></span>`;
+      }).join('');
+
+      const stage = document.getElementById('cards-stage');
+      stage.innerHTML = '';
+      q.cards.forEach((cid) => {
+        const el = document.createElement('div');
+        el.className = 'flashcard';
+        el.innerHTML = `<img src="${getCardImageSrc(cid)}" alt="" />`;
+        el.onclick = () => handleCardTap(cid, el);
+        stage.appendChild(el);
+      });
+
+      triggerPromptAudio();
+    }
+
+    function triggerPromptAudio() {
+      clearTimeout(repeatTimer);
+      if (!currentLevel) return;
+      const q = currentLevel.questions[qIndex];
+      const playBtn = document.getElementById('play-btn');
+      playBtn.classList.add('pulse');
+      setTimeout(() => playBtn.classList.remove('pulse'), 1400);
+      speakPhrase(q.prompt, q.audioKey);
+
+      if (settings.autoRepeat && !questionSolved) {
+        repeatTimer = setTimeout(() => {
+          if (!questionSolved && document.getElementById('game-screen').classList.contains('active')) {
+            triggerPromptAudio();
+          }
+        }, 7000);
+      }
+    }
+
+    function handleCardTap(cid, el) {
+      if (questionSolved) return;
+      const q = currentLevel.questions[qIndex];
+      // Errorless learning: wrong card gives zero reaction
+      if (cid !== q.answer) return;
+
+      questionSolved = true;
+      clearTimeout(repeatTimer);
+      el.classList.add('correct');
+      playTrink();
+
+      if (settings.praise) {
+        const praises = [
+          { text: 'Good job!', key: 'praise_1' },
+          { text: 'Yes! You found it!', key: 'praise_2' },
+          { text: 'Great! High five!', key: 'praise_3' },
+          { text: 'Wonderful!', key: 'praise_4' }
+        ];
+        const pick = praises[Math.floor(Math.random() * praises.length)];
+        setTimeout(() => speakPhrase(pick.text, pick.key), 320);
+      }
+
+      document.getElementById('next-btn').classList.add('visible');
+    }
+
+    document.getElementById('play-btn').onclick = () => triggerPromptAudio();
+    document.getElementById('home-btn').onclick = () => {
+      clearTimeout(repeatTimer);
+      currentLevel = null;
+      renderHome();
+      showScreen('home-screen');
+    };
+    document.getElementById('next-btn').onclick = () => {
+      if (qIndex + 1 < currentLevel.questions.length) {
+        qIndex++;
+        renderQuestion();
+      } else {
+        stars[currentLevel.id] = Math.min(3, (stars[currentLevel.id] || 0) + 1);
+        localStorage.setItem('pamir_stars', JSON.stringify(stars));
+        currentLevel = null;
+        renderHome();
+        showScreen('home-screen');
+      }
+    };
+
+    // --- LONG PRESS PARENT LOCK (2.5s) ---
+    function bindLongPressLock(btnId, barId, onUnlock) {
+      const btn = document.getElementById(btnId);
+      const bar = document.getElementById(barId);
+      let holdTimer = null;
+      let animFrame = null;
+      let startTime = 0;
+      const DURATION = 2500;
+
+      const cancel = () => {
+        clearTimeout(holdTimer);
+        cancelAnimationFrame(animFrame);
+        bar.style.width = '0%';
+      };
+      const tick = () => {
+        const pct = Math.min(100, ((Date.now() - startTime) / DURATION) * 100);
+        bar.style.width = pct + '%';
+        if (pct < 100) animFrame = requestAnimationFrame(tick);
+      };
+      const start = (e) => {
+        e.preventDefault();
+        startTime = Date.now();
+        tick();
+        holdTimer = setTimeout(() => {
+          cancel();
+          onUnlock();
+        }, DURATION);
+      };
+
+      btn.addEventListener('pointerdown', start);
+      btn.addEventListener('pointerup', cancel);
+      btn.addEventListener('pointerleave', cancel);
+      btn.addEventListener('pointercancel', cancel);
+    }
+
+    bindLongPressLock('lock-btn', 'lock-progress', openParentModal);
+    bindLongPressLock('wake-lock-btn', 'wake-progress', () => {
+      sessionEndTimestamp = null;
+      clearInterval(countdownInterval);
+      document.getElementById('timer-badge').classList.remove('visible');
+      showScreen('home-screen');
+    });
+
+    // --- SCREEN TIME & SLEEP CLOSURE ---
+    function triggerSleepScreen() {
+      clearTimeout(repeatTimer);
+      clearInterval(countdownInterval);
+      document.getElementById('parent-modal').classList.remove('open');
+      showScreen('sleep-screen');
+      speakPhrase('Clean up time! Bye-bye Pamir! See you tomorrow!', 'sleep_msg');
+    }
+
+    function startSessionTimer(minutes) {
+      clearInterval(countdownInterval);
+      const badge = document.getElementById('timer-badge');
+      const txt = document.getElementById('timer-text');
+      if (!minutes || minutes <= 0) {
+        sessionEndTimestamp = null;
+        badge.classList.remove('visible');
+        return;
+      }
+      sessionEndTimestamp = Date.now() + minutes * 60 * 1000;
+      badge.classList.add('visible');
+      const update = () => {
+        const rem = Math.max(0, sessionEndTimestamp - Date.now());
+        const m = Math.floor(rem / 60000);
+        const s = Math.floor((rem % 60000) / 1000);
+        txt.textContent = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+        if (rem <= 0) triggerSleepScreen();
+      };
+      update();
+      countdownInterval = setInterval(update, 1000);
+    }
+
+    // --- PARENT MODAL LOGIC ---
+    function openParentModal() {
+      document.getElementById('praise-toggle').checked = settings.praise;
+      document.getElementById('autorepeat-toggle').checked = settings.autoRepeat;
+      document.getElementById('rate-select').value = String(settings.rate);
+      document.getElementById('time-limit-select').value = String(settings.timeLimitMin);
+      populateVoiceStudio();
+      renderCustomLevelsList();
+      document.getElementById('parent-modal').classList.add('open');
+    }
+
+    document.getElementById('close-modal-btn').onclick = () => {
+      settings.praise = document.getElementById('praise-toggle').checked;
+      settings.autoRepeat = document.getElementById('autorepeat-toggle').checked;
+      settings.rate = parseFloat(document.getElementById('rate-select').value);
+      localStorage.setItem('pamir_settings', JSON.stringify(settings));
+      document.getElementById('parent-modal').classList.remove('open');
+    };
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      };
+    });
+
+    document.getElementById('start-timer-btn').onclick = () => {
+      const mins = parseInt(document.getElementById('time-limit-select').value, 10);
+      settings.timeLimitMin = mins;
+      localStorage.setItem('pamir_settings', JSON.stringify(settings));
+      startSessionTimer(mins);
+      document.getElementById('parent-modal').classList.remove('open');
+    };
+
+    document.getElementById('test-sleep-btn').onclick = () => triggerSleepScreen();
+    document.getElementById('reset-stars-btn').onclick = () => {
+      stars = {};
+      localStorage.setItem('pamir_stars', '{}');
+      renderHome();
+    };
+
+    // --- VOICE RECORDER STUDIO ---
+    let mediaRecorder = null;
+    let recChunks = [];
+
+    function populateVoiceStudio() {
+      const sel = document.getElementById('voice-level-select');
+      sel.innerHTML = allLevels().map(l => `<option value="${l.id}">${l.title} (${l.tr || ''})</option>`).join('');
+      sel.onchange = renderVoiceList;
+      renderVoiceList();
+    }
+
+    async function renderVoiceList() {
+      const lvlId = document.getElementById('voice-level-select').value;
+      const lvl = allLevels().find(l => l.id === lvlId);
+      const list = document.getElementById('voice-list');
+      list.innerHTML = '';
+      if (!lvl) return;
+
+      const items = [
+        ...lvl.questions.map(q => ({ key: q.audioKey, label: q.prompt })),
+        { key: 'praise_1', label: 'Kutlama: Good job!' },
+        { key: 'sleep_msg', label: 'Uyku Kapanışı: Clean up time!' }
+      ];
+
+      for (const item of items) {
+        const existing = await getRecording(item.key);
+        const row = document.createElement('div');
+        row.className = 'rec-item';
+        row.innerHTML = `
+          <div><strong>${item.label}</strong> ${existing ? '<span style="color:var(--green-dark);font-size:0.82rem;">(Kayıtlı ✓)</span>' : ''}</div>
+          <div style="display:flex;gap:6px;">
+            <button class="btn play-rec">▶ Dinle</button>
+            <button class="btn btn-primary hold-rec">🎙 Basılı Tut</button>
+            ${existing ? '<button class="btn btn-danger del-rec">Sil</button>' : ''}
+          </div>
+        `;
+        row.querySelector('.play-rec').onclick = () => speakPhrase(item.label, item.key);
+        if (existing) {
+          row.querySelector('.del-rec').onclick = async () => {
+            await deleteRecording(item.key);
+            renderVoiceList();
+          };
+        }
+        const holdBtn = row.querySelector('.hold-rec');
+        holdBtn.onpointerdown = async (e) => {
+          e.preventDefault();
+          try {
+            const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+            recChunks = [];
+            mediaRecorder = new MediaRecorder(stream);
+            mediaRecorder.ondataavailable = ev => recChunks.push(ev.data);
+            mediaRecorder.onstop = async () => {
+              const blob = new Blob(recChunks, { type: 'audio/webm' });
+              await saveRecording(item.key, blob);
+              stream.getTracks().forEach(t => t.stop());
+              renderVoiceList();
+            };
+            mediaRecorder.start();
+            holdBtn.textContent = '🔴 Kaydediyor...';
+          } catch (err) {
+            alert('Mikrofon izni gerekli.');
+          }
+        };
+        holdBtn.onpointerup = () => {
+          if (mediaRecorder && mediaRecorder.state === 'recording') {
+            mediaRecorder.stop();
+          }
+        };
+        list.appendChild(row);
+      }
+    }
+
+    // --- CUSTOM LEVEL EDITOR ---
+    let slotImages = [
+      './assets/cards/digger.png',
+      './assets/cards/car.png',
+      './assets/cards/ball.png'
+    ];
+
+    window.handleSlotUpload = function(idx, event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const img = new Image();
+        img.onload = () => {
+          const canvas = document.createElement('canvas');
+          const maxDim = 420;
+          const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
+          canvas.width = img.width * scale;
+          canvas.height = img.height * scale;
+          canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+          const dataUrl = canvas.toDataURL('image/jpeg', 0.85);
+          slotImages[idx] = dataUrl;
+          document.getElementById(`preview-${idx}`).src = dataUrl;
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    };
+
+    document.getElementById('save-custom-btn').onclick = () => {
+      const title = document.getElementById('custom-lvl-title').value.trim() || 'Özel Bölüm';
+      const prompt = document.getElementById('custom-q-prompt').value.trim() || 'Find it';
+      const ansIdx = parseInt(document.querySelector('input[name="correct-slot"]:checked').value, 10);
+      const qId = 'cq_' + Date.now();
+      const newLvl = {
+        id: 'clvl_' + Date.now(),
+        title,
+        tr: 'Özel',
+        icon: slotImages[ansIdx],
+        color: '#E0E7FF',
+        questions: [{
+          id: qId,
+          prompt,
+          audioKey: qId,
+          cards: [...slotImages],
+          answer: slotImages[ansIdx]
+        }]
+      };
+      customLevels.push(newLvl);
+      localStorage.setItem('pamir_custom_levels', JSON.stringify(customLevels));
+      renderHome();
+      renderCustomLevelsList();
+      document.getElementById('custom-lvl-title').value = '';
+      document.getElementById('custom-q-prompt').value = '';
+    };
+
+    function renderCustomLevelsList() {
+      const wrap = document.getElementById('custom-levels-list');
+      if (!customLevels.length) {
+        wrap.innerHTML = '';
+        return;
+      }
+      wrap.innerHTML = '<h4>Eklenen Özel Bölümler</h4>' + customLevels.map((l, i) => `
+        <div class="rec-item">
+          <span><strong>${l.title}</strong> — ${l.questions[0].prompt}</span>
+          <button class="btn btn-danger" onclick="deleteCustomLevel(${i})">Sil</button>
+        </div>
+      `).join('');
+    }
+
+    window.deleteCustomLevel = function(idx) {
+      customLevels.splice(idx, 1);
+      localStorage.setItem('pamir_custom_levels', JSON.stringify(customLevels));
+      renderHome();
+      renderCustomLevelsList();
+    };
+
+    // Init
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.getVoices();
+      window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+    }
+    renderHome();
+  </script>
+</body>
+</html>
