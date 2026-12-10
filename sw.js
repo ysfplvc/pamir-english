@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pamir-english-v3';
+const CACHE_NAME = 'pamir-english-v4';
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",

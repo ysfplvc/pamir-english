@@ -742,8 +742,8 @@
         }
       }
 
-      // 2. Try local studio MP3 in assets/audio/<audioKey>.mp3
-      if (audioKey) {
+      // 2. Try local studio MP3 in assets/audio/<audioKey>.mp3 (skip for custom cq_ questions)
+      if (audioKey && !audioKey.startsWith('cq_')) {
         const playedMp3 = await new Promise((resolve) => {
           const audio = new Audio(`./assets/audio/${audioKey}.mp3`);
           currentAudioObj = audio;
