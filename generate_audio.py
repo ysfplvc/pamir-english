@@ -1,149 +1,129 @@
 import asyncio
+import json
 import os
+import re
+import sys
+import time
 import edge_tts
 
-os.makedirs("assets/audio", exist_ok=True)
-VOICE = "en-US-AnaNeural"  # Sıcak, çocuk dostu İngilizce öğretmen sesi
+VOICE_FEMALE_UK = "en-GB-LibbyNeural"  # Genel konuşmacı (Kadın - UK)
+VOICE_MALE_UK = "en-GB-RyanNeural"     # Genel konuşmacı (Erkek - UK)
+VOICE_BUDDY = "en-US-AnaNeural"        # Oyun arkadaşı (Çocuk sesi)
+BUDDY_LEVELS = {"lvl_routine_1", "lvl_coplay_1", "lvl_coplay_2"}
+RATE = "-10%"              # 3-4 yaş algısına uygun %10 yavaşlatılmış net okuma
+AUDIO_DIR = "assets/audio"
 
-CLIPS = {
-  "red": "Red!",
-  "blue": "Blue!",
-  "yellow": "Yellow!",
-  "green": "Green!",
-  "cat": "Cat!",
-  "dog": "Dog!",
-  "cow": "Cow!",
-  "sheep": "Sheep!",
-  "horse": "Horse!",
-  "rabbit": "Rabbit!",
-  "lion": "Lion!",
-  "elephant": "Elephant!",
-  "monkey": "Monkey!",
-  "bear": "Bear!",
-  "frog": "Frog!",
-  "fish": "Fish!",
-  "one": "One!",
-  "two": "Two!",
-  "three": "Three!",
-  "four": "Four!",
-  "five": "Five!",
-  "car": "Car!",
-  "bus": "Bus!",
-  "digger": "Digger!",
-  "truck": "Truck!",
-  "train": "Train!",
-  "plane": "Plane!",
-  "fire_truck": "Fire truck!",
-  "boat": "Boat!",
-  "sport_car": "Sport car!",
-  "forklift": "Forklift!",
-  "ambulance": "Ambulance!",
-  "bicycle": "Bicycle!",
-  "motorbike": "Motorbike!",
-  "helicopter": "Helicopter!",
-  "tractor": "Tractor!",
-  "police_car": "Police car!",
-  "cement_mixer": "Cement mixer!",
-  "rocket": "Rocket!",
-  "submarine": "Submarine!",
-  "hot_air_balloon": "Hot air balloon!",
-  "red_car": "Red car!",
-  "yellow_bus": "Yellow bus!",
-  "yellow_digger": "Yellow digger!",
-  "blue_car": "Blue car!",
-  "green_bus": "Green bus!",
-  "blue_digger": "Blue digger!",
-  "red_bus": "Red bus!",
-  "green_digger": "Green digger!",
-  "touch_nose": "Touch your nose!",
-  "touch_eyes": "Touch your eyes!",
-  "head": "Head!",
-  "clap_hands": "Clap your hands!",
-  "feet": "Feet!",
-  "jump": "Jump!",
-  "clap": "Clap!",
-  "sleep": "Sleep!",
-  "apple": "Apple!",
-  "banana": "Banana!",
-  "strawberry": "Strawberry!",
-  "orange": "Orange!",
-  "watermelon": "Watermelon!",
-  "grapes": "Grapes!",
-  "pear": "Pear!",
-  "cherry": "Cherry!",
-  "pineapple": "Pineapple!",
-  "blueberry": "Blueberry!",
-  "milk": "Milk!",
-  "egg": "Egg!",
-  "bread": "Bread!",
-  "cheese": "Cheese!",
-  "carrot": "Carrot!",
-  "tomato": "Tomato!",
-  "cucumber": "Cucumber!",
-  "broccoli": "Broccoli!",
-  "hazelnut": "Hazelnut!",
-  "pasta": "Pasta!",
-  "it_is_sunny": "It is sunny!",
-  "it_is_rainy": "It is rainy!",
-  "rainbow": "Rainbow!",
-  "moon": "Moon!",
-  "star": "Star!",
-  "it_is_snowy": "It is snowy!",
-  "t_shirt": "T-shirt!",
-  "shoes": "Shoes!",
-  "teddy_bear": "Teddy bear!",
-  "ball": "Ball!",
-  "blocks": "Blocks!",
-  "book": "Book!",
-  "happy": "Happy!",
-  "sad": "Sad!",
-  "angry": "Angry!",
-  "sleepy": "Sleepy!",
-  "which_yellow": "Which one is yellow?!",
-  "find_yellow_digger": "Find the yellow digger!",
-  "which_big": "Which one is big?!",
-  "where_rocket": "Where is the rocket?!",
-  "show_happy": "Show me the happy face!",
-  "where_teddy": "Where is the teddy bear?!",
-  "praise_1": "Good job!",
-  "praise_2": "Yes! You found it!",
-  "praise_3": "Great! High five!",
-  "praise_4": "Wonderful!",
-  "sleep_msg": "Clean up time! Bye-bye Pamir! See you tomorrow!",
-  "avocado": "Avocado!",
-  "cloudy": "Cloudy!",
-  "cookie": "Cookie!",
-  "corn": "Corn!",
-  "eyes": "Eyes!",
-  "garbage_truck": "Garbage truck!",
-  "hands": "Hands!",
-  "hat": "Hat!",
-  "lemon": "Lemon!",
-  "mushroom": "Mushroom!",
-  "nose": "Nose!",
-  "peach": "Peach!",
-  "pepper": "Pepper!",
-  "potato": "Potato!",
-  "rainy": "Rainy!",
-  "snowy": "Snowy!",
-  "spoon": "Spoon!",
-  "sunny": "Sunny!",
-  "taxi": "Taxi!",
-  "walnut": "Walnut!",
-  "water": "Water!",
-  "windy": "Windy!",
-  "yellow_car": "Yellow car!",
-  "yogurt": "Yogurt!"
-}
+os.makedirs(AUDIO_DIR, exist_ok=True)
+
+
+def load_levels_from_js(path="levels.js"):
+    with open(path, "r", encoding="utf-8") as f:
+        raw = f.read().strip()
+    # Strip "window.DEFAULT_LEVELS =" prefix and trailing ";"
+    raw = re.sub(r"^window\.DEFAULT_LEVELS\s*=\s*", "", raw)
+    raw = re.sub(r";\s*$", "", raw)
+    return json.loads(raw)
+
+
+def collect_clips(levels):
+    clips = {
+        "praise_1": ("Good job!", VOICE_BUDDY),
+        "praise_2": ("Yes! You found it!", VOICE_BUDDY),
+        "praise_3": ("Great! High five!", VOICE_BUDDY),
+        "praise_4": ("Wonderful!", VOICE_BUDDY),
+        "sleep_msg": ("Clean up time! Bye-bye Pamir! See you tomorrow!", VOICE_BUDDY),
+    }
+    for lvl_idx, lvl in enumerate(levels):
+        is_buddy = lvl.get("id") in BUDDY_LEVELS
+        for q_idx, q in enumerate(lvl.get("questions", [])):
+            voice = VOICE_BUDDY if is_buddy else (VOICE_FEMALE_UK if (lvl_idx + q_idx) % 2 == 0 else VOICE_MALE_UK)
+            if q.get("audioKey") and q.get("prompt"):
+                text = q["prompt"].strip()
+                if not text.endswith(("!", "?", ".")):
+                    text += "!"
+                clips[q["audioKey"]] = (text, voice)
+            if q.get("recastAudioKey") and q.get("recastText"):
+                clips[q["recastAudioKey"]] = (q["recastText"].strip(), voice)
+            for choice_data in (q.get("choiceRecasts") or {}).values():
+                if choice_data.get("audioKey") and choice_data.get("text"):
+                    clips[choice_data["audioKey"]] = (choice_data["text"].strip(), voice)
+    return clips
+
+
+def update_service_worker():
+    assets = [
+        "./",
+        "./index.html",
+        "./levels.js",
+        "./manifest.json",
+    ]
+    for folder in ["assets/icons", "assets/cards", "assets/audio", "assets/sfx"]:
+        if os.path.isdir(folder):
+            for fn in sorted(os.listdir(folder)):
+                if fn.endswith((".png", ".svg", ".jpg", ".webp", ".mp3", ".wav")):
+                    assets.append(f"./{folder}/{fn}")
+
+    cache_ver = f"pamir-english-v2-{int(time.time())}"
+    sw_code = f"""const CACHE_NAME = '{cache_ver}';
+const PRECACHE_ASSETS = {json.dumps(assets, indent=2)};
+
+self.addEventListener('install', (event) => {{
+  event.waitUntil(
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(PRECACHE_ASSETS))
+  );
+  self.skipWaiting();
+}});
+
+self.addEventListener('activate', (event) => {{
+  event.waitUntil(
+    caches.keys().then((keys) =>
+      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+    )
+  );
+  self.clients.claim();
+}});
+
+self.addEventListener('fetch', (event) => {{
+  event.respondWith(
+    caches.match(event.request).then((cached) => {{
+      if (cached) return cached;
+      return fetch(event.request).then((resp) => {{
+        if (resp && resp.status === 200 && event.request.method === 'GET') {{
+          const clone = resp.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+        }}
+        return resp;
+      }}).catch(() => cached);
+    }})
+  );
+}});
+"""
+    with open("sw.js", "w", encoding="utf-8") as f:
+        f.write(sw_code)
+    print(f"\nsw.js otomatik güncellendi! ({len(assets)} dosya çevrimdışı önbelleğe eklendi, sürüm: {cache_ver})")
+
 
 async def main():
-    for key, text in CLIPS.items():
-        out = f"assets/audio/{key}.mp3"
-        if os.path.exists(out):
+    force = "--force" in sys.argv
+    levels = load_levels_from_js("levels.js")
+    clips = collect_clips(levels)
+    print(f"levels.js okundu: Toplam {len(clips)} ses klibi bulundu.")
+
+    created = 0
+    skipped = 0
+    for key, (text, voice) in clips.items():
+        out = os.path.join(AUDIO_DIR, f"{key}.mp3")
+        if os.path.exists(out) and not force:
+            skipped += 1
             continue
-        tts = edge_tts.Communicate(text, VOICE, rate="-10%")
+        tts = edge_tts.Communicate(text, voice, rate=RATE)
         await tts.save(out)
-        print(f"Üretildi: {out} -> {text}")
+        created += 1
+        print(f"Üretildi ({created}) [{voice}]: {out} -> {text}")
+
+    print(f"\nTamamlandı! Yeni üretilen: {created} | Zaten var olan (atlanan): {skipped}")
+    update_service_worker()
+
 
 if __name__ == "__main__":
     asyncio.run(main())

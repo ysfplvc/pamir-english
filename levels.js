@@ -8,8 +8,11 @@ window.DEFAULT_LEVELS = [
     "questions": [
       {
         "id": "q1_1",
+        "mode": "standard",
         "prompt": "Red",
         "audioKey": "red",
+        "recastText": "Yes! It is red! A shiny red apple!",
+        "recastAudioKey": "recast_red",
         "cards": [
           "red",
           "blue",
@@ -19,8 +22,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q1_2",
+        "mode": "standard",
         "prompt": "Blue",
         "audioKey": "blue",
+        "recastText": "Yes! It is blue! A little blue bird!",
+        "recastAudioKey": "recast_blue",
         "cards": [
           "green",
           "blue",
@@ -30,8 +36,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q1_3",
+        "mode": "standard",
         "prompt": "Yellow",
         "audioKey": "yellow",
+        "recastText": "Yes! It is yellow! A cute yellow duck!",
+        "recastAudioKey": "recast_yellow",
         "cards": [
           "yellow",
           "green",
@@ -41,8 +50,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q1_4",
+        "mode": "standard",
         "prompt": "Green",
         "audioKey": "green",
+        "recastText": "Yes! It is green! A happy green frog!",
+        "recastAudioKey": "recast_green",
         "cards": [
           "red",
           "yellow",
@@ -61,8 +73,11 @@ window.DEFAULT_LEVELS = [
     "questions": [
       {
         "id": "q2_1",
+        "mode": "standard",
         "prompt": "Cat",
         "audioKey": "cat",
+        "recastText": "Yes! It is a cute cat! Meow, meow!",
+        "recastAudioKey": "recast_cat",
         "cards": [
           "cat",
           "dog",
@@ -72,8 +87,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q2_2",
+        "mode": "standard",
         "prompt": "Dog",
         "audioKey": "dog",
+        "recastText": "Yes! It is a happy dog! Woof, woof!",
+        "recastAudioKey": "recast_dog",
         "cards": [
           "sheep",
           "dog",
@@ -83,8 +101,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q2_3",
+        "mode": "standard",
         "prompt": "Cow",
         "audioKey": "cow",
+        "recastText": "Yes! It is a big cow! Moo, moo!",
+        "recastAudioKey": "recast_cow",
         "cards": [
           "cat",
           "cow",
@@ -94,8 +115,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q2_4",
+        "mode": "standard",
         "prompt": "Sheep",
         "audioKey": "sheep",
+        "recastText": "Yes! A soft white sheep! Baa, baa!",
+        "recastAudioKey": "recast_sheep",
         "cards": [
           "horse",
           "dog",
@@ -105,8 +129,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q2_5",
+        "mode": "standard",
         "prompt": "Horse",
         "audioKey": "horse",
+        "recastText": "Yes! A fast brown horse! Neigh!",
+        "recastAudioKey": "recast_horse",
         "cards": [
           "horse",
           "cow",
@@ -116,8 +143,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q2_6",
+        "mode": "standard",
         "prompt": "Rabbit",
         "audioKey": "rabbit",
+        "recastText": "Yes! A little white rabbit! Hop, hop, hop!",
+        "recastAudioKey": "recast_rabbit",
         "cards": [
           "sheep",
           "rabbit",
@@ -136,8 +166,11 @@ window.DEFAULT_LEVELS = [
     "questions": [
       {
         "id": "q3_1",
+        "mode": "standard",
         "prompt": "Lion",
         "audioKey": "lion",
+        "recastText": "Yes! It is a big lion! Roar like a lion!",
+        "recastAudioKey": "recast_lion",
         "cards": [
           "lion",
           "elephant",
@@ -147,8 +180,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q3_2",
+        "mode": "standard",
         "prompt": "Elephant",
         "audioKey": "elephant",
+        "recastText": "Yes! A big gray elephant! Stomp, stomp!",
+        "recastAudioKey": "recast_elephant",
         "cards": [
           "bear",
           "elephant",
@@ -158,8 +194,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q3_3",
+        "mode": "standard",
         "prompt": "Monkey",
         "audioKey": "monkey",
+        "recastText": "Yes! A silly monkey with a yellow banana!",
+        "recastAudioKey": "recast_monkey",
         "cards": [
           "fish",
           "lion",
@@ -169,8 +208,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q3_4",
+        "mode": "standard",
         "prompt": "Bear",
         "audioKey": "bear",
+        "recastText": "Yes! A big brown bear! Hello, bear!",
+        "recastAudioKey": "recast_bear",
         "cards": [
           "bear",
           "frog",
@@ -180,8 +222,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q3_5",
+        "mode": "standard",
         "prompt": "Frog",
         "audioKey": "frog",
+        "recastText": "Yes! A green frog! Jump like a frog!",
+        "recastAudioKey": "recast_frog",
         "cards": [
           "monkey",
           "fish",
@@ -191,8 +236,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q3_6",
+        "mode": "standard",
         "prompt": "Fish",
         "audioKey": "fish",
+        "recastText": "Yes! A little fish swimming in the water!",
+        "recastAudioKey": "recast_fish",
         "cards": [
           "lion",
           "fish",
@@ -211,8 +259,11 @@ window.DEFAULT_LEVELS = [
     "questions": [
       {
         "id": "q4_1",
+        "mode": "standard",
         "prompt": "One",
         "audioKey": "one",
+        "recastText": "Yes! One red apple!",
+        "recastAudioKey": "recast_one",
         "cards": [
           "one",
           "two",
@@ -222,8 +273,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q4_2",
+        "mode": "standard",
         "prompt": "Two",
         "audioKey": "two",
+        "recastText": "Yes! One, two! Two balls!",
+        "recastAudioKey": "recast_two",
         "cards": [
           "four",
           "two",
@@ -233,8 +287,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q4_3",
+        "mode": "standard",
         "prompt": "Three",
         "audioKey": "three",
+        "recastText": "Yes! One, two, three! Three little cars!",
+        "recastAudioKey": "recast_three",
         "cards": [
           "two",
           "three",
@@ -244,8 +301,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q4_4",
+        "mode": "standard",
         "prompt": "Four",
         "audioKey": "four",
+        "recastText": "Yes! Four yellow ducks swimming!",
+        "recastAudioKey": "recast_four",
         "cards": [
           "four",
           "one",
@@ -255,8 +315,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q4_5",
+        "mode": "standard",
         "prompt": "Five",
         "audioKey": "five",
+        "recastText": "Yes! Five! High five, Pamir!",
+        "recastAudioKey": "recast_five",
         "cards": [
           "two",
           "four",
@@ -275,8 +338,11 @@ window.DEFAULT_LEVELS = [
     "questions": [
       {
         "id": "q5_1",
+        "mode": "standard",
         "prompt": "Car",
         "audioKey": "car",
+        "recastText": "Yes! A red car! Beep-beep! Car go fast!",
+        "recastAudioKey": "recast_car",
         "cards": [
           "car",
           "bus",
@@ -286,8 +352,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q5_2",
+        "mode": "standard",
         "prompt": "Bus",
         "audioKey": "bus",
+        "recastText": "Yes! A big yellow bus! The wheels go round and round!",
+        "recastAudioKey": "recast_bus",
         "cards": [
           "truck",
           "bus",
@@ -297,8 +366,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q5_3",
+        "mode": "standard",
         "prompt": "Digger",
         "audioKey": "digger",
+        "recastText": "Yes! The yellow digger is digging! Dig, dig, dig!",
+        "recastAudioKey": "recast_digger",
         "cards": [
           "boat",
           "digger",
@@ -308,8 +380,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q5_4",
+        "mode": "standard",
         "prompt": "Truck",
         "audioKey": "truck",
+        "recastText": "Yes! A big blue truck! Load the blocks!",
+        "recastAudioKey": "recast_truck",
         "cards": [
           "truck",
           "train",
@@ -319,8 +394,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q5_5",
+        "mode": "standard",
         "prompt": "Train",
         "audioKey": "train",
+        "recastText": "Yes! It is a train! Choo-choo!",
+        "recastAudioKey": "recast_train",
         "cards": [
           "plane",
           "bus",
@@ -330,8 +408,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q5_6",
+        "mode": "standard",
         "prompt": "Plane",
         "audioKey": "plane",
+        "recastText": "Yes! An airplane up in the sky!",
+        "recastAudioKey": "recast_plane",
         "cards": [
           "plane",
           "boat",
@@ -341,8 +422,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q5_7",
+        "mode": "standard",
         "prompt": "Fire truck",
         "audioKey": "fire_truck",
+        "recastText": "Yes! A red fire truck! Wee-ooo, wee-ooo!",
+        "recastAudioKey": "recast_fire_truck",
         "cards": [
           "car",
           "fire_truck",
@@ -352,8 +436,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q5_8",
+        "mode": "standard",
         "prompt": "Boat",
         "audioKey": "boat",
+        "recastText": "Yes! A boat on the water! Row, row, row!",
+        "recastAudioKey": "recast_boat",
         "cards": [
           "boat",
           "plane",
@@ -372,8 +459,11 @@ window.DEFAULT_LEVELS = [
     "questions": [
       {
         "id": "q6_1",
+        "mode": "standard",
         "prompt": "Sport car",
         "audioKey": "sport_car",
+        "recastText": "Yes! A super fast red sport car! Vroom!",
+        "recastAudioKey": "recast_sport_car",
         "cards": [
           "sport_car",
           "taxi",
@@ -383,8 +473,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q6_2",
+        "mode": "standard",
         "prompt": "Forklift",
         "audioKey": "forklift",
+        "recastText": "Yes! A yellow forklift lifting the box!",
+        "recastAudioKey": "recast_forklift",
         "cards": [
           "tractor",
           "forklift",
@@ -394,8 +487,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q6_3",
+        "mode": "standard",
         "prompt": "Ambulance",
         "audioKey": "ambulance",
+        "recastText": "Yes! An ambulance! Wee-ooo, move out of the way!",
+        "recastAudioKey": "recast_ambulance",
         "cards": [
           "police_car",
           "ambulance",
@@ -405,8 +501,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q6_4",
+        "mode": "standard",
         "prompt": "Bicycle",
         "audioKey": "bicycle",
+        "recastText": "Yes! A green bicycle! Ring, ring!",
+        "recastAudioKey": "recast_bicycle",
         "cards": [
           "bicycle",
           "motorbike",
@@ -416,8 +515,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q6_5",
+        "mode": "standard",
         "prompt": "Motorbike",
         "audioKey": "motorbike",
+        "recastText": "Yes! An orange motorbike! Go fast!",
+        "recastAudioKey": "recast_motorbike",
         "cards": [
           "helicopter",
           "bicycle",
@@ -427,8 +529,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q6_6",
+        "mode": "standard",
         "prompt": "Helicopter",
         "audioKey": "helicopter",
+        "recastText": "Yes! A blue helicopter flying up high!",
+        "recastAudioKey": "recast_helicopter",
         "cards": [
           "rocket",
           "helicopter",
@@ -438,8 +543,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q6_7",
+        "mode": "standard",
         "prompt": "Tractor",
         "audioKey": "tractor",
+        "recastText": "Yes! A big green tractor on the farm!",
+        "recastAudioKey": "recast_tractor",
         "cards": [
           "tractor",
           "forklift",
@@ -449,8 +557,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q6_8",
+        "mode": "standard",
         "prompt": "Police car",
         "audioKey": "police_car",
+        "recastText": "Yes! A police car with a bright siren!",
+        "recastAudioKey": "recast_police_car",
         "cards": [
           "ambulance",
           "police_car",
@@ -460,8 +571,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q6_9",
+        "mode": "standard",
         "prompt": "Cement mixer",
         "audioKey": "cement_mixer",
+        "recastText": "Yes! An orange cement mixer spinning round!",
+        "recastAudioKey": "recast_cement_mixer",
         "cards": [
           "garbage_truck",
           "cement_mixer",
@@ -471,8 +585,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q6_10",
+        "mode": "standard",
         "prompt": "Rocket",
         "audioKey": "rocket",
+        "recastText": "Yes! Three, two, one, blast off! Rocket goes up!",
+        "recastAudioKey": "recast_rocket",
         "cards": [
           "submarine",
           "hot_air_balloon",
@@ -482,8 +599,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q6_11",
+        "mode": "standard",
         "prompt": "Submarine",
         "audioKey": "submarine",
+        "recastText": "Yes! A yellow submarine under the water!",
+        "recastAudioKey": "recast_submarine",
         "cards": [
           "submarine",
           "rocket",
@@ -493,8 +613,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q6_12",
+        "mode": "standard",
         "prompt": "Hot air balloon",
         "audioKey": "hot_air_balloon",
+        "recastText": "Yes! A colorful hot air balloon up in the sky!",
+        "recastAudioKey": "recast_hot_air_balloon",
         "cards": [
           "hot_air_balloon",
           "helicopter",
@@ -513,8 +636,11 @@ window.DEFAULT_LEVELS = [
     "questions": [
       {
         "id": "q7_1",
+        "mode": "standard",
         "prompt": "Red car",
         "audioKey": "red_car",
+        "recastText": "Yes! A fast red car! Drive the red car!",
+        "recastAudioKey": "recast_red_car",
         "cards": [
           "red_car",
           "blue_car",
@@ -524,8 +650,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q7_2",
+        "mode": "standard",
         "prompt": "Yellow bus",
         "audioKey": "yellow_bus",
+        "recastText": "Yes! It is a big yellow bus!",
+        "recastAudioKey": "recast_yellow_bus",
         "cards": [
           "yellow_car",
           "yellow_bus",
@@ -535,8 +664,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q7_3",
+        "mode": "standard",
         "prompt": "Yellow digger",
         "audioKey": "yellow_digger",
+        "recastText": "Yes! A big yellow digger! Dig, dig, dig!",
+        "recastAudioKey": "recast_yellow_digger",
         "cards": [
           "green_digger",
           "yellow_digger",
@@ -546,8 +678,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q7_4",
+        "mode": "standard",
         "prompt": "Blue car",
         "audioKey": "blue_car",
+        "recastText": "Yes! Park the blue car in the garage!",
+        "recastAudioKey": "recast_blue_car",
         "cards": [
           "blue_digger",
           "red_car",
@@ -557,8 +692,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q7_5",
+        "mode": "standard",
         "prompt": "Green bus",
         "audioKey": "green_bus",
+        "recastText": "Yes! Green bus! Green light, go!",
+        "recastAudioKey": "recast_green_bus",
         "cards": [
           "green_bus",
           "green_digger",
@@ -568,8 +706,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q7_6",
+        "mode": "standard",
         "prompt": "Blue digger",
         "audioKey": "blue_digger",
+        "recastText": "Yes! A cool blue digger!",
+        "recastAudioKey": "recast_blue_digger",
         "cards": [
           "blue_car",
           "yellow_digger",
@@ -579,8 +720,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q7_7",
+        "mode": "standard",
         "prompt": "Red bus",
         "audioKey": "red_bus",
+        "recastText": "Yes! A big red bus! Red light, stop!",
+        "recastAudioKey": "recast_red_bus",
         "cards": [
           "red_car",
           "red_bus",
@@ -590,8 +734,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q7_8",
+        "mode": "standard",
         "prompt": "Green digger",
         "audioKey": "green_digger",
+        "recastText": "Yes! A green digger digging the sand!",
+        "recastAudioKey": "recast_green_digger",
         "cards": [
           "green_digger",
           "green_bus",
@@ -610,8 +757,11 @@ window.DEFAULT_LEVELS = [
     "questions": [
       {
         "id": "q8_1",
+        "mode": "standard",
         "prompt": "Touch your nose",
         "audioKey": "touch_nose",
+        "recastText": "Boop! You found your nose!",
+        "recastAudioKey": "recast_nose",
         "cards": [
           "nose",
           "eyes",
@@ -621,8 +771,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q8_2",
+        "mode": "standard",
         "prompt": "Touch your eyes",
         "audioKey": "touch_eyes",
+        "recastText": "Yes! Two big eyes! Peek-a-boo!",
+        "recastAudioKey": "recast_eyes",
         "cards": [
           "hands",
           "eyes",
@@ -632,8 +785,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q8_3",
+        "mode": "standard",
         "prompt": "Head",
         "audioKey": "head",
+        "recastText": "Yes! Touch your head!",
+        "recastAudioKey": "recast_head",
         "cards": [
           "head",
           "nose",
@@ -643,8 +799,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q8_4",
+        "mode": "standard",
         "prompt": "Clap your hands",
         "audioKey": "clap_hands",
+        "recastText": "Yes! Clap, clap, clap your hands!",
+        "recastAudioKey": "recast_hands",
         "cards": [
           "hands",
           "feet",
@@ -654,8 +813,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q8_5",
+        "mode": "standard",
         "prompt": "Feet",
         "audioKey": "feet",
+        "recastText": "Yes! Stomp your feet! Stomp, stomp!",
+        "recastAudioKey": "recast_feet",
         "cards": [
           "eyes",
           "feet",
@@ -665,8 +827,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q8_6",
+        "mode": "standard",
         "prompt": "Jump",
         "audioKey": "jump",
+        "recastText": "Yes! Jump, jump, jump up high!",
+        "recastAudioKey": "recast_jump",
         "cards": [
           "jump",
           "clap",
@@ -676,8 +841,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q8_7",
+        "mode": "standard",
         "prompt": "Clap",
         "audioKey": "clap",
+        "recastText": "Yes! Clap your hands! Yay!",
+        "recastAudioKey": "recast_clap",
         "cards": [
           "sleep",
           "clap",
@@ -687,8 +855,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q8_8",
+        "mode": "standard",
         "prompt": "Sleep",
         "audioKey": "sleep",
+        "recastText": "Shhh! Time to sleep! Good night!",
+        "recastAudioKey": "recast_sleep",
         "cards": [
           "jump",
           "hands",
@@ -707,8 +878,11 @@ window.DEFAULT_LEVELS = [
     "questions": [
       {
         "id": "q9_1",
+        "mode": "standard",
         "prompt": "Apple",
         "audioKey": "apple",
+        "recastText": "Mmm, a yummy red apple! Take a big bite!",
+        "recastAudioKey": "recast_apple",
         "cards": [
           "apple",
           "banana",
@@ -718,8 +892,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q9_2",
+        "mode": "standard",
         "prompt": "Banana",
         "audioKey": "banana",
+        "recastText": "Yes! A yummy yellow banana! Peel it!",
+        "recastAudioKey": "recast_banana",
         "cards": [
           "lemon",
           "banana",
@@ -729,8 +906,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q9_3",
+        "mode": "standard",
         "prompt": "Strawberry",
         "audioKey": "strawberry",
+        "recastText": "Yes! A sweet red strawberry! Yummy!",
+        "recastAudioKey": "recast_strawberry",
         "cards": [
           "cherry",
           "watermelon",
@@ -740,8 +920,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q9_4",
+        "mode": "standard",
         "prompt": "Orange",
         "audioKey": "orange",
+        "recastText": "Yes! A juicy orange!",
+        "recastAudioKey": "recast_orange",
         "cards": [
           "orange",
           "peach",
@@ -751,8 +934,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q9_5",
+        "mode": "standard",
         "prompt": "Watermelon",
         "audioKey": "watermelon",
+        "recastText": "Yes! Sweet red watermelon! Delicious!",
+        "recastAudioKey": "recast_watermelon",
         "cards": [
           "grapes",
           "watermelon",
@@ -762,8 +948,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q9_6",
+        "mode": "standard",
         "prompt": "Grapes",
         "audioKey": "grapes",
+        "recastText": "Yes! Purple grapes! Yummy!",
+        "recastAudioKey": "recast_grapes",
         "cards": [
           "blueberry",
           "grapes",
@@ -773,8 +962,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q9_7",
+        "mode": "standard",
         "prompt": "Pear",
         "audioKey": "pear",
+        "recastText": "Yes! A sweet green pear!",
+        "recastAudioKey": "recast_pear",
         "cards": [
           "pear",
           "avocado",
@@ -784,8 +976,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q9_8",
+        "mode": "standard",
         "prompt": "Cherry",
         "audioKey": "cherry",
+        "recastText": "Yes! Two little red cherries!",
+        "recastAudioKey": "recast_cherry",
         "cards": [
           "strawberry",
           "apple",
@@ -795,8 +990,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q9_9",
+        "mode": "standard",
         "prompt": "Pineapple",
         "audioKey": "pineapple",
+        "recastText": "Yes! A yellow pineapple!",
+        "recastAudioKey": "recast_pineapple",
         "cards": [
           "pineapple",
           "banana",
@@ -806,8 +1004,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q9_10",
+        "mode": "standard",
         "prompt": "Blueberry",
         "audioKey": "blueberry",
+        "recastText": "Yes! Little blue blueberries! Yummy!",
+        "recastAudioKey": "recast_blueberry",
         "cards": [
           "grapes",
           "blueberry",
@@ -826,8 +1027,11 @@ window.DEFAULT_LEVELS = [
     "questions": [
       {
         "id": "q10_1",
+        "mode": "standard",
         "prompt": "Milk",
         "audioKey": "milk",
+        "recastText": "Yes! Drink your milk! Careful, don't spill!",
+        "recastAudioKey": "recast_milk",
         "cards": [
           "milk",
           "water",
@@ -837,8 +1041,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q10_2",
+        "mode": "standard",
         "prompt": "Egg",
         "audioKey": "egg",
+        "recastText": "Yes! A yummy egg for breakfast!",
+        "recastAudioKey": "recast_egg",
         "cards": [
           "cheese",
           "egg",
@@ -848,8 +1055,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q10_3",
+        "mode": "standard",
         "prompt": "Bread",
         "audioKey": "bread",
+        "recastText": "Yes! Soft warm bread! Eat your bread!",
+        "recastAudioKey": "recast_bread",
         "cards": [
           "cookie",
           "pasta",
@@ -859,8 +1069,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q10_4",
+        "mode": "standard",
         "prompt": "Cheese",
         "audioKey": "cheese",
+        "recastText": "Yes! Yummy yellow cheese!",
+        "recastAudioKey": "recast_cheese",
         "cards": [
           "cheese",
           "milk",
@@ -870,8 +1083,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q10_5",
+        "mode": "standard",
         "prompt": "Carrot",
         "audioKey": "carrot",
+        "recastText": "Yes! A crunchy orange carrot!",
+        "recastAudioKey": "recast_carrot",
         "cards": [
           "corn",
           "carrot",
@@ -881,8 +1097,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q10_6",
+        "mode": "standard",
         "prompt": "Tomato",
         "audioKey": "tomato",
+        "recastText": "Yes! A round red tomato!",
+        "recastAudioKey": "recast_tomato",
         "cards": [
           "tomato",
           "cucumber",
@@ -892,8 +1111,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q10_7",
+        "mode": "standard",
         "prompt": "Cucumber",
         "audioKey": "cucumber",
+        "recastText": "Yes! A crunchy green cucumber!",
+        "recastAudioKey": "recast_cucumber",
         "cards": [
           "broccoli",
           "cucumber",
@@ -903,8 +1125,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q10_8",
+        "mode": "standard",
         "prompt": "Broccoli",
         "audioKey": "broccoli",
+        "recastText": "Yes! Healthy green broccoli! Looks like a little tree!",
+        "recastAudioKey": "recast_broccoli",
         "cards": [
           "broccoli",
           "carrot",
@@ -914,8 +1139,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q10_9",
+        "mode": "standard",
         "prompt": "Hazelnut",
         "audioKey": "hazelnut",
+        "recastText": "Yes! A crunchy brown hazelnut!",
+        "recastAudioKey": "recast_hazelnut",
         "cards": [
           "walnut",
           "hazelnut",
@@ -925,8 +1153,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q10_10",
+        "mode": "standard",
         "prompt": "Pasta",
         "audioKey": "pasta",
+        "recastText": "Mmm, yummy pasta! Use your fork!",
+        "recastAudioKey": "recast_pasta",
         "cards": [
           "yogurt",
           "bread",
@@ -945,8 +1176,11 @@ window.DEFAULT_LEVELS = [
     "questions": [
       {
         "id": "q11_1",
+        "mode": "standard",
         "prompt": "It is sunny",
         "audioKey": "it_is_sunny",
+        "recastText": "Yes! Look outside, it is sunny! Bright yellow sun!",
+        "recastAudioKey": "recast_sunny",
         "cards": [
           "sunny",
           "rainy",
@@ -956,8 +1190,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q11_2",
+        "mode": "standard",
         "prompt": "It is rainy",
         "audioKey": "it_is_rainy",
+        "recastText": "Yes! It is rainy! Pitter-patter rain!",
+        "recastAudioKey": "recast_rainy",
         "cards": [
           "windy",
           "rainy",
@@ -967,8 +1204,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q11_3",
+        "mode": "standard",
         "prompt": "Rainbow",
         "audioKey": "rainbow",
+        "recastText": "Yes! A colorful rainbow up in the sky!",
+        "recastAudioKey": "recast_rainbow",
         "cards": [
           "rainbow",
           "star",
@@ -978,8 +1218,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q11_4",
+        "mode": "standard",
         "prompt": "Moon",
         "audioKey": "moon",
+        "recastText": "Yes! Good night, moon!",
+        "recastAudioKey": "recast_moon",
         "cards": [
           "sunny",
           "moon",
@@ -989,8 +1232,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q11_5",
+        "mode": "standard",
         "prompt": "Star",
         "audioKey": "star",
+        "recastText": "Yes! Twinkle, twinkle, little star!",
+        "recastAudioKey": "recast_star",
         "cards": [
           "star",
           "rainbow",
@@ -1000,8 +1246,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q11_6",
+        "mode": "standard",
         "prompt": "It is snowy",
         "audioKey": "it_is_snowy",
+        "recastText": "Brrr! It is snowy and cold! A cute snowman!",
+        "recastAudioKey": "recast_snowy",
         "cards": [
           "sunny",
           "windy",
@@ -1020,8 +1269,11 @@ window.DEFAULT_LEVELS = [
     "questions": [
       {
         "id": "q12_1",
+        "mode": "standard",
         "prompt": "T-shirt",
         "audioKey": "t_shirt",
+        "recastText": "Yes! A blue t-shirt! Arms up!",
+        "recastAudioKey": "recast_t_shirt",
         "cards": [
           "t_shirt",
           "shoes",
@@ -1031,8 +1283,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q12_2",
+        "mode": "standard",
         "prompt": "Shoes",
         "audioKey": "shoes",
+        "recastText": "Yes! Put on your shoes! Let's go outside!",
+        "recastAudioKey": "recast_shoes",
         "cards": [
           "hat",
           "shoes",
@@ -1042,8 +1297,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q12_3",
+        "mode": "standard",
         "prompt": "Teddy bear",
         "audioKey": "teddy_bear",
+        "recastText": "Yes! Give Teddy a big bear hug!",
+        "recastAudioKey": "recast_teddy_bear",
         "cards": [
           "blocks",
           "book",
@@ -1053,8 +1311,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q12_4",
+        "mode": "standard",
         "prompt": "Ball",
         "audioKey": "ball",
+        "recastText": "Yes! Roll the ball to me! Catch it!",
+        "recastAudioKey": "recast_ball",
         "cards": [
           "ball",
           "spoon",
@@ -1064,8 +1325,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q12_5",
+        "mode": "standard",
         "prompt": "Blocks",
         "audioKey": "blocks",
+        "recastText": "Yes! Let's build a big tower with blocks!",
+        "recastAudioKey": "recast_blocks",
         "cards": [
           "book",
           "blocks",
@@ -1075,8 +1339,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q12_6",
+        "mode": "standard",
         "prompt": "Book",
         "audioKey": "book",
+        "recastText": "Yes! Story time! Turn the page!",
+        "recastAudioKey": "recast_book",
         "cards": [
           "teddy_bear",
           "hat",
@@ -1095,8 +1362,11 @@ window.DEFAULT_LEVELS = [
     "questions": [
       {
         "id": "q13_1",
+        "mode": "standard",
         "prompt": "Happy",
         "audioKey": "happy",
+        "recastText": "Yes! A happy face! I am so happy!",
+        "recastAudioKey": "recast_happy",
         "cards": [
           "happy",
           "sad",
@@ -1106,8 +1376,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q13_2",
+        "mode": "standard",
         "prompt": "Sad",
         "audioKey": "sad",
+        "recastText": "Aww, sad! It is okay, give a hug!",
+        "recastAudioKey": "recast_sad",
         "cards": [
           "sleepy",
           "sad",
@@ -1117,8 +1390,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q13_3",
+        "mode": "standard",
         "prompt": "Angry",
         "audioKey": "angry",
+        "recastText": "Yes, angry! Take a deep breath!",
+        "recastAudioKey": "recast_angry",
         "cards": [
           "happy",
           "angry",
@@ -1128,8 +1404,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q13_4",
+        "mode": "standard",
         "prompt": "Sleepy",
         "audioKey": "sleepy",
+        "recastText": "Yes, sleepy! Time for bed, sweet dreams!",
+        "recastAudioKey": "recast_sleepy",
         "cards": [
           "sad",
           "happy",
@@ -1148,8 +1427,11 @@ window.DEFAULT_LEVELS = [
     "questions": [
       {
         "id": "q14_1",
+        "mode": "standard",
         "prompt": "Which one is yellow?",
         "audioKey": "which_yellow",
+        "recastText": "Yes! The banana is yellow! Good job, Pamir!",
+        "recastAudioKey": "recast_which_yellow",
         "cards": [
           "banana",
           "apple",
@@ -1159,8 +1441,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q14_2",
+        "mode": "standard",
         "prompt": "Find the yellow digger",
         "audioKey": "find_yellow_digger",
+        "recastText": "Yes! You found the big yellow digger! Dig, dig, dig!",
+        "recastAudioKey": "recast_find_yellow_digger",
         "cards": [
           "blue_digger",
           "yellow_digger",
@@ -1170,8 +1455,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q14_3",
+        "mode": "standard",
         "prompt": "Which one is big?",
         "audioKey": "which_big",
+        "recastText": "Yes! The elephant is so big! Stomp like an elephant!",
+        "recastAudioKey": "recast_which_big",
         "cards": [
           "elephant",
           "frog",
@@ -1181,8 +1469,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q14_4",
+        "mode": "standard",
         "prompt": "Where is the rocket?",
         "audioKey": "where_rocket",
+        "recastText": "Yes! You found the rocket! Up, up, up to the sky!",
+        "recastAudioKey": "recast_where_rocket",
         "cards": [
           "submarine",
           "rocket",
@@ -1192,8 +1483,11 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q14_5",
+        "mode": "standard",
         "prompt": "Show me the happy face",
         "audioKey": "show_happy",
+        "recastText": "Yes! A big happy smile! High five!",
+        "recastAudioKey": "recast_show_happy",
         "cards": [
           "sad",
           "angry",
@@ -1203,14 +1497,2236 @@ window.DEFAULT_LEVELS = [
       },
       {
         "id": "q14_6",
+        "mode": "standard",
         "prompt": "Where is the teddy bear?",
         "audioKey": "where_teddy",
+        "recastText": "Yes! Here is Teddy! Give Teddy a hug!",
+        "recastAudioKey": "recast_where_teddy",
         "cards": [
           "teddy_bear",
           "blocks",
           "spoon"
         ],
         "answer": "teddy_bear"
+      }
+    ]
+  },
+  {
+    "id": "lvl_15",
+    "title": "Construction Site",
+    "tr": "İş Makineleri & Yol",
+    "icon": "assets/cards/dump_truck.png",
+    "color": "#FEF3C7",
+    "questions": [
+      {
+        "id": "q15_1",
+        "mode": "standard",
+        "prompt": "Dump truck",
+        "audioKey": "dump_truck",
+        "recastText": "Yes! A big yellow dump truck! Load the sand!",
+        "recastAudioKey": "recast_dump_truck",
+        "cards": [
+          "dump_truck",
+          "bulldozer",
+          "crane"
+        ],
+        "answer": "dump_truck"
+      },
+      {
+        "id": "q15_2",
+        "mode": "standard",
+        "prompt": "Bulldozer",
+        "audioKey": "bulldozer",
+        "recastText": "Yes! A strong orange bulldozer pushing dirt!",
+        "recastAudioKey": "recast_bulldozer",
+        "cards": [
+          "crane",
+          "bulldozer",
+          "wheel"
+        ],
+        "answer": "bulldozer"
+      },
+      {
+        "id": "q15_3",
+        "mode": "standard",
+        "prompt": "Crane",
+        "audioKey": "crane",
+        "recastText": "Yes! A tall yellow crane lifting the box up high!",
+        "recastAudioKey": "recast_crane",
+        "cards": [
+          "dump_truck",
+          "wheel",
+          "crane"
+        ],
+        "answer": "crane"
+      },
+      {
+        "id": "q15_4",
+        "mode": "standard",
+        "prompt": "Wheel",
+        "audioKey": "wheel",
+        "recastText": "Yes! A big round wheel! The wheels go round and round!",
+        "recastAudioKey": "recast_wheel",
+        "cards": [
+          "wheel",
+          "road",
+          "bridge"
+        ],
+        "answer": "wheel"
+      },
+      {
+        "id": "q15_5",
+        "mode": "standard",
+        "prompt": "Road",
+        "audioKey": "road",
+        "recastText": "Yes! A long winding road! Drive on the road!",
+        "recastAudioKey": "recast_road",
+        "cards": [
+          "garage",
+          "road",
+          "siren"
+        ],
+        "answer": "road"
+      },
+      {
+        "id": "q15_6",
+        "mode": "standard",
+        "prompt": "Bridge",
+        "audioKey": "bridge",
+        "recastText": "Yes! Go over the bridge! Look, a duck in the water!",
+        "recastAudioKey": "recast_bridge",
+        "cards": [
+          "bridge",
+          "road",
+          "garage"
+        ],
+        "answer": "bridge"
+      },
+      {
+        "id": "q15_7",
+        "mode": "standard",
+        "prompt": "Garage",
+        "audioKey": "garage",
+        "recastText": "Yes! Park the car in the garage!",
+        "recastAudioKey": "recast_garage",
+        "cards": [
+          "siren",
+          "bridge",
+          "garage"
+        ],
+        "answer": "garage"
+      },
+      {
+        "id": "q15_8",
+        "mode": "standard",
+        "prompt": "Siren",
+        "audioKey": "siren",
+        "recastText": "Yes! A bright red and blue siren! Wee-ooo, wee-ooo!",
+        "recastAudioKey": "recast_siren",
+        "cards": [
+          "wheel",
+          "siren",
+          "bulldozer"
+        ],
+        "answer": "siren"
+      }
+    ]
+  },
+  {
+    "id": "lvl_16",
+    "title": "Sea & Dino World",
+    "tr": "Deniz & Dinozorlar",
+    "icon": "assets/cards/dinosaur.png",
+    "color": "#DCFCE7",
+    "questions": [
+      {
+        "id": "q16_1",
+        "mode": "standard",
+        "prompt": "Dinosaur",
+        "audioKey": "dinosaur",
+        "recastText": "Yes! A cute green dinosaur! Rawr!",
+        "recastAudioKey": "recast_dinosaur",
+        "cards": [
+          "dinosaur",
+          "turtle",
+          "crocodile"
+        ],
+        "answer": "dinosaur"
+      },
+      {
+        "id": "q16_2",
+        "mode": "standard",
+        "prompt": "Turtle",
+        "audioKey": "turtle",
+        "recastText": "Yes! A green sea turtle swimming slowly!",
+        "recastAudioKey": "recast_turtle",
+        "cards": [
+          "shark",
+          "turtle",
+          "whale"
+        ],
+        "answer": "turtle"
+      },
+      {
+        "id": "q16_3",
+        "mode": "standard",
+        "prompt": "Shark",
+        "audioKey": "shark",
+        "recastText": "Yes! A blue shark in the ocean! Baby shark, doo-doo!",
+        "recastAudioKey": "recast_shark",
+        "cards": [
+          "whale",
+          "turtle",
+          "shark"
+        ],
+        "answer": "shark"
+      },
+      {
+        "id": "q16_4",
+        "mode": "standard",
+        "prompt": "Whale",
+        "audioKey": "whale",
+        "recastText": "Yes! A huge blue whale spouting water!",
+        "recastAudioKey": "recast_whale",
+        "cards": [
+          "whale",
+          "shark",
+          "dinosaur"
+        ],
+        "answer": "whale"
+      },
+      {
+        "id": "q16_5",
+        "mode": "standard",
+        "prompt": "Crocodile",
+        "audioKey": "crocodile",
+        "recastText": "Yes! A green crocodile! Snap, snap!",
+        "recastAudioKey": "recast_crocodile",
+        "cards": [
+          "giraffe",
+          "crocodile",
+          "zebra"
+        ],
+        "answer": "crocodile"
+      },
+      {
+        "id": "q16_6",
+        "mode": "standard",
+        "prompt": "Giraffe",
+        "audioKey": "giraffe",
+        "recastText": "Yes! A tall spotted giraffe with a long neck!",
+        "recastAudioKey": "recast_giraffe",
+        "cards": [
+          "zebra",
+          "tiger",
+          "giraffe"
+        ],
+        "answer": "giraffe"
+      },
+      {
+        "id": "q16_7",
+        "mode": "standard",
+        "prompt": "Zebra",
+        "audioKey": "zebra",
+        "recastText": "Yes! A black and white striped zebra!",
+        "recastAudioKey": "recast_zebra",
+        "cards": [
+          "zebra",
+          "giraffe",
+          "crocodile"
+        ],
+        "answer": "zebra"
+      },
+      {
+        "id": "q16_8",
+        "mode": "standard",
+        "prompt": "Tiger",
+        "audioKey": "tiger",
+        "recastText": "Yes! An orange striped tiger! Roar!",
+        "recastAudioKey": "recast_tiger",
+        "cards": [
+          "crocodile",
+          "tiger",
+          "dinosaur"
+        ],
+        "answer": "tiger"
+      }
+    ]
+  },
+  {
+    "id": "lvl_17",
+    "title": "Bugs & Birds",
+    "tr": "Böcekler & Kuşlar",
+    "icon": "assets/cards/butterfly.png",
+    "color": "#FEF9C3",
+    "questions": [
+      {
+        "id": "q17_1",
+        "mode": "standard",
+        "prompt": "Duck",
+        "audioKey": "duck",
+        "recastText": "Yes! A cute yellow duck! Quack, quack!",
+        "recastAudioKey": "recast_duck",
+        "cards": [
+          "duck",
+          "chicken",
+          "bird"
+        ],
+        "answer": "duck"
+      },
+      {
+        "id": "q17_2",
+        "mode": "standard",
+        "prompt": "Chicken",
+        "audioKey": "chicken",
+        "recastText": "Yes! A fluffy white chicken! Cluck, cluck!",
+        "recastAudioKey": "recast_chicken",
+        "cards": [
+          "owl",
+          "chicken",
+          "duck"
+        ],
+        "answer": "chicken"
+      },
+      {
+        "id": "q17_3",
+        "mode": "standard",
+        "prompt": "Bird",
+        "audioKey": "bird",
+        "recastText": "Listen! A little blue bird is singing! Tweet, tweet!",
+        "recastAudioKey": "recast_bird",
+        "cards": [
+          "butterfly",
+          "bird",
+          "bee"
+        ],
+        "answer": "bird"
+      },
+      {
+        "id": "q17_4",
+        "mode": "standard",
+        "prompt": "Butterfly",
+        "audioKey": "butterfly",
+        "recastText": "Yes! A pretty butterfly flying in the garden!",
+        "recastAudioKey": "recast_butterfly",
+        "cards": [
+          "bee",
+          "ladybug",
+          "butterfly"
+        ],
+        "answer": "butterfly"
+      },
+      {
+        "id": "q17_5",
+        "mode": "standard",
+        "prompt": "Bee",
+        "audioKey": "bee",
+        "recastText": "Yes! A busy yellow bee! Buzz, buzz!",
+        "recastAudioKey": "recast_bee",
+        "cards": [
+          "bee",
+          "dragonfly",
+          "butterfly"
+        ],
+        "answer": "bee"
+      },
+      {
+        "id": "q17_6",
+        "mode": "standard",
+        "prompt": "Ladybug",
+        "audioKey": "ladybug",
+        "recastText": "Yes! A cute red ladybug on a green leaf!",
+        "recastAudioKey": "recast_ladybug",
+        "cards": [
+          "dragonfly",
+          "ladybug",
+          "bee"
+        ],
+        "answer": "ladybug"
+      },
+      {
+        "id": "q17_7",
+        "mode": "standard",
+        "prompt": "Dragonfly",
+        "audioKey": "dragonfly",
+        "recastText": "Yes! A green dragonfly with shiny wings!",
+        "recastAudioKey": "recast_dragonfly",
+        "cards": [
+          "ladybug",
+          "owl",
+          "dragonfly"
+        ],
+        "answer": "dragonfly"
+      },
+      {
+        "id": "q17_8",
+        "mode": "standard",
+        "prompt": "Owl",
+        "audioKey": "owl",
+        "recastText": "Yes! A brown owl sitting on a branch! Hoo-hoo!",
+        "recastAudioKey": "recast_owl",
+        "cards": [
+          "owl",
+          "bird",
+          "chicken"
+        ],
+        "answer": "owl"
+      }
+    ]
+  },
+  {
+    "id": "lvl_18",
+    "title": "Colors 2 & Shapes",
+    "tr": "Renkler 2 & Şekiller",
+    "icon": "assets/cards/heart.png",
+    "color": "#FCE7F3",
+    "questions": [
+      {
+        "id": "q18_1",
+        "mode": "standard",
+        "prompt": "Orange",
+        "audioKey": "color_orange",
+        "recastText": "Yes! It is orange! A juicy orange!",
+        "recastAudioKey": "recast_color_orange",
+        "cards": [
+          "orange_color",
+          "purple",
+          "pink"
+        ],
+        "answer": "orange_color"
+      },
+      {
+        "id": "q18_2",
+        "mode": "standard",
+        "prompt": "Purple",
+        "audioKey": "purple",
+        "recastText": "Yes! It is purple! Sweet purple grapes!",
+        "recastAudioKey": "recast_purple",
+        "cards": [
+          "brown",
+          "purple",
+          "orange_color"
+        ],
+        "answer": "purple"
+      },
+      {
+        "id": "q18_3",
+        "mode": "standard",
+        "prompt": "Pink",
+        "audioKey": "pink",
+        "recastText": "Yes! It is pink! A cute pink balloon!",
+        "recastAudioKey": "recast_pink",
+        "cards": [
+          "pink",
+          "brown",
+          "purple"
+        ],
+        "answer": "pink"
+      },
+      {
+        "id": "q18_4",
+        "mode": "standard",
+        "prompt": "Brown",
+        "audioKey": "brown",
+        "recastText": "Yes! It is brown! A cuddly brown bear!",
+        "recastAudioKey": "recast_brown",
+        "cards": [
+          "orange_color",
+          "pink",
+          "brown"
+        ],
+        "answer": "brown"
+      },
+      {
+        "id": "q18_5",
+        "mode": "standard",
+        "prompt": "Circle",
+        "audioKey": "circle",
+        "recastText": "Yes! A round red circle! Like a ball!",
+        "recastAudioKey": "recast_circle",
+        "cards": [
+          "circle",
+          "square",
+          "triangle"
+        ],
+        "answer": "circle"
+      },
+      {
+        "id": "q18_6",
+        "mode": "standard",
+        "prompt": "Square",
+        "audioKey": "square",
+        "recastText": "Yes! A blue square with four sides!",
+        "recastAudioKey": "recast_square",
+        "cards": [
+          "triangle",
+          "square",
+          "heart"
+        ],
+        "answer": "square"
+      },
+      {
+        "id": "q18_7",
+        "mode": "standard",
+        "prompt": "Triangle",
+        "audioKey": "triangle",
+        "recastText": "Yes! A green triangle! One, two, three corners!",
+        "recastAudioKey": "recast_triangle",
+        "cards": [
+          "heart",
+          "circle",
+          "triangle"
+        ],
+        "answer": "triangle"
+      },
+      {
+        "id": "q18_8",
+        "mode": "standard",
+        "prompt": "Heart",
+        "audioKey": "heart",
+        "recastText": "Yes! A red heart! I love you, Pamir!",
+        "recastAudioKey": "recast_heart",
+        "cards": [
+          "square",
+          "heart",
+          "circle"
+        ],
+        "answer": "heart"
+      }
+    ]
+  },
+  {
+    "id": "lvl_19",
+    "title": "Numbers 6-10 & More",
+    "tr": "Sayılar 6-10 & Miktar",
+    "icon": "assets/cards/six.png",
+    "color": "#DBEAFE",
+    "questions": [
+      {
+        "id": "q19_1",
+        "mode": "standard",
+        "prompt": "Six",
+        "audioKey": "six",
+        "recastText": "Yes! Six! Six little red ladybugs!",
+        "recastAudioKey": "recast_six",
+        "cards": [
+          "six",
+          "seven",
+          "eight"
+        ],
+        "answer": "six"
+      },
+      {
+        "id": "q19_2",
+        "mode": "standard",
+        "prompt": "Seven",
+        "audioKey": "seven",
+        "recastText": "Yes! Seven! Seven yellow ducks swimming!",
+        "recastAudioKey": "recast_seven",
+        "cards": [
+          "nine",
+          "seven",
+          "six"
+        ],
+        "answer": "seven"
+      },
+      {
+        "id": "q19_3",
+        "mode": "standard",
+        "prompt": "Eight",
+        "audioKey": "eight",
+        "recastText": "Yes! Eight! Eight yummy red strawberries!",
+        "recastAudioKey": "recast_eight",
+        "cards": [
+          "seven",
+          "ten",
+          "eight"
+        ],
+        "answer": "eight"
+      },
+      {
+        "id": "q19_4",
+        "mode": "standard",
+        "prompt": "Nine",
+        "audioKey": "nine",
+        "recastText": "Yes! Nine! Nine colorful butterflies!",
+        "recastAudioKey": "recast_nine",
+        "cards": [
+          "nine",
+          "eight",
+          "ten"
+        ],
+        "answer": "nine"
+      },
+      {
+        "id": "q19_5",
+        "mode": "standard",
+        "prompt": "Ten",
+        "audioKey": "ten",
+        "recastText": "Yes! Ten! Ten shining yellow stars!",
+        "recastAudioKey": "recast_ten",
+        "cards": [
+          "six",
+          "nine",
+          "ten"
+        ],
+        "answer": "ten"
+      },
+      {
+        "id": "q19_6",
+        "mode": "standard",
+        "prompt": "Many",
+        "audioKey": "many",
+        "recastText": "Whoa! So many colorful blocks and balls!",
+        "recastAudioKey": "recast_many",
+        "cards": [
+          "many",
+          "all_gone",
+          "six"
+        ],
+        "answer": "many"
+      },
+      {
+        "id": "q19_7",
+        "mode": "standard",
+        "prompt": "More",
+        "audioKey": "more",
+        "recastText": "Yes! More blocks, please! Put more in the bowl!",
+        "recastAudioKey": "recast_more",
+        "cards": [
+          "all_gone",
+          "more",
+          "seven"
+        ],
+        "answer": "more"
+      },
+      {
+        "id": "q19_8",
+        "mode": "standard",
+        "prompt": "All gone",
+        "audioKey": "all_gone",
+        "recastText": "All gone! The bowl is empty! Good job eating!",
+        "recastAudioKey": "recast_all_gone",
+        "cards": [
+          "many",
+          "more",
+          "all_gone"
+        ],
+        "answer": "all_gone"
+      }
+    ]
+  },
+  {
+    "id": "lvl_20",
+    "title": "Home & Room",
+    "tr": "Ev Eşyaları & Oyuncak",
+    "icon": "assets/cards/puzzle.png",
+    "color": "#FEF3C7",
+    "questions": [
+      {
+        "id": "q20_1",
+        "mode": "standard",
+        "prompt": "Puzzle",
+        "audioKey": "puzzle",
+        "recastText": "Yes! Let's do a puzzle! Put the piece here, it fits!",
+        "recastAudioKey": "recast_puzzle",
+        "cards": [
+          "puzzle",
+          "doll",
+          "crayon"
+        ],
+        "answer": "puzzle"
+      },
+      {
+        "id": "q20_2",
+        "mode": "standard",
+        "prompt": "Doll",
+        "audioKey": "doll",
+        "recastText": "Yes! A cute baby doll!",
+        "recastAudioKey": "recast_doll",
+        "cards": [
+          "tower",
+          "doll",
+          "box"
+        ],
+        "answer": "doll"
+      },
+      {
+        "id": "q20_3",
+        "mode": "standard",
+        "prompt": "Crayon",
+        "audioKey": "crayon",
+        "recastText": "Yes! Colorful crayons! Let's draw a picture!",
+        "recastAudioKey": "recast_crayon",
+        "cards": [
+          "puzzle",
+          "chair",
+          "crayon"
+        ],
+        "answer": "crayon"
+      },
+      {
+        "id": "q20_4",
+        "mode": "standard",
+        "prompt": "Tower",
+        "audioKey": "tower",
+        "recastText": "Yes! Look! A tall block tower!",
+        "recastAudioKey": "recast_tower",
+        "cards": [
+          "tower",
+          "table",
+          "bed"
+        ],
+        "answer": "tower"
+      },
+      {
+        "id": "q20_5",
+        "mode": "standard",
+        "prompt": "Chair",
+        "audioKey": "chair",
+        "recastText": "Yes! Climb up on your chair!",
+        "recastAudioKey": "recast_chair",
+        "cards": [
+          "bed",
+          "chair",
+          "door"
+        ],
+        "answer": "chair"
+      },
+      {
+        "id": "q20_6",
+        "mode": "standard",
+        "prompt": "Table",
+        "audioKey": "table",
+        "recastText": "Yes! Come to the table! Dinner is ready!",
+        "recastAudioKey": "recast_table",
+        "cards": [
+          "table",
+          "window",
+          "light"
+        ],
+        "answer": "table"
+      },
+      {
+        "id": "q20_7",
+        "mode": "standard",
+        "prompt": "Bed",
+        "audioKey": "bed",
+        "recastText": "Yes! A cozy soft bed! Time for bed!",
+        "recastAudioKey": "recast_bed",
+        "cards": [
+          "chair",
+          "towel",
+          "bed"
+        ],
+        "answer": "bed"
+      },
+      {
+        "id": "q20_8",
+        "mode": "standard",
+        "prompt": "Box",
+        "audioKey": "box",
+        "recastText": "Yes! Clean up time! Put the toys back in the box!",
+        "recastAudioKey": "recast_box",
+        "cards": [
+          "box",
+          "puzzle",
+          "tower"
+        ],
+        "answer": "box"
+      },
+      {
+        "id": "q20_9",
+        "mode": "standard",
+        "prompt": "Door",
+        "audioKey": "door",
+        "recastText": "Knock, knock! Open the door!",
+        "recastAudioKey": "recast_door",
+        "cards": [
+          "window",
+          "door",
+          "light"
+        ],
+        "answer": "door"
+      },
+      {
+        "id": "q20_10",
+        "mode": "standard",
+        "prompt": "Window",
+        "audioKey": "window",
+        "recastText": "Yes! Look out the window! I see the sun!",
+        "recastAudioKey": "recast_window",
+        "cards": [
+          "door",
+          "towel",
+          "window"
+        ],
+        "answer": "window"
+      },
+      {
+        "id": "q20_11",
+        "mode": "standard",
+        "prompt": "Light",
+        "audioKey": "light",
+        "recastText": "Yes! A bright warm light! Turn off the lights at night!",
+        "recastAudioKey": "recast_light",
+        "cards": [
+          "light",
+          "table",
+          "doll"
+        ],
+        "answer": "light"
+      },
+      {
+        "id": "q20_12",
+        "mode": "standard",
+        "prompt": "Towel",
+        "audioKey": "towel",
+        "recastText": "Yes! Dry your hands with the soft towel!",
+        "recastAudioKey": "recast_towel",
+        "cards": [
+          "crayon",
+          "box",
+          "towel"
+        ],
+        "answer": "towel"
+      }
+    ]
+  },
+  {
+    "id": "lvl_21",
+    "title": "Kitchen & Meal",
+    "tr": "Sofra & Yemekler",
+    "icon": "assets/cards/soup.png",
+    "color": "#FFE4E6",
+    "questions": [
+      {
+        "id": "q21_1",
+        "mode": "standard",
+        "prompt": "Fork",
+        "audioKey": "fork",
+        "recastText": "Yes! Use your fork to eat your food!",
+        "recastAudioKey": "recast_fork",
+        "cards": [
+          "fork",
+          "cup",
+          "plate"
+        ],
+        "answer": "fork"
+      },
+      {
+        "id": "q21_2",
+        "mode": "standard",
+        "prompt": "Cup",
+        "audioKey": "cup",
+        "recastText": "Yes! A blue cup! Drink from your cup!",
+        "recastAudioKey": "recast_cup",
+        "cards": [
+          "plate",
+          "cup",
+          "juice"
+        ],
+        "answer": "cup"
+      },
+      {
+        "id": "q21_3",
+        "mode": "standard",
+        "prompt": "Plate",
+        "audioKey": "plate",
+        "recastText": "Yes! A clean round plate!",
+        "recastAudioKey": "recast_plate",
+        "cards": [
+          "fork",
+          "soup",
+          "plate"
+        ],
+        "answer": "plate"
+      },
+      {
+        "id": "q21_4",
+        "mode": "standard",
+        "prompt": "Juice",
+        "audioKey": "juice",
+        "recastText": "Mmm, yummy orange juice! Sip, sip!",
+        "recastAudioKey": "recast_juice",
+        "cards": [
+          "juice",
+          "rice",
+          "cup"
+        ],
+        "answer": "juice"
+      },
+      {
+        "id": "q21_5",
+        "mode": "standard",
+        "prompt": "Soup",
+        "audioKey": "soup",
+        "recastText": "Mmm, this soup is yummy! Wait, it is hot! Blow on it!",
+        "recastAudioKey": "recast_soup",
+        "cards": [
+          "chicken_food",
+          "soup",
+          "ice_cream"
+        ],
+        "answer": "soup"
+      },
+      {
+        "id": "q21_6",
+        "mode": "standard",
+        "prompt": "Rice",
+        "audioKey": "rice",
+        "recastText": "Yes! A bowl of yummy white rice!",
+        "recastAudioKey": "recast_rice",
+        "cards": [
+          "rice",
+          "fork",
+          "juice"
+        ],
+        "answer": "rice"
+      },
+      {
+        "id": "q21_7",
+        "mode": "standard",
+        "prompt": "Chicken",
+        "audioKey": "chicken_food",
+        "recastText": "Mmm, yummy roasted chicken! Chew your food well!",
+        "recastAudioKey": "recast_chicken_food",
+        "cards": [
+          "ice_cream",
+          "plate",
+          "chicken_food"
+        ],
+        "answer": "chicken_food"
+      },
+      {
+        "id": "q21_8",
+        "mode": "standard",
+        "prompt": "Ice cream",
+        "audioKey": "ice_cream",
+        "recastText": "Yummy sweet ice cream! Cold and delicious!",
+        "recastAudioKey": "recast_ice_cream",
+        "cards": [
+          "soup",
+          "ice_cream",
+          "rice"
+        ],
+        "answer": "ice_cream"
+      }
+    ]
+  },
+  {
+    "id": "lvl_22",
+    "title": "Body 2 & Clothes",
+    "tr": "Vücudumuz 2 & Giyinme",
+    "icon": "assets/cards/pajamas.png",
+    "color": "#F3E8FF",
+    "questions": [
+      {
+        "id": "q22_1",
+        "mode": "standard",
+        "prompt": "Hair",
+        "audioKey": "hair",
+        "recastText": "Yes! Curly brown hair! Let's brush your hair!",
+        "recastAudioKey": "recast_hair",
+        "cards": [
+          "hair",
+          "ears",
+          "mouth"
+        ],
+        "answer": "hair"
+      },
+      {
+        "id": "q22_2",
+        "mode": "standard",
+        "prompt": "Where are your ears?",
+        "audioKey": "where_ears",
+        "recastText": "Yes! Two ears to listen! I hear a bird!",
+        "recastAudioKey": "recast_ears",
+        "cards": [
+          "teeth",
+          "ears",
+          "tummy"
+        ],
+        "answer": "ears"
+      },
+      {
+        "id": "q22_3",
+        "mode": "standard",
+        "prompt": "Mouth",
+        "audioKey": "mouth",
+        "recastText": "Yes! Open your mouth wide! Aaaah!",
+        "recastAudioKey": "recast_mouth",
+        "cards": [
+          "mouth",
+          "knees",
+          "hair"
+        ],
+        "answer": "mouth"
+      },
+      {
+        "id": "q22_4",
+        "mode": "standard",
+        "prompt": "Brush your teeth",
+        "audioKey": "brush_teeth",
+        "recastText": "Yes! Brush your teeth up and down! Clean white teeth!",
+        "recastAudioKey": "recast_teeth",
+        "cards": [
+          "ears",
+          "teeth",
+          "mouth"
+        ],
+        "answer": "teeth"
+      },
+      {
+        "id": "q22_5",
+        "mode": "standard",
+        "prompt": "Tummy",
+        "audioKey": "tummy",
+        "recastText": "Tickle, tickle your tummy!",
+        "recastAudioKey": "recast_tummy",
+        "cards": [
+          "tummy",
+          "knees",
+          "pants"
+        ],
+        "answer": "tummy"
+      },
+      {
+        "id": "q22_6",
+        "mode": "standard",
+        "prompt": "Where are your knees?",
+        "audioKey": "where_knees",
+        "recastText": "Yes! Touch your knees!",
+        "recastAudioKey": "recast_knees",
+        "cards": [
+          "socks",
+          "knees",
+          "ears"
+        ],
+        "answer": "knees"
+      },
+      {
+        "id": "q22_7",
+        "mode": "standard",
+        "prompt": "Pants",
+        "audioKey": "pants",
+        "recastText": "Yes! Put on your pants! One leg, two legs!",
+        "recastAudioKey": "recast_pants",
+        "cards": [
+          "pants",
+          "jacket",
+          "pajamas"
+        ],
+        "answer": "pants"
+      },
+      {
+        "id": "q22_8",
+        "mode": "standard",
+        "prompt": "Socks",
+        "audioKey": "socks",
+        "recastText": "Yes! Colorful striped socks! Put on your socks!",
+        "recastAudioKey": "recast_socks",
+        "cards": [
+          "jacket",
+          "socks",
+          "pants"
+        ],
+        "answer": "socks"
+      },
+      {
+        "id": "q22_9",
+        "mode": "standard",
+        "prompt": "Jacket",
+        "audioKey": "jacket",
+        "recastText": "Yes! Put on your jacket and zip it up!",
+        "recastAudioKey": "recast_jacket",
+        "cards": [
+          "pajamas",
+          "socks",
+          "jacket"
+        ],
+        "answer": "jacket"
+      },
+      {
+        "id": "q22_10",
+        "mode": "standard",
+        "prompt": "Pajamas",
+        "audioKey": "pajamas",
+        "recastText": "Yes! Starry blue pajamas! Time for bed, good night!",
+        "recastAudioKey": "recast_pajamas",
+        "cards": [
+          "pajamas",
+          "pants",
+          "jacket"
+        ],
+        "answer": "pajamas"
+      }
+    ]
+  },
+  {
+    "id": "lvl_23",
+    "title": "Nature & Park",
+    "tr": "Doğa & Park",
+    "icon": "assets/cards/park.png",
+    "color": "#DCFCE7",
+    "questions": [
+      {
+        "id": "q23_1",
+        "mode": "standard",
+        "prompt": "Tree",
+        "audioKey": "tree",
+        "recastText": "Yes! A big green tree with a red apple!",
+        "recastAudioKey": "recast_tree",
+        "cards": [
+          "tree",
+          "flower",
+          "leaf"
+        ],
+        "answer": "tree"
+      },
+      {
+        "id": "q23_2",
+        "mode": "standard",
+        "prompt": "Flower",
+        "audioKey": "flower",
+        "recastText": "Yes! A pretty colorful flower! Smell the flower!",
+        "recastAudioKey": "recast_flower",
+        "cards": [
+          "grass",
+          "flower",
+          "stone"
+        ],
+        "answer": "flower"
+      },
+      {
+        "id": "q23_3",
+        "mode": "standard",
+        "prompt": "Leaf",
+        "audioKey": "leaf",
+        "recastText": "Yes! A green leaf with little water drops!",
+        "recastAudioKey": "recast_leaf",
+        "cards": [
+          "mud",
+          "tree",
+          "leaf"
+        ],
+        "answer": "leaf"
+      },
+      {
+        "id": "q23_4",
+        "mode": "standard",
+        "prompt": "Grass",
+        "audioKey": "grass",
+        "recastText": "Yes! Soft green grass!",
+        "recastAudioKey": "recast_grass",
+        "cards": [
+          "grass",
+          "sand",
+          "stone"
+        ],
+        "answer": "grass"
+      },
+      {
+        "id": "q23_5",
+        "mode": "standard",
+        "prompt": "Stone",
+        "audioKey": "stone",
+        "recastText": "Yes! A smooth gray stone!",
+        "recastAudioKey": "recast_stone",
+        "cards": [
+          "flower",
+          "stone",
+          "mud"
+        ],
+        "answer": "stone"
+      },
+      {
+        "id": "q23_6",
+        "mode": "standard",
+        "prompt": "Mud",
+        "audioKey": "mud",
+        "recastText": "Splish-splash! Brown mud! Don't get dirty!",
+        "recastAudioKey": "recast_mud",
+        "cards": [
+          "sand",
+          "leaf",
+          "mud"
+        ],
+        "answer": "mud"
+      },
+      {
+        "id": "q23_7",
+        "mode": "standard",
+        "prompt": "Sand",
+        "audioKey": "sand",
+        "recastText": "Yes! Dig the sand with the shovel and bucket!",
+        "recastAudioKey": "recast_sand",
+        "cards": [
+          "sand",
+          "park",
+          "grass"
+        ],
+        "answer": "sand"
+      },
+      {
+        "id": "q23_8",
+        "mode": "standard",
+        "prompt": "Park",
+        "audioKey": "park",
+        "recastText": "Yay, the park! Climb up the ladder and go down the slide!",
+        "recastAudioKey": "recast_park",
+        "cards": [
+          "tree",
+          "mud",
+          "park"
+        ],
+        "answer": "park"
+      }
+    ]
+  },
+  {
+    "id": "lvl_24",
+    "title": "Opposites",
+    "tr": "Zıt Kavramlar (v2)",
+    "icon": "assets/cards/big_1.png",
+    "color": "#E0F2FE",
+    "badge": "⚖️ Zıt",
+    "questions": [
+      {
+        "id": "q24_1",
+        "mode": "concept_compare",
+        "prompt": "Which one is big? The big bear!",
+        "audioKey": "opp_big_1",
+        "recastText": "Yes! The bear is big, and the mouse is small!",
+        "recastAudioKey": "recast_opp_big_1",
+        "cards": [
+          "big_1",
+          "small_1",
+          "fast_1"
+        ],
+        "answer": "big_1"
+      },
+      {
+        "id": "q24_2",
+        "mode": "concept_compare",
+        "prompt": "Which one is small? The small chick!",
+        "audioKey": "opp_small_2",
+        "recastText": "Yes! A tiny small chick! The elephant is big!",
+        "recastAudioKey": "recast_opp_small_2",
+        "cards": [
+          "big_2",
+          "small_2",
+          "slow_2"
+        ],
+        "answer": "small_2"
+      },
+      {
+        "id": "q24_3",
+        "mode": "concept_compare",
+        "prompt": "Who is going fast?",
+        "audioKey": "opp_fast_1",
+        "recastText": "Vroom! The sport car goes super fast! The snail is slow!",
+        "recastAudioKey": "recast_opp_fast_1",
+        "cards": [
+          "slow_1",
+          "fast_1",
+          "empty_1"
+        ],
+        "answer": "fast_1"
+      },
+      {
+        "id": "q24_4",
+        "mode": "concept_compare",
+        "prompt": "Who is going slow?",
+        "audioKey": "opp_slow_2",
+        "recastText": "Yes! The turtle walks slow, and the rabbit runs fast!",
+        "recastAudioKey": "recast_opp_slow_2",
+        "cards": [
+          "fast_2",
+          "slow_2",
+          "big_2"
+        ],
+        "answer": "slow_2"
+      },
+      {
+        "id": "q24_5",
+        "mode": "concept_compare",
+        "prompt": "Which glass is full?",
+        "audioKey": "opp_full_1",
+        "recastText": "Yes! This glass is full of yummy berries! That one is empty!",
+        "recastAudioKey": "recast_opp_full_1",
+        "cards": [
+          "full_1",
+          "empty_1",
+          "cold_1"
+        ],
+        "answer": "full_1"
+      },
+      {
+        "id": "q24_6",
+        "mode": "concept_compare",
+        "prompt": "Which wagon is empty?",
+        "audioKey": "opp_empty_2",
+        "recastText": "Yes! The wagon is empty! All the toys are out!",
+        "recastAudioKey": "recast_opp_empty_2",
+        "cards": [
+          "full_2",
+          "empty_2",
+          "hot_2"
+        ],
+        "answer": "empty_2"
+      },
+      {
+        "id": "q24_7",
+        "mode": "concept_compare",
+        "prompt": "Which one is hot? Blow on it!",
+        "audioKey": "opp_hot_2",
+        "recastText": "Careful, the soup is hot! Blow on it: ffff!",
+        "recastAudioKey": "recast_opp_hot_2",
+        "cards": [
+          "cold_2",
+          "hot_2",
+          "clean_2"
+        ],
+        "answer": "hot_2"
+      },
+      {
+        "id": "q24_8",
+        "mode": "concept_compare",
+        "prompt": "Which one is cold?",
+        "audioKey": "opp_cold_1",
+        "recastText": "Brrr! Ice is cold! Hot cocoa is hot!",
+        "recastAudioKey": "recast_opp_cold_1",
+        "cards": [
+          "hot_1",
+          "cold_1",
+          "full_1"
+        ],
+        "answer": "cold_1"
+      },
+      {
+        "id": "q24_9",
+        "mode": "concept_compare",
+        "prompt": "Which puppy is dirty?",
+        "audioKey": "opp_dirty_1",
+        "recastText": "Oh no! The puppy played in the mud and got dirty! Let's wash him!",
+        "recastAudioKey": "recast_opp_dirty_1",
+        "cards": [
+          "clean_1",
+          "dirty_1",
+          "open_1"
+        ],
+        "answer": "dirty_1"
+      },
+      {
+        "id": "q24_10",
+        "mode": "concept_compare",
+        "prompt": "Which car is clean?",
+        "audioKey": "opp_clean_2",
+        "recastText": "Sparkle, sparkle! The blue car is clean!",
+        "recastAudioKey": "recast_opp_clean_2",
+        "cards": [
+          "dirty_2",
+          "clean_2",
+          "close_2"
+        ],
+        "answer": "clean_2"
+      },
+      {
+        "id": "q24_11",
+        "mode": "concept_compare",
+        "prompt": "Which book is open?",
+        "audioKey": "opp_open_2",
+        "recastText": "Yes! The storybook is open! Let's read!",
+        "recastAudioKey": "recast_opp_open_2",
+        "cards": [
+          "close_2",
+          "open_2",
+          "wet_2"
+        ],
+        "answer": "open_2"
+      },
+      {
+        "id": "q24_12",
+        "mode": "concept_compare",
+        "prompt": "Which box is closed?",
+        "audioKey": "opp_close_1",
+        "recastText": "Yes! The treasure box is closed! Can you open it?",
+        "recastAudioKey": "recast_opp_close_1",
+        "cards": [
+          "open_1",
+          "close_1",
+          "dry_1"
+        ],
+        "answer": "close_1"
+      },
+      {
+        "id": "q24_13",
+        "mode": "concept_compare",
+        "prompt": "Who is wet in the rain?",
+        "audioKey": "opp_wet_2",
+        "recastText": "Splash! Wet in the rain! And sunny is dry!",
+        "recastAudioKey": "recast_opp_wet_2",
+        "cards": [
+          "dry_2",
+          "wet_2",
+          "clean_2"
+        ],
+        "answer": "wet_2"
+      },
+      {
+        "id": "q24_14",
+        "mode": "concept_compare",
+        "prompt": "Which umbrella is dry?",
+        "audioKey": "opp_dry_1",
+        "recastText": "Yes! Under the warm sun, the umbrella is dry!",
+        "recastAudioKey": "recast_opp_dry_1",
+        "cards": [
+          "wet_1",
+          "dry_1",
+          "dirty_1"
+        ],
+        "answer": "dry_1"
+      }
+    ]
+  },
+  {
+    "id": "lvl_25",
+    "title": "Where Is It?",
+    "tr": "Yer & Yön (In/On/Under/Behind)",
+    "icon": "assets/cards/in_1.png",
+    "color": "#FEF9C3",
+    "badge": "📍 Nerede?",
+    "questions": [
+      {
+        "id": "q25_1",
+        "mode": "concept_compare",
+        "prompt": "Where is the cat? In the box!",
+        "audioKey": "prep_in_1",
+        "recastText": "Yes! The cat is in the box!",
+        "recastAudioKey": "recast_prep_in_1",
+        "cards": [
+          "in_1",
+          "on_1",
+          "under_1"
+        ],
+        "answer": "in_1"
+      },
+      {
+        "id": "q25_2",
+        "mode": "concept_compare",
+        "prompt": "Where is the cat? On the chair!",
+        "audioKey": "prep_on_1",
+        "recastText": "Yes! The cat is sitting on the chair!",
+        "recastAudioKey": "recast_prep_on_1",
+        "cards": [
+          "under_2",
+          "on_1",
+          "behind_1"
+        ],
+        "answer": "on_1"
+      },
+      {
+        "id": "q25_3",
+        "mode": "concept_compare",
+        "prompt": "Where is the dog? Under the table!",
+        "audioKey": "prep_under_1",
+        "recastText": "Yes! The puppy is hiding under the table!",
+        "recastAudioKey": "recast_prep_under_1",
+        "cards": [
+          "in_4",
+          "on_4",
+          "under_1"
+        ],
+        "answer": "under_1"
+      },
+      {
+        "id": "q25_4",
+        "mode": "concept_compare",
+        "prompt": "Where is the rabbit? Behind the bush!",
+        "audioKey": "prep_behind_1",
+        "recastText": "Peek-a-boo! The rabbit is behind the green bush!",
+        "recastAudioKey": "recast_prep_behind_1",
+        "cards": [
+          "behind_1",
+          "in_3",
+          "under_3"
+        ],
+        "answer": "behind_1"
+      },
+      {
+        "id": "q25_5",
+        "mode": "concept_compare",
+        "prompt": "Where is the fish? In the bowl!",
+        "audioKey": "prep_in_2",
+        "recastText": "Yes! The orange fish is swimming in the bowl!",
+        "recastAudioKey": "recast_prep_in_2",
+        "cards": [
+          "on_3",
+          "in_2",
+          "behind_4"
+        ],
+        "answer": "in_2"
+      },
+      {
+        "id": "q25_6",
+        "mode": "concept_compare",
+        "prompt": "Where is the bird? On the branch!",
+        "audioKey": "prep_on_2",
+        "recastText": "Yes! The little bird is on the branch!",
+        "recastAudioKey": "recast_prep_on_2",
+        "cards": [
+          "on_2",
+          "under_4",
+          "in_3"
+        ],
+        "answer": "on_2"
+      },
+      {
+        "id": "q25_7",
+        "mode": "concept_compare",
+        "prompt": "Where is the ball? Under the chair!",
+        "audioKey": "prep_under_4",
+        "recastText": "There it is! The ball rolled under the chair!",
+        "recastAudioKey": "recast_prep_under_4",
+        "cards": [
+          "behind_2",
+          "on_4",
+          "under_4"
+        ],
+        "answer": "under_4"
+      },
+      {
+        "id": "q25_8",
+        "mode": "concept_compare",
+        "prompt": "Where is the cat? Behind the curtain!",
+        "audioKey": "prep_behind_3",
+        "recastText": "Peek-a-boo! Kitty is hiding behind the curtain!",
+        "recastAudioKey": "recast_prep_behind_3",
+        "cards": [
+          "in_1",
+          "behind_3",
+          "under_2"
+        ],
+        "answer": "behind_3"
+      },
+      {
+        "id": "q25_9",
+        "mode": "concept_compare",
+        "prompt": "Where is Teddy? In the basket!",
+        "audioKey": "prep_in_3",
+        "recastText": "Yes! Teddy bear is sitting in the basket!",
+        "recastAudioKey": "recast_prep_in_3",
+        "cards": [
+          "in_3",
+          "on_3",
+          "behind_2"
+        ],
+        "answer": "in_3"
+      },
+      {
+        "id": "q25_10",
+        "mode": "concept_compare",
+        "prompt": "Where is the apple? On the book!",
+        "audioKey": "prep_on_4",
+        "recastText": "Yes! A red apple on the book!",
+        "recastAudioKey": "recast_prep_on_4",
+        "cards": [
+          "under_3",
+          "behind_4",
+          "on_4"
+        ],
+        "answer": "on_4"
+      },
+      {
+        "id": "q25_11",
+        "mode": "concept_compare",
+        "prompt": "Where is the snail? Under the leaf!",
+        "audioKey": "prep_under_3",
+        "recastText": "Yes! The little snail is under the big green leaf!",
+        "recastAudioKey": "recast_prep_under_3",
+        "cards": [
+          "in_4",
+          "under_3",
+          "on_2"
+        ],
+        "answer": "under_3"
+      },
+      {
+        "id": "q25_12",
+        "mode": "concept_compare",
+        "prompt": "Where is the mouse? Behind the cheese!",
+        "audioKey": "prep_behind_4",
+        "recastText": "Yes! The little mouse is behind the yellow cheese!",
+        "recastAudioKey": "recast_prep_behind_4",
+        "cards": [
+          "behind_4",
+          "in_2",
+          "under_1"
+        ],
+        "answer": "behind_4"
+      }
+    ]
+  },
+  {
+    "id": "lvl_26",
+    "title": "Actions & Feelings 2",
+    "tr": "Eylemler & Haller (v2)",
+    "icon": "assets/cards/dig_1.png",
+    "color": "#FCE7F3",
+    "badge": "🏃 Eylem",
+    "questions": [
+      {
+        "id": "q26_1",
+        "mode": "standard",
+        "prompt": "Dig",
+        "audioKey": "act_dig",
+        "recastText": "Dig, dig, dig in the dirt with a shovel!",
+        "recastAudioKey": "recast_act_dig",
+        "cards": [
+          "dig_1",
+          "load_1",
+          "build_1"
+        ],
+        "answer": "dig_1"
+      },
+      {
+        "id": "q26_2",
+        "mode": "standard",
+        "prompt": "Load the truck",
+        "audioKey": "act_load",
+        "recastText": "Yes! Load the colorful blocks into the dump truck!",
+        "recastAudioKey": "recast_act_load",
+        "cards": [
+          "dump_1",
+          "load_1",
+          "fix_1"
+        ],
+        "answer": "load_1"
+      },
+      {
+        "id": "q26_3",
+        "mode": "standard",
+        "prompt": "Dump it out",
+        "audioKey": "act_dump",
+        "recastText": "Dump it out! All the blocks tumble down!",
+        "recastAudioKey": "recast_act_dump",
+        "cards": [
+          "load_2",
+          "dig_2",
+          "dump_1"
+        ],
+        "answer": "dump_1"
+      },
+      {
+        "id": "q26_4",
+        "mode": "standard",
+        "prompt": "Build a tower",
+        "audioKey": "act_build",
+        "recastText": "Yes! Let's build a big tower together!",
+        "recastAudioKey": "recast_act_build",
+        "cards": [
+          "build_1",
+          "wash_1",
+          "eat_1"
+        ],
+        "answer": "build_1"
+      },
+      {
+        "id": "q26_5",
+        "mode": "standard",
+        "prompt": "Fix the car",
+        "audioKey": "act_fix",
+        "recastText": "Uh-oh, the car is broken! Let's fix it!",
+        "recastAudioKey": "recast_act_fix",
+        "cards": [
+          "brush_1",
+          "fix_1",
+          "drink_1"
+        ],
+        "answer": "fix_1"
+      },
+      {
+        "id": "q26_6",
+        "mode": "standard",
+        "prompt": "Wash your hands",
+        "audioKey": "act_wash",
+        "recastText": "Rub your hands with soap and water! Nice and clean!",
+        "recastAudioKey": "recast_act_wash",
+        "cards": [
+          "wash_1",
+          "eat_2",
+          "build_2"
+        ],
+        "answer": "wash_1"
+      },
+      {
+        "id": "q26_7",
+        "mode": "standard",
+        "prompt": "Brush",
+        "audioKey": "act_brush",
+        "recastText": "Yes! Brush your teeth up and down!",
+        "recastAudioKey": "recast_act_brush",
+        "cards": [
+          "drink_2",
+          "wash_2",
+          "brush_1"
+        ],
+        "answer": "brush_1"
+      },
+      {
+        "id": "q26_8",
+        "mode": "standard",
+        "prompt": "Eat",
+        "audioKey": "act_eat",
+        "recastText": "Mmm, yummy watermelon! Take a big bite!",
+        "recastAudioKey": "recast_act_eat",
+        "cards": [
+          "eat_1",
+          "thirsty_1",
+          "scared_1"
+        ],
+        "answer": "eat_1"
+      },
+      {
+        "id": "q26_9",
+        "mode": "standard",
+        "prompt": "Drink",
+        "audioKey": "act_drink",
+        "recastText": "Yes! Drink your water! Glug, glug, glug!",
+        "recastAudioKey": "recast_act_drink",
+        "cards": [
+          "hungry_1",
+          "drink_1",
+          "surprised_1"
+        ],
+        "answer": "drink_1"
+      },
+      {
+        "id": "q26_10",
+        "mode": "standard",
+        "prompt": "Hungry",
+        "audioKey": "feel_hungry",
+        "recastText": "Rub your tummy! I am hungry, time to eat!",
+        "recastAudioKey": "recast_feel_hungry",
+        "cards": [
+          "hungry_1",
+          "scared_2",
+          "silly_1"
+        ],
+        "answer": "hungry_1"
+      },
+      {
+        "id": "q26_11",
+        "mode": "standard",
+        "prompt": "Thirsty",
+        "audioKey": "feel_thirsty",
+        "recastText": "Yes! Thirsty! Water, please!",
+        "recastAudioKey": "recast_feel_thirsty",
+        "cards": [
+          "surprised_2",
+          "thirsty_1",
+          "fix_2"
+        ],
+        "answer": "thirsty_1"
+      },
+      {
+        "id": "q26_12",
+        "mode": "standard",
+        "prompt": "Scared",
+        "audioKey": "feel_scared",
+        "recastText": "Oh no, scared! It is okay, I am right here!",
+        "recastAudioKey": "recast_feel_scared",
+        "cards": [
+          "silly_2",
+          "eat_2",
+          "scared_1"
+        ],
+        "answer": "scared_1"
+      },
+      {
+        "id": "q26_13",
+        "mode": "standard",
+        "prompt": "Surprised",
+        "audioKey": "feel_surprised",
+        "recastText": "Whoa! Surprised! Wow, a present!",
+        "recastAudioKey": "recast_feel_surprised",
+        "cards": [
+          "surprised_1",
+          "hungry_2",
+          "wash_2"
+        ],
+        "answer": "surprised_1"
+      },
+      {
+        "id": "q26_14",
+        "mode": "standard",
+        "prompt": "Silly",
+        "audioKey": "feel_silly",
+        "recastText": "Haha! Making a funny silly face!",
+        "recastAudioKey": "recast_feel_silly",
+        "cards": [
+          "thirsty_2",
+          "scared_2",
+          "silly_1"
+        ],
+        "answer": "silly_1"
+      }
+    ]
+  },
+  {
+    "id": "lvl_routine_1",
+    "title": "Teddy's Day",
+    "tr": "Ayıcığa Yardım Et (v2)",
+    "icon": "assets/cards/teddy_bear.png",
+    "color": "#FEF3C7",
+    "badge": "🧸 Görev",
+    "questions": [
+      {
+        "id": "qr_1",
+        "mode": "routine_task",
+        "taskImage": "hungry_1",
+        "taskSuccessImage": "eat_1",
+        "prompt": "Teddy is hungry! Give Teddy a yummy banana, please!",
+        "audioKey": "rt_hungry_banana",
+        "recastText": "Nom nom! Yummy yellow banana! Thank you, Pamir!",
+        "recastAudioKey": "recast_rt_hungry_banana",
+        "cards": [
+          "banana",
+          "ball",
+          "shoes"
+        ],
+        "answer": "banana"
+      },
+      {
+        "id": "qr_2",
+        "mode": "routine_task",
+        "taskImage": "thirsty_1",
+        "taskSuccessImage": "drink_1",
+        "prompt": "I am thirsty! Give me water, please!",
+        "audioKey": "rt_thirsty_water",
+        "recastText": "Thank you! Fresh cold water! Aaaah!",
+        "recastAudioKey": "recast_rt_thirsty_water",
+        "cards": [
+          "book",
+          "water",
+          "crayon"
+        ],
+        "answer": "water"
+      },
+      {
+        "id": "qr_3",
+        "mode": "routine_task",
+        "taskImage": "dirty_2",
+        "taskSuccessImage": "clean_2",
+        "prompt": "Oh no, the blue car is dirty! Let's wash it!",
+        "audioKey": "rt_dirty_car",
+        "recastText": "Wash, wash, wash! Now the blue car is clean and shiny!",
+        "recastAudioKey": "recast_rt_dirty_car",
+        "cards": [
+          "wash_1",
+          "sleep",
+          "soup"
+        ],
+        "answer": "wash_1"
+      },
+      {
+        "id": "qr_4",
+        "mode": "routine_task",
+        "taskImage": "sleepy",
+        "taskSuccessImage": "pajamas",
+        "prompt": "Time for bed! Put on your pajamas!",
+        "audioKey": "rt_sleepy_pajamas",
+        "recastText": "Cozy pajamas on! Good night, sweet dreams!",
+        "recastAudioKey": "recast_rt_sleepy_pajamas",
+        "cards": [
+          "dump_truck",
+          "pajamas",
+          "fork"
+        ],
+        "answer": "pajamas"
+      },
+      {
+        "id": "qr_5",
+        "mode": "routine_task",
+        "taskImage": "many",
+        "taskSuccessImage": "box",
+        "prompt": "Clean up time! Put the toys back in the box!",
+        "audioKey": "rt_cleanup_box",
+        "recastText": "Good job! All the toys are in the box!",
+        "recastAudioKey": "recast_rt_cleanup_box",
+        "cards": [
+          "box",
+          "ice_cream",
+          "shark"
+        ],
+        "answer": "box"
+      }
+    ]
+  },
+  {
+    "id": "lvl_sound_1",
+    "title": "Guess the Sound",
+    "tr": "Sesle Tahmin (v2)",
+    "icon": "assets/cards/cow.png",
+    "color": "#FEF3C7",
+    "badge": "🔊 Ses",
+    "questions": [
+      {
+        "id": "qs_1",
+        "mode": "sound_match",
+        "prompt": "Moo! Who says moo? Show me the cow!",
+        "audioKey": "snd_cow",
+        "recastText": "Yes! The cow says moo!",
+        "recastAudioKey": "recast_snd_cow",
+        "cards": [
+          "cow",
+          "cat",
+          "dog"
+        ],
+        "answer": "cow"
+      },
+      {
+        "id": "qs_2",
+        "mode": "sound_match",
+        "prompt": "Roar! Who says roar? Show me the lion!",
+        "audioKey": "snd_lion",
+        "recastText": "Yes! The big lion says roar!",
+        "recastAudioKey": "recast_snd_lion",
+        "cards": [
+          "rabbit",
+          "lion",
+          "sheep"
+        ],
+        "answer": "lion"
+      },
+      {
+        "id": "qs_3",
+        "mode": "sound_match",
+        "prompt": "Wee-ooo, wee-ooo! What sound does the fire truck make?",
+        "audioKey": "snd_fire_truck",
+        "recastText": "Yes! The red fire truck goes wee-ooo!",
+        "recastAudioKey": "recast_snd_fire_truck",
+        "cards": [
+          "fire_truck",
+          "bicycle",
+          "boat"
+        ],
+        "answer": "fire_truck"
+      },
+      {
+        "id": "qs_4",
+        "mode": "sound_match",
+        "prompt": "Choo-choo! Who says choo-choo? Show me the train!",
+        "audioKey": "snd_train",
+        "recastText": "Yes! The train goes choo-choo!",
+        "recastAudioKey": "recast_snd_train",
+        "cards": [
+          "plane",
+          "train",
+          "car"
+        ],
+        "answer": "train"
+      },
+      {
+        "id": "qs_5",
+        "mode": "sound_match",
+        "prompt": "Ribbit, ribbit! Who jumps like a frog?",
+        "audioKey": "snd_frog",
+        "recastText": "Yes! The green frog says ribbit! Jump, jump!",
+        "recastAudioKey": "recast_snd_frog",
+        "cards": [
+          "fish",
+          "bear",
+          "frog"
+        ],
+        "answer": "frog"
+      }
+    ]
+  },
+  {
+    "id": "lvl_sound_2",
+    "title": "Guess the Sound 2",
+    "tr": "Sesle Tahmin 2 (v2)",
+    "icon": "assets/cards/duck.png",
+    "color": "#DCFCE7",
+    "badge": "🔊 Ses 2",
+    "questions": [
+      {
+        "id": "qs2_1",
+        "mode": "sound_match",
+        "prompt": "Quack, quack! Who says quack? Show me the duck!",
+        "audioKey": "snd2_duck",
+        "recastText": "Yes! The yellow duck says quack, quack!",
+        "recastAudioKey": "recast_snd2_duck",
+        "cards": [
+          "duck",
+          "owl",
+          "butterfly"
+        ],
+        "answer": "duck"
+      },
+      {
+        "id": "qs2_2",
+        "mode": "sound_match",
+        "prompt": "Buzz, buzz! Who flies around the flower?",
+        "audioKey": "snd2_bee",
+        "recastText": "Yes! The busy little bee says buzz, buzz!",
+        "recastAudioKey": "recast_snd2_bee",
+        "cards": [
+          "turtle",
+          "bee",
+          "shark"
+        ],
+        "answer": "bee"
+      },
+      {
+        "id": "qs2_3",
+        "mode": "sound_match",
+        "prompt": "Hoo-hoo! Who sits in the tree at night?",
+        "audioKey": "snd2_owl",
+        "recastText": "Yes! The brown owl says hoo-hoo!",
+        "recastAudioKey": "recast_snd2_owl",
+        "cards": [
+          "chicken",
+          "ladybug",
+          "owl"
+        ],
+        "answer": "owl"
+      },
+      {
+        "id": "qs2_4",
+        "mode": "sound_match",
+        "prompt": "Rawr! Who is the big green dinosaur?",
+        "audioKey": "snd2_dino",
+        "recastText": "Rawr! The green dinosaur says rawr!",
+        "recastAudioKey": "recast_snd2_dino",
+        "cards": [
+          "dinosaur",
+          "zebra",
+          "giraffe"
+        ],
+        "answer": "dinosaur"
+      },
+      {
+        "id": "qs2_5",
+        "mode": "sound_match",
+        "prompt": "Knock, knock! Who is at the door?",
+        "audioKey": "snd2_door",
+        "recastText": "Knock, knock! Open the door!",
+        "recastAudioKey": "recast_snd2_door",
+        "cards": [
+          "bed",
+          "door",
+          "towel"
+        ],
+        "answer": "door"
+      }
+    ]
+  },
+  {
+    "id": "lvl_coplay_1",
+    "title": "Speak Together",
+    "tr": "Birlikte Konuş (v2)",
+    "icon": "assets/cards/banana.png",
+    "color": "#EDE9FE",
+    "badge": "🗣️ 2 Kart",
+    "questions": [
+      {
+        "id": "qc_1",
+        "mode": "coplay_choice",
+        "prompt": "Do you want an apple or a banana?",
+        "audioKey": "co_apple_banana",
+        "cards": [
+          "apple",
+          "banana"
+        ],
+        "answer": "ANY",
+        "choiceRecasts": {
+          "apple": {
+            "text": "Apple, please! Here is a yummy red apple!",
+            "audioKey": "co_rec_apple"
+          },
+          "banana": {
+            "text": "Banana, please! Here is a yummy yellow banana!",
+            "audioKey": "co_rec_banana"
+          }
+        }
+      },
+      {
+        "id": "qc_2",
+        "mode": "coplay_choice",
+        "prompt": "Do you want water or milk?",
+        "audioKey": "co_water_milk",
+        "cards": [
+          "water",
+          "milk"
+        ],
+        "answer": "ANY",
+        "choiceRecasts": {
+          "water": {
+            "text": "Water, please! Drink your fresh water!",
+            "audioKey": "co_rec_water"
+          },
+          "milk": {
+            "text": "Milk, please! Drink your yummy milk!",
+            "audioKey": "co_rec_milk"
+          }
+        }
+      },
+      {
+        "id": "qc_3",
+        "mode": "coplay_choice",
+        "prompt": "Do you want the red car or the yellow digger?",
+        "audioKey": "co_car_digger",
+        "cards": [
+          "red_car",
+          "yellow_digger"
+        ],
+        "answer": "ANY",
+        "choiceRecasts": {
+          "red_car": {
+            "text": "The red car! Vroom, car go fast!",
+            "audioKey": "co_rec_red_car"
+          },
+          "yellow_digger": {
+            "text": "The yellow digger! Let's dig the sand!",
+            "audioKey": "co_rec_yellow_digger"
+          }
+        }
+      },
+      {
+        "id": "qc_4",
+        "mode": "coplay_choice",
+        "prompt": "Do you want to read a book or play with blocks?",
+        "audioKey": "co_book_blocks",
+        "cards": [
+          "book",
+          "blocks"
+        ],
+        "answer": "ANY",
+        "choiceRecasts": {
+          "book": {
+            "text": "Story time! Let's read a book!",
+            "audioKey": "co_rec_book"
+          },
+          "blocks": {
+            "text": "Blocks! Let's build a big tower!",
+            "audioKey": "co_rec_blocks"
+          }
+        }
+      },
+      {
+        "id": "qc_5",
+        "mode": "coplay_choice",
+        "prompt": "Is it a lion or an elephant? Show me the lion!",
+        "audioKey": "co_lion_elephant",
+        "cards": [
+          "lion",
+          "elephant"
+        ],
+        "answer": "lion",
+        "recastText": "Yes! It is a big lion! Roar!",
+        "recastAudioKey": "co_rec_lion"
+      }
+    ]
+  },
+  {
+    "id": "lvl_coplay_2",
+    "title": "Speak Together 2",
+    "tr": "Birlikte Konuş 2 (v2)",
+    "icon": "assets/cards/dump_truck.png",
+    "color": "#EDE9FE",
+    "badge": "🗣️ 2 Kart",
+    "questions": [
+      {
+        "id": "qc2_1",
+        "mode": "coplay_choice",
+        "prompt": "Do you want the dump truck or the bulldozer?",
+        "audioKey": "co2_truck_dozer",
+        "cards": [
+          "dump_truck",
+          "bulldozer"
+        ],
+        "answer": "ANY",
+        "choiceRecasts": {
+          "dump_truck": {
+            "text": "The dump truck! Load the sand and dump it out!",
+            "audioKey": "co2_rec_dump"
+          },
+          "bulldozer": {
+            "text": "The bulldozer! Push the dirt, bulldozer!",
+            "audioKey": "co2_rec_dozer"
+          }
+        }
+      },
+      {
+        "id": "qc2_2",
+        "mode": "coplay_choice",
+        "prompt": "Should we do a puzzle or build a tower?",
+        "audioKey": "co2_puzzle_tower",
+        "cards": [
+          "puzzle",
+          "tower"
+        ],
+        "answer": "ANY",
+        "choiceRecasts": {
+          "puzzle": {
+            "text": "Let's do a puzzle! Put the piece here!",
+            "audioKey": "co2_rec_puzzle"
+          },
+          "tower": {
+            "text": "Let's build a big tower! Up, up, up!",
+            "audioKey": "co2_rec_tower"
+          }
+        }
+      },
+      {
+        "id": "qc2_3",
+        "mode": "coplay_choice",
+        "prompt": "Do you want hot soup or cold ice cream?",
+        "audioKey": "co2_soup_icecream",
+        "cards": [
+          "soup",
+          "ice_cream"
+        ],
+        "answer": "ANY",
+        "choiceRecasts": {
+          "soup": {
+            "text": "Yummy warm soup! Blow on it: ffff!",
+            "audioKey": "co2_rec_soup"
+          },
+          "ice_cream": {
+            "text": "Sweet cold ice cream! Delicious!",
+            "audioKey": "co2_rec_icecream"
+          }
+        }
+      },
+      {
+        "id": "qc2_4",
+        "mode": "coplay_choice",
+        "prompt": "Is the elephant big or small? Show me big!",
+        "audioKey": "co2_big_small",
+        "cards": [
+          "big_2",
+          "small_2"
+        ],
+        "answer": "big_2",
+        "recastText": "Yes! The elephant is so big!",
+        "recastAudioKey": "co2_rec_big"
+      },
+      {
+        "id": "qc2_5",
+        "mode": "coplay_choice",
+        "prompt": "Is the cat in the box or on the chair? Show me in the box!",
+        "audioKey": "co2_in_on",
+        "cards": [
+          "in_1",
+          "on_1"
+        ],
+        "answer": "in_1",
+        "recastText": "Yes! The cat is in the box!",
+        "recastAudioKey": "co2_rec_in"
       }
     ]
   }
