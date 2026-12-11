@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pamir-english-v4';
+const CACHE_NAME = 'pamir-english-v5';
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
@@ -221,7 +221,31 @@ const PRECACHE_ASSETS = [
   "./assets/audio/which_yellow.mp3",
   "./assets/audio/yellow.mp3",
   "./assets/audio/yellow_bus.mp3",
-  "./assets/audio/yellow_digger.mp3"
+  "./assets/audio/yellow_digger.mp3",
+  "./assets/audio/avocado.mp3",
+  "./assets/audio/cloudy.mp3",
+  "./assets/audio/cookie.mp3",
+  "./assets/audio/corn.mp3",
+  "./assets/audio/eyes.mp3",
+  "./assets/audio/garbage_truck.mp3",
+  "./assets/audio/hands.mp3",
+  "./assets/audio/hat.mp3",
+  "./assets/audio/lemon.mp3",
+  "./assets/audio/mushroom.mp3",
+  "./assets/audio/nose.mp3",
+  "./assets/audio/peach.mp3",
+  "./assets/audio/pepper.mp3",
+  "./assets/audio/potato.mp3",
+  "./assets/audio/rainy.mp3",
+  "./assets/audio/snowy.mp3",
+  "./assets/audio/spoon.mp3",
+  "./assets/audio/sunny.mp3",
+  "./assets/audio/taxi.mp3",
+  "./assets/audio/walnut.mp3",
+  "./assets/audio/water.mp3",
+  "./assets/audio/windy.mp3",
+  "./assets/audio/yellow_car.mp3",
+  "./assets/audio/yogurt.mp3"
 ];
 
 self.addEventListener('install', (event) => {

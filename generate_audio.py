@@ -109,12 +109,38 @@ CLIPS = {
   "praise_2": "Yes! You found it!",
   "praise_3": "Great! High five!",
   "praise_4": "Wonderful!",
-  "sleep_msg": "Clean up time! Bye-bye Pamir! See you tomorrow!"
+  "sleep_msg": "Clean up time! Bye-bye Pamir! See you tomorrow!",
+  "avocado": "Avocado!",
+  "cloudy": "Cloudy!",
+  "cookie": "Cookie!",
+  "corn": "Corn!",
+  "eyes": "Eyes!",
+  "garbage_truck": "Garbage truck!",
+  "hands": "Hands!",
+  "hat": "Hat!",
+  "lemon": "Lemon!",
+  "mushroom": "Mushroom!",
+  "nose": "Nose!",
+  "peach": "Peach!",
+  "pepper": "Pepper!",
+  "potato": "Potato!",
+  "rainy": "Rainy!",
+  "snowy": "Snowy!",
+  "spoon": "Spoon!",
+  "sunny": "Sunny!",
+  "taxi": "Taxi!",
+  "walnut": "Walnut!",
+  "water": "Water!",
+  "windy": "Windy!",
+  "yellow_car": "Yellow car!",
+  "yogurt": "Yogurt!"
 }
 
 async def main():
     for key, text in CLIPS.items():
         out = f"assets/audio/{key}.mp3"
+        if os.path.exists(out):
+            continue
         tts = edge_tts.Communicate(text, VOICE, rate="-10%")
         await tts.save(out)
         print(f"Üretildi: {out} -> {text}")
