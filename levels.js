@@ -624,6 +624,34 @@ window.DEFAULT_LEVELS = [
           "submarine"
         ],
         "answer": "hot_air_balloon"
+      },
+      {
+        "id": "q6_13",
+        "mode": "standard",
+        "prompt": "Taxi",
+        "audioKey": "taxi",
+        "recastText": "Yes! A bright taxi driving in the city!",
+        "recastAudioKey": "recast_taxi",
+        "cards": [
+          "taxi",
+          "police_car",
+          "ambulance"
+        ],
+        "answer": "taxi"
+      },
+      {
+        "id": "q6_14",
+        "mode": "standard",
+        "prompt": "Garbage truck",
+        "audioKey": "garbage_truck",
+        "recastText": "Yes! A big garbage truck cleaning the street!",
+        "recastAudioKey": "recast_garbage_truck",
+        "cards": [
+          "garbage_truck",
+          "cement_mixer",
+          "tractor"
+        ],
+        "answer": "garbage_truck"
       }
     ]
   },
@@ -745,6 +773,20 @@ window.DEFAULT_LEVELS = [
           "blue_digger"
         ],
         "answer": "green_digger"
+      },
+      {
+        "id": "q7_9",
+        "mode": "standard",
+        "prompt": "Yellow car",
+        "audioKey": "yellow_car",
+        "recastText": "Yes! A shiny yellow car!",
+        "recastAudioKey": "recast_yellow_car",
+        "cards": [
+          "yellow_car",
+          "red_car",
+          "blue_car"
+        ],
+        "answer": "yellow_car"
       }
     ]
   },
@@ -1015,6 +1057,48 @@ window.DEFAULT_LEVELS = [
           "watermelon"
         ],
         "answer": "blueberry"
+      },
+      {
+        "id": "q9_11",
+        "mode": "standard",
+        "prompt": "Lemon",
+        "audioKey": "lemon",
+        "recastText": "Yes! A sour yellow lemon!",
+        "recastAudioKey": "recast_lemon",
+        "cards": [
+          "lemon",
+          "banana",
+          "orange"
+        ],
+        "answer": "lemon"
+      },
+      {
+        "id": "q9_12",
+        "mode": "standard",
+        "prompt": "Peach",
+        "audioKey": "peach",
+        "recastText": "Yes! A soft sweet peach!",
+        "recastAudioKey": "recast_peach",
+        "cards": [
+          "peach",
+          "apple",
+          "pear"
+        ],
+        "answer": "peach"
+      },
+      {
+        "id": "q9_13",
+        "mode": "standard",
+        "prompt": "Avocado",
+        "audioKey": "avocado",
+        "recastText": "Yes! A green avocado!",
+        "recastAudioKey": "recast_avocado",
+        "cards": [
+          "avocado",
+          "pear",
+          "grapes"
+        ],
+        "answer": "avocado"
       }
     ]
   },
@@ -1164,6 +1248,104 @@ window.DEFAULT_LEVELS = [
           "pasta"
         ],
         "answer": "pasta"
+      },
+      {
+        "id": "q10_11",
+        "mode": "standard",
+        "prompt": "Yogurt",
+        "audioKey": "yogurt",
+        "recastText": "Yes! Creamy yummy yogurt!",
+        "recastAudioKey": "recast_yogurt",
+        "cards": [
+          "yogurt",
+          "milk",
+          "cheese"
+        ],
+        "answer": "yogurt"
+      },
+      {
+        "id": "q10_12",
+        "mode": "standard",
+        "prompt": "Cookie",
+        "audioKey": "cookie",
+        "recastText": "Yes! A sweet crunchy cookie!",
+        "recastAudioKey": "recast_cookie",
+        "cards": [
+          "cookie",
+          "bread",
+          "cheese"
+        ],
+        "answer": "cookie"
+      },
+      {
+        "id": "q10_13",
+        "mode": "standard",
+        "prompt": "Potato",
+        "audioKey": "potato",
+        "recastText": "Yes! A brown potato!",
+        "recastAudioKey": "recast_potato",
+        "cards": [
+          "potato",
+          "carrot",
+          "tomato"
+        ],
+        "answer": "potato"
+      },
+      {
+        "id": "q10_14",
+        "mode": "standard",
+        "prompt": "Corn",
+        "audioKey": "corn",
+        "recastText": "Yes! Sweet yellow corn!",
+        "recastAudioKey": "recast_corn",
+        "cards": [
+          "corn",
+          "carrot",
+          "broccoli"
+        ],
+        "answer": "corn"
+      },
+      {
+        "id": "q10_15",
+        "mode": "standard",
+        "prompt": "Pepper",
+        "audioKey": "pepper",
+        "recastText": "Yes! A crunchy pepper!",
+        "recastAudioKey": "recast_pepper",
+        "cards": [
+          "pepper",
+          "tomato",
+          "cucumber"
+        ],
+        "answer": "pepper"
+      },
+      {
+        "id": "q10_16",
+        "mode": "standard",
+        "prompt": "Mushroom",
+        "audioKey": "mushroom",
+        "recastText": "Yes! A little mushroom!",
+        "recastAudioKey": "recast_mushroom",
+        "cards": [
+          "mushroom",
+          "broccoli",
+          "potato"
+        ],
+        "answer": "mushroom"
+      },
+      {
+        "id": "q10_17",
+        "mode": "standard",
+        "prompt": "Walnut",
+        "audioKey": "walnut",
+        "recastText": "Yes! A crunchy walnut!",
+        "recastAudioKey": "recast_walnut",
+        "cards": [
+          "walnut",
+          "hazelnut",
+          "cookie"
+        ],
+        "answer": "walnut"
       }
     ]
   },
@@ -1257,6 +1439,34 @@ window.DEFAULT_LEVELS = [
           "snowy"
         ],
         "answer": "snowy"
+      },
+      {
+        "id": "q11_7",
+        "mode": "standard",
+        "prompt": "Cloudy",
+        "audioKey": "cloudy",
+        "recastText": "Yes! Look at the fluffy clouds, it is cloudy!",
+        "recastAudioKey": "recast_cloudy",
+        "cards": [
+          "cloudy",
+          "sunny",
+          "rainy"
+        ],
+        "answer": "cloudy"
+      },
+      {
+        "id": "q11_8",
+        "mode": "standard",
+        "prompt": "Windy",
+        "audioKey": "windy",
+        "recastText": "Yes! Whoosh! It is windy today!",
+        "recastAudioKey": "recast_windy",
+        "cards": [
+          "windy",
+          "snowy",
+          "rainbow"
+        ],
+        "answer": "windy"
       }
     ]
   },
@@ -1350,6 +1560,34 @@ window.DEFAULT_LEVELS = [
           "book"
         ],
         "answer": "book"
+      },
+      {
+        "id": "q12_7",
+        "mode": "standard",
+        "prompt": "Hat",
+        "audioKey": "hat",
+        "recastText": "Yes! A cute hat for your head!",
+        "recastAudioKey": "recast_hat",
+        "cards": [
+          "hat",
+          "shoes",
+          "t_shirt"
+        ],
+        "answer": "hat"
+      },
+      {
+        "id": "q12_8",
+        "mode": "standard",
+        "prompt": "Spoon",
+        "audioKey": "spoon",
+        "recastText": "Yes! A shiny spoon for eating!",
+        "recastAudioKey": "recast_spoon",
+        "cards": [
+          "spoon",
+          "ball",
+          "book"
+        ],
+        "answer": "spoon"
       }
     ]
   },

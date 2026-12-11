@@ -826,6 +826,7 @@
     let stars = JSON.parse(localStorage.getItem('pamir_stars') || '{}');
     let hiddenLevels = JSON.parse(localStorage.getItem('pamir_hidden_levels') || '[]');
     let progressLog = JSON.parse(localStorage.getItem('pamir_progress') || '{}');
+    let recentQuestions = JSON.parse(localStorage.getItem('pamir_recent_q') || '{}');
     let settings = Object.assign({
       recast: true,
       praise: true,
@@ -841,6 +842,7 @@
     let sessionEndTimestamp = null;
     let countdownInterval = null;
     let currentAudioObj = null;
+    let playSeqId = 0;
 
     function allLevels() {
       return [...(window.DEFAULT_LEVELS || []), ...customLevels];
@@ -886,8 +888,31 @@
       });
     }
 
+    function playLocalMp3(key, waitForEnd = false) {
+      return new Promise((resolve) => {
+        const audio = new Audio(`./assets/audio/${key}.mp3`);
+        currentAudioObj = audio;
+        let settled = false;
+        const finish = (ok) => {
+          if (settled) return;
+          settled = true;
+          resolve(ok);
+        };
+        if (waitForEnd) {
+          audio.onended = () => finish(true);
+        }
+        audio.oncanplaythrough = () => {
+          audio.play().then(() => {
+            if (!waitForEnd) finish(true);
+          }).catch(() => finish(false));
+        };
+        audio.onerror = () => finish(false);
+      });
+    }
+
     // --- SPEECH & AUDIO PLAYER (Priority: Parent DB -> local MP3 -> Web Speech API) ---
-    async function speakPhrase(text, audioKey) {
+    async function speakPhrase(text, audioKey, introKey = null) {
+      const seq = ++playSeqId;
       if (currentAudioObj) {
         currentAudioObj.pause();
         currentAudioObj = null;
@@ -897,6 +922,7 @@
       // 1. Check parent recording in IndexedDB
       if (audioKey) {
         const blob = await getRecording(audioKey);
+        if (seq !== playSeqId) return;
         if (blob) {
           const url = URL.createObjectURL(blob);
           const audio = new Audio(url);
@@ -906,17 +932,16 @@
         }
       }
 
-      // 2. Try local studio MP3 in assets/audio/<audioKey>.mp3
-      if (audioKey) {
-        const playedMp3 = await new Promise((resolve) => {
-          const audio = new Audio(`./assets/audio/${audioKey}.mp3`);
-          currentAudioObj = audio;
-          audio.oncanplaythrough = () => {
-            audio.play().then(() => resolve(true)).catch(() => resolve(false));
-          };
-          audio.onerror = () => resolve(false);
-        });
-        if (playedMp3) return;
+      // 2. Optional intro phrase (e.g. "Find...", "Show me...") before target word
+      if (introKey && audioKey && !audioKey.startsWith('cq_')) {
+        await playLocalMp3(introKey, true);
+        if (seq !== playSeqId) return;
+      }
+
+      // 3. Try local studio MP3 in assets/audio/<audioKey>.mp3
+      if (audioKey && !audioKey.startsWith('cq_')) {
+        const playedMp3 = await playLocalMp3(audioKey, false);
+        if (seq !== playSeqId || playedMp3) return;
       }
 
       // 3. Fallback to browser Web Speech API
@@ -964,9 +989,90 @@
       document.getElementById(id).classList.add('active');
     }
 
-    // --- GAMEPLAY ---
+    // --- GAMEPLAY & DYNAMIC SESSION BUILDER ---
+    const INTRO_KEYS = ['intro_find', 'intro_show', 'intro_touch', 'intro_where'];
+    const MAX_QUESTIONS_PER_RUN = 8;
+
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function pickIntroKey(q) {
+      if ((q.mode || 'standard') !== 'standard') return null;
+      if (!q.prompt || !q.audioKey || q.audioKey.startsWith('cq_')) return null;
+      const p = q.prompt.trim();
+      if (p.endsWith('?') || p.split(/\s+/).length > 3) return null;
+      if (/^(touch|clap|it is|show me|where|find|which)\b/i.test(p)) return null;
+      return Math.random() < 0.6
+        ? INTRO_KEYS[Math.floor(Math.random() * INTRO_KEYS.length)]
+        : null;
+    }
+
+    function prioritizeUnseen(questions, lvlId) {
+      const recent = new Set(recentQuestions[lvlId] || []);
+      const unseen = shuffleArray(questions.filter(q => !recent.has(q.id)));
+      const seen = shuffleArray(questions.filter(q => recent.has(q.id)));
+      return [...unseen, ...seen];
+    }
+
+    function buildSessionLevel(lvl) {
+      const rawQuestions = lvl.questions || [];
+      let sourcePool = rawQuestions;
+
+      // Dynamic Treasure Hunt (lvl_14): mix own questions + standard questions from all other levels
+      if (lvl.id === 'lvl_14') {
+        const extraStandard = allLevels()
+          .filter(l => l.id !== 'lvl_14' && !l.id.startsWith('lvl_coplay') && !l.id.startsWith('lvl_routine'))
+          .flatMap(l => (l.questions || []).filter(q => (q.mode || 'standard') === 'standard' && q.answer && q.answer !== 'ANY'));
+        sourcePool = [...rawQuestions, ...extraStandard];
+      }
+
+      // Preserve sequential story order for Teddy's Day (lvl_routine_1); shuffle & slice others
+      let ordered;
+      if (lvl.id === 'lvl_routine_1') {
+        ordered = [...sourcePool];
+      } else {
+        ordered = prioritizeUnseen(sourcePool, lvl.id);
+        if (ordered.length > MAX_QUESTIONS_PER_RUN) {
+          ordered = ordered.slice(0, MAX_QUESTIONS_PER_RUN);
+        }
+      }
+
+      // Build card pool for dynamic distractors in standard / sound_match questions
+      const levelCardPool = [...new Set(
+        sourcePool.flatMap(q => ((q.mode || 'standard') === 'standard' || q.mode === 'sound_match') ? (q.cards || []) : [])
+      )];
+
+      const sessionQuestions = ordered.map((q) => {
+        const mode = q.mode || 'standard';
+        let cards;
+        if ((mode === 'standard' || mode === 'sound_match') && q.answer && q.answer !== 'ANY' && levelCardPool.length >= 3) {
+          const distractors = shuffleArray(levelCardPool.filter(c => c !== q.answer)).slice(0, 2);
+          cards = shuffleArray([q.answer, ...distractors]);
+        } else {
+          cards = shuffleArray(q.cards || []);
+        }
+        return {
+          ...q,
+          cards,
+          introKey: pickIntroKey(q)
+        };
+      });
+
+      return {
+        ...lvl,
+        _totalPoolSize: sourcePool.length,
+        questions: sessionQuestions
+      };
+    }
+
     function startLevel(lvl) {
-      currentLevel = lvl;
+      currentLevel = buildSessionLevel(lvl);
       qIndex = 0;
       showScreen('game-screen');
       renderQuestion();
@@ -1029,7 +1135,7 @@
       if (q.sfxKey) {
         await playOptionalSfx(q.sfxKey);
       }
-      speakPhrase(q.prompt, q.audioKey);
+      speakPhrase(q.prompt, q.audioKey, q.introKey || null);
 
       if (settings.autoRepeat && !questionSolved) {
         repeatTimer = setTimeout(() => {
@@ -1052,6 +1158,14 @@
       clearTimeout(repeatTimer);
       el.classList.add('correct');
       playTrink();
+
+      if (currentLevel && q.id) {
+        const list = (recentQuestions[currentLevel.id] || []).filter(id => id !== q.id);
+        list.push(q.id);
+        const cap = Math.max(1, (currentLevel._totalPoolSize || currentLevel.questions.length) - 3);
+        recentQuestions[currentLevel.id] = list.slice(-cap);
+        localStorage.setItem('pamir_recent_q', JSON.stringify(recentQuestions));
+      }
 
       if (q.mode === 'routine_task' && q.taskSuccessImage) {
         document.getElementById('task-avatar').src = getCardImageSrc(q.taskSuccessImage);

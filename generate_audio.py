@@ -32,6 +32,10 @@ def collect_clips(levels):
         "praise_3": ("Great! High five!", VOICE_BUDDY),
         "praise_4": ("Wonderful!", VOICE_BUDDY),
         "sleep_msg": ("Clean up time! Bye-bye Pamir! See you tomorrow!", VOICE_BUDDY),
+        "intro_find": ("Find...", VOICE_FEMALE_UK),
+        "intro_show": ("Show me...", VOICE_MALE_UK),
+        "intro_touch": ("Touch...", VOICE_FEMALE_UK),
+        "intro_where": ("Where is...", VOICE_MALE_UK),
     }
     for lvl_idx, lvl in enumerate(levels):
         is_buddy = lvl.get("id") in BUDDY_LEVELS
