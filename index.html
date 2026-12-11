@@ -206,7 +206,14 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 82px;
+      height: 68px;
+      flex-shrink: 0;
+    }
+    .play-stage {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 0 4px;
       flex-shrink: 0;
     }
     .home-btn {
@@ -595,9 +602,11 @@
     <section id="game-screen" class="screen">
       <header class="game-top">
         <button id="home-btn" class="home-btn" aria-label="Home">🏠</button>
-        <button id="play-btn" class="play-btn" aria-label="Play Sound">🔊</button>
         <div id="dots-bar" class="dots-bar"></div>
       </header>
+      <div class="play-stage">
+        <button id="play-btn" class="play-btn" aria-label="Play Sound">🔊</button>
+      </div>
       <div id="task-banner" class="task-banner">
         <img id="task-avatar" class="task-avatar" src="" alt="" />
       </div>
@@ -851,6 +860,7 @@
     let countdownInterval = null;
     let currentAudioObj = null;
     let playSeqId = 0;
+    let lastFeedback = null;
 
     function allLevels() {
       return [...(window.DEFAULT_LEVELS || []), ...customLevels];
@@ -896,7 +906,7 @@
       });
     }
 
-    function playLocalMp3(key, waitForEnd = false) {
+    function playLocalMp3(key, waitForEnd = true) {
       return new Promise((resolve) => {
         const audio = new Audio(`./assets/audio/${key}.mp3`);
         currentAudioObj = audio;
@@ -904,8 +914,10 @@
         const finish = (ok) => {
           if (settled) return;
           settled = true;
+          clearTimeout(guard);
           resolve(ok);
         };
+        const guard = setTimeout(() => finish(true), 8000);
         if (waitForEnd) {
           audio.onended = () => finish(true);
         }
@@ -919,7 +931,7 @@
     }
 
     // --- SPEECH & AUDIO PLAYER (Priority: Parent DB -> local MP3 -> Web Speech API) ---
-    async function speakPhrase(text, audioKey, introKey = null) {
+    async function speakPhrase(text, audioKey) {
       const seq = ++playSeqId;
       if (currentAudioObj) {
         currentAudioObj.pause();
@@ -932,30 +944,40 @@
         const blob = await getRecording(audioKey);
         if (seq !== playSeqId) return;
         if (blob) {
-          const url = URL.createObjectURL(blob);
-          const audio = new Audio(url);
-          currentAudioObj = audio;
-          audio.play().catch(() => {});
+          await new Promise((resolve) => {
+            const url = URL.createObjectURL(blob);
+            const audio = new Audio(url);
+            currentAudioObj = audio;
+            const guard = setTimeout(resolve, 8000);
+            audio.onended = () => { clearTimeout(guard); resolve(); };
+            audio.onerror = () => { clearTimeout(guard); resolve(); };
+            audio.play().catch(() => { clearTimeout(guard); resolve(); });
+          });
           return;
         }
       }
 
       // 2. Try local studio MP3 in assets/audio/<audioKey>.mp3
       if (audioKey && !audioKey.startsWith('cq_')) {
-        const playedMp3 = await playLocalMp3(audioKey, false);
+        const playedMp3 = await playLocalMp3(audioKey, true);
         if (seq !== playSeqId || playedMp3) return;
       }
 
       // 3. Fallback to browser Web Speech API
       if ('speechSynthesis' in window && text) {
-        const utter = new SpeechSynthesisUtterance(text);
-        utter.lang = 'en-US';
-        utter.rate = parseFloat(settings.rate) || 0.85;
-        utter.pitch = 1.08;
-        const voices = window.speechSynthesis.getVoices();
-        const preferred = voices.find(v => v.lang.startsWith('en') && (v.name.includes('Jenny') || v.name.includes('Aria') || v.name.includes('Samantha') || v.name.includes('Google US English')));
-        if (preferred) utter.voice = preferred;
-        window.speechSynthesis.speak(utter);
+        await new Promise((resolve) => {
+          const utter = new SpeechSynthesisUtterance(text);
+          utter.lang = 'en-US';
+          utter.rate = parseFloat(settings.rate) || 0.85;
+          utter.pitch = 1.08;
+          const voices = window.speechSynthesis.getVoices();
+          const preferred = voices.find(v => v.lang.startsWith('en') && (v.name.includes('Jenny') || v.name.includes('Aria') || v.name.includes('Samantha') || v.name.includes('Google US English')));
+          if (preferred) utter.voice = preferred;
+          const guard = setTimeout(resolve, 6000);
+          utter.onend = () => { clearTimeout(guard); resolve(); };
+          utter.onerror = () => { clearTimeout(guard); resolve(); };
+          window.speechSynthesis.speak(utter);
+        });
       }
     }
 
@@ -1082,6 +1104,7 @@
     function renderQuestion() {
       clearTimeout(repeatTimer);
       questionSolved = false;
+      lastFeedback = null;
       const nextBtn = document.getElementById('next-btn');
       nextBtn.classList.remove('visible');
 
@@ -1186,14 +1209,34 @@
         feedbackKey = pick.key;
       }
 
-      if (feedbackText) {
-        setTimeout(() => speakPhrase(feedbackText, feedbackKey), 340);
-      }
+      lastFeedback = feedbackText ? { text: feedbackText, audioKey: feedbackKey } : null;
 
-      document.getElementById('next-btn').classList.add('visible');
+      if (feedbackText) {
+        setTimeout(async () => {
+          await speakPhrase(feedbackText, feedbackKey);
+          if (questionSolved && currentLevel && currentLevel.questions[qIndex] === q) {
+            document.getElementById('next-btn').classList.add('visible');
+          }
+        }, 340);
+      } else {
+        setTimeout(() => {
+          if (questionSolved && currentLevel && currentLevel.questions[qIndex] === q) {
+            document.getElementById('next-btn').classList.add('visible');
+          }
+        }, 350);
+      }
     }
 
-    document.getElementById('play-btn').onclick = () => triggerPromptAudio();
+    document.getElementById('play-btn').onclick = () => {
+      if (questionSolved && lastFeedback) {
+        const playBtn = document.getElementById('play-btn');
+        playBtn.classList.add('pulse');
+        setTimeout(() => playBtn.classList.remove('pulse'), 1400);
+        speakPhrase(lastFeedback.text, lastFeedback.audioKey);
+      } else {
+        triggerPromptAudio();
+      }
+    };
     document.getElementById('home-btn').onclick = () => {
       clearTimeout(repeatTimer);
       currentLevel = null;
