@@ -940,13 +940,7 @@
         }
       }
 
-      // 2. Optional intro phrase (e.g. "Find...", "Show me...") before target word
-      if (introKey && audioKey && !audioKey.startsWith('cq_')) {
-        await playLocalMp3(introKey, true);
-        if (seq !== playSeqId) return;
-      }
-
-      // 3. Try local studio MP3 in assets/audio/<audioKey>.mp3
+      // 2. Try local studio MP3 in assets/audio/<audioKey>.mp3
       if (audioKey && !audioKey.startsWith('cq_')) {
         const playedMp3 = await playLocalMp3(audioKey, false);
         if (seq !== playSeqId || playedMp3) return;
@@ -998,7 +992,6 @@
     }
 
     // --- GAMEPLAY & DYNAMIC SESSION BUILDER ---
-    const INTRO_KEYS = ['intro_find', 'intro_show', 'intro_touch', 'intro_where'];
     const MAX_QUESTIONS_PER_RUN = 8;
 
     function shuffleArray(arr) {
@@ -1008,17 +1001,6 @@
         [copy[i], copy[j]] = [copy[j], copy[i]];
       }
       return copy;
-    }
-
-    function pickIntroKey(q) {
-      if ((q.mode || 'standard') !== 'standard') return null;
-      if (!q.prompt || !q.audioKey || q.audioKey.startsWith('cq_')) return null;
-      const p = q.prompt.trim();
-      if (p.endsWith('?') || p.split(/\s+/).length > 3) return null;
-      if (/^(touch|clap|it is|show me|where|find|which)\b/i.test(p)) return null;
-      return Math.random() < 0.6
-        ? INTRO_KEYS[Math.floor(Math.random() * INTRO_KEYS.length)]
-        : null;
     }
 
     function prioritizeUnseen(questions, lvlId) {
@@ -1065,10 +1047,13 @@
         } else {
           cards = shuffleArray(q.cards || []);
         }
+        const chosenAudioKey = Array.isArray(q.audioKeys) && q.audioKeys.length > 0
+          ? q.audioKeys[Math.floor(Math.random() * q.audioKeys.length)]
+          : q.audioKey;
         return {
           ...q,
-          cards,
-          introKey: pickIntroKey(q)
+          audioKey: chosenAudioKey,
+          cards
         };
       });
 
@@ -1143,7 +1128,7 @@
       if (q.sfxKey) {
         await playOptionalSfx(q.sfxKey);
       }
-      speakPhrase(q.prompt, q.audioKey, q.introKey || null);
+      speakPhrase(q.prompt, q.audioKey);
 
       if (settings.autoRepeat && !questionSolved) {
         repeatTimer = setTimeout(() => {

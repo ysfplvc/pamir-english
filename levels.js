@@ -18,7 +18,13 @@ window.DEFAULT_LEVELS = [
           "blue",
           "yellow"
         ],
-        "answer": "red"
+        "answer": "red",
+        "audioKeys": [
+          "red",
+          "red_find",
+          "red_where",
+          "red_show"
+        ]
       },
       {
         "id": "q1_2",
@@ -32,7 +38,13 @@ window.DEFAULT_LEVELS = [
           "blue",
           "red"
         ],
-        "answer": "blue"
+        "answer": "blue",
+        "audioKeys": [
+          "blue",
+          "blue_find",
+          "blue_where",
+          "blue_show"
+        ]
       },
       {
         "id": "q1_3",
@@ -46,7 +58,13 @@ window.DEFAULT_LEVELS = [
           "green",
           "blue"
         ],
-        "answer": "yellow"
+        "answer": "yellow",
+        "audioKeys": [
+          "yellow",
+          "yellow_find",
+          "yellow_where",
+          "yellow_show"
+        ]
       },
       {
         "id": "q1_4",
@@ -60,7 +78,13 @@ window.DEFAULT_LEVELS = [
           "yellow",
           "green"
         ],
-        "answer": "green"
+        "answer": "green",
+        "audioKeys": [
+          "green",
+          "green_find",
+          "green_where",
+          "green_show"
+        ]
       }
     ]
   },
@@ -83,7 +107,13 @@ window.DEFAULT_LEVELS = [
           "dog",
           "cow"
         ],
-        "answer": "cat"
+        "answer": "cat",
+        "audioKeys": [
+          "cat",
+          "cat_find",
+          "cat_where",
+          "cat_show"
+        ]
       },
       {
         "id": "q2_2",
@@ -97,7 +127,13 @@ window.DEFAULT_LEVELS = [
           "dog",
           "horse"
         ],
-        "answer": "dog"
+        "answer": "dog",
+        "audioKeys": [
+          "dog",
+          "dog_find",
+          "dog_where",
+          "dog_show"
+        ]
       },
       {
         "id": "q2_3",
@@ -111,7 +147,13 @@ window.DEFAULT_LEVELS = [
           "cow",
           "rabbit"
         ],
-        "answer": "cow"
+        "answer": "cow",
+        "audioKeys": [
+          "cow",
+          "cow_find",
+          "cow_where",
+          "cow_show"
+        ]
       },
       {
         "id": "q2_4",
@@ -125,7 +167,13 @@ window.DEFAULT_LEVELS = [
           "dog",
           "sheep"
         ],
-        "answer": "sheep"
+        "answer": "sheep",
+        "audioKeys": [
+          "sheep",
+          "sheep_find",
+          "sheep_where",
+          "sheep_show"
+        ]
       },
       {
         "id": "q2_5",
@@ -139,7 +187,13 @@ window.DEFAULT_LEVELS = [
           "cow",
           "cat"
         ],
-        "answer": "horse"
+        "answer": "horse",
+        "audioKeys": [
+          "horse",
+          "horse_find",
+          "horse_where",
+          "horse_show"
+        ]
       },
       {
         "id": "q2_6",
@@ -153,7 +207,13 @@ window.DEFAULT_LEVELS = [
           "rabbit",
           "dog"
         ],
-        "answer": "rabbit"
+        "answer": "rabbit",
+        "audioKeys": [
+          "rabbit",
+          "rabbit_find",
+          "rabbit_where",
+          "rabbit_show"
+        ]
       }
     ]
   },
@@ -176,7 +236,13 @@ window.DEFAULT_LEVELS = [
           "elephant",
           "monkey"
         ],
-        "answer": "lion"
+        "answer": "lion",
+        "audioKeys": [
+          "lion",
+          "lion_find",
+          "lion_where",
+          "lion_show"
+        ]
       },
       {
         "id": "q3_2",
@@ -190,7 +256,13 @@ window.DEFAULT_LEVELS = [
           "elephant",
           "frog"
         ],
-        "answer": "elephant"
+        "answer": "elephant",
+        "audioKeys": [
+          "elephant",
+          "elephant_find",
+          "elephant_where",
+          "elephant_show"
+        ]
       },
       {
         "id": "q3_3",
@@ -204,7 +276,13 @@ window.DEFAULT_LEVELS = [
           "lion",
           "monkey"
         ],
-        "answer": "monkey"
+        "answer": "monkey",
+        "audioKeys": [
+          "monkey",
+          "monkey_find",
+          "monkey_where",
+          "monkey_show"
+        ]
       },
       {
         "id": "q3_4",
@@ -218,7 +296,13 @@ window.DEFAULT_LEVELS = [
           "frog",
           "elephant"
         ],
-        "answer": "bear"
+        "answer": "bear",
+        "audioKeys": [
+          "bear",
+          "bear_find",
+          "bear_where",
+          "bear_show"
+        ]
       },
       {
         "id": "q3_5",
@@ -232,7 +316,13 @@ window.DEFAULT_LEVELS = [
           "fish",
           "frog"
         ],
-        "answer": "frog"
+        "answer": "frog",
+        "audioKeys": [
+          "frog",
+          "frog_find",
+          "frog_where",
+          "frog_show"
+        ]
       },
       {
         "id": "q3_6",
@@ -246,7 +336,13 @@ window.DEFAULT_LEVELS = [
           "fish",
           "bear"
         ],
-        "answer": "fish"
+        "answer": "fish",
+        "audioKeys": [
+          "fish",
+          "fish_find",
+          "fish_where",
+          "fish_show"
+        ]
       }
     ]
   },
@@ -269,7 +365,13 @@ window.DEFAULT_LEVELS = [
           "two",
           "three"
         ],
-        "answer": "one"
+        "answer": "one",
+        "audioKeys": [
+          "one",
+          "one_find",
+          "one_where",
+          "one_show"
+        ]
       },
       {
         "id": "q4_2",
@@ -283,7 +385,13 @@ window.DEFAULT_LEVELS = [
           "two",
           "one"
         ],
-        "answer": "two"
+        "answer": "two",
+        "audioKeys": [
+          "two",
+          "two_find",
+          "two_where",
+          "two_show"
+        ]
       },
       {
         "id": "q4_3",
@@ -297,7 +405,13 @@ window.DEFAULT_LEVELS = [
           "three",
           "five"
         ],
-        "answer": "three"
+        "answer": "three",
+        "audioKeys": [
+          "three",
+          "three_find",
+          "three_where",
+          "three_show"
+        ]
       },
       {
         "id": "q4_4",
@@ -311,7 +425,13 @@ window.DEFAULT_LEVELS = [
           "one",
           "three"
         ],
-        "answer": "four"
+        "answer": "four",
+        "audioKeys": [
+          "four",
+          "four_find",
+          "four_where",
+          "four_show"
+        ]
       },
       {
         "id": "q4_5",
@@ -325,7 +445,13 @@ window.DEFAULT_LEVELS = [
           "four",
           "five"
         ],
-        "answer": "five"
+        "answer": "five",
+        "audioKeys": [
+          "five",
+          "five_find",
+          "five_where",
+          "five_show"
+        ]
       }
     ]
   },
@@ -348,7 +474,13 @@ window.DEFAULT_LEVELS = [
           "bus",
           "train"
         ],
-        "answer": "car"
+        "answer": "car",
+        "audioKeys": [
+          "car",
+          "car_find",
+          "car_where",
+          "car_show"
+        ]
       },
       {
         "id": "q5_2",
@@ -362,7 +494,13 @@ window.DEFAULT_LEVELS = [
           "bus",
           "plane"
         ],
-        "answer": "bus"
+        "answer": "bus",
+        "audioKeys": [
+          "bus",
+          "bus_find",
+          "bus_where",
+          "bus_show"
+        ]
       },
       {
         "id": "q5_3",
@@ -376,7 +514,13 @@ window.DEFAULT_LEVELS = [
           "digger",
           "car"
         ],
-        "answer": "digger"
+        "answer": "digger",
+        "audioKeys": [
+          "digger",
+          "digger_find",
+          "digger_where",
+          "digger_show"
+        ]
       },
       {
         "id": "q5_4",
@@ -390,7 +534,13 @@ window.DEFAULT_LEVELS = [
           "train",
           "fire_truck"
         ],
-        "answer": "truck"
+        "answer": "truck",
+        "audioKeys": [
+          "truck",
+          "truck_find",
+          "truck_where",
+          "truck_show"
+        ]
       },
       {
         "id": "q5_5",
@@ -404,7 +554,13 @@ window.DEFAULT_LEVELS = [
           "bus",
           "train"
         ],
-        "answer": "train"
+        "answer": "train",
+        "audioKeys": [
+          "train",
+          "train_find",
+          "train_where",
+          "train_show"
+        ]
       },
       {
         "id": "q5_6",
@@ -418,7 +574,13 @@ window.DEFAULT_LEVELS = [
           "boat",
           "digger"
         ],
-        "answer": "plane"
+        "answer": "plane",
+        "audioKeys": [
+          "plane",
+          "plane_find",
+          "plane_where",
+          "plane_show"
+        ]
       },
       {
         "id": "q5_7",
@@ -432,7 +594,13 @@ window.DEFAULT_LEVELS = [
           "fire_truck",
           "truck"
         ],
-        "answer": "fire_truck"
+        "answer": "fire_truck",
+        "audioKeys": [
+          "fire_truck",
+          "fire_truck_find",
+          "fire_truck_where",
+          "fire_truck_show"
+        ]
       },
       {
         "id": "q5_8",
@@ -446,7 +614,13 @@ window.DEFAULT_LEVELS = [
           "plane",
           "bus"
         ],
-        "answer": "boat"
+        "answer": "boat",
+        "audioKeys": [
+          "boat",
+          "boat_find",
+          "boat_where",
+          "boat_show"
+        ]
       }
     ]
   },
@@ -469,7 +643,13 @@ window.DEFAULT_LEVELS = [
           "taxi",
           "police_car"
         ],
-        "answer": "sport_car"
+        "answer": "sport_car",
+        "audioKeys": [
+          "sport_car",
+          "sport_car_find",
+          "sport_car_where",
+          "sport_car_show"
+        ]
       },
       {
         "id": "q6_2",
@@ -483,7 +663,13 @@ window.DEFAULT_LEVELS = [
           "forklift",
           "cement_mixer"
         ],
-        "answer": "forklift"
+        "answer": "forklift",
+        "audioKeys": [
+          "forklift",
+          "forklift_find",
+          "forklift_where",
+          "forklift_show"
+        ]
       },
       {
         "id": "q6_3",
@@ -497,7 +683,13 @@ window.DEFAULT_LEVELS = [
           "ambulance",
           "garbage_truck"
         ],
-        "answer": "ambulance"
+        "answer": "ambulance",
+        "audioKeys": [
+          "ambulance",
+          "ambulance_find",
+          "ambulance_where",
+          "ambulance_show"
+        ]
       },
       {
         "id": "q6_4",
@@ -511,7 +703,13 @@ window.DEFAULT_LEVELS = [
           "motorbike",
           "sport_car"
         ],
-        "answer": "bicycle"
+        "answer": "bicycle",
+        "audioKeys": [
+          "bicycle",
+          "bicycle_find",
+          "bicycle_where",
+          "bicycle_show"
+        ]
       },
       {
         "id": "q6_5",
@@ -525,7 +723,13 @@ window.DEFAULT_LEVELS = [
           "bicycle",
           "motorbike"
         ],
-        "answer": "motorbike"
+        "answer": "motorbike",
+        "audioKeys": [
+          "motorbike",
+          "motorbike_find",
+          "motorbike_where",
+          "motorbike_show"
+        ]
       },
       {
         "id": "q6_6",
@@ -539,7 +743,13 @@ window.DEFAULT_LEVELS = [
           "helicopter",
           "hot_air_balloon"
         ],
-        "answer": "helicopter"
+        "answer": "helicopter",
+        "audioKeys": [
+          "helicopter",
+          "helicopter_find",
+          "helicopter_where",
+          "helicopter_show"
+        ]
       },
       {
         "id": "q6_7",
@@ -553,7 +763,13 @@ window.DEFAULT_LEVELS = [
           "forklift",
           "taxi"
         ],
-        "answer": "tractor"
+        "answer": "tractor",
+        "audioKeys": [
+          "tractor",
+          "tractor_find",
+          "tractor_where",
+          "tractor_show"
+        ]
       },
       {
         "id": "q6_8",
@@ -567,7 +783,13 @@ window.DEFAULT_LEVELS = [
           "police_car",
           "taxi"
         ],
-        "answer": "police_car"
+        "answer": "police_car",
+        "audioKeys": [
+          "police_car",
+          "police_car_find",
+          "police_car_where",
+          "police_car_show"
+        ]
       },
       {
         "id": "q6_9",
@@ -581,7 +803,13 @@ window.DEFAULT_LEVELS = [
           "cement_mixer",
           "tractor"
         ],
-        "answer": "cement_mixer"
+        "answer": "cement_mixer",
+        "audioKeys": [
+          "cement_mixer",
+          "cement_mixer_find",
+          "cement_mixer_where",
+          "cement_mixer_show"
+        ]
       },
       {
         "id": "q6_10",
@@ -595,7 +823,13 @@ window.DEFAULT_LEVELS = [
           "hot_air_balloon",
           "rocket"
         ],
-        "answer": "rocket"
+        "answer": "rocket",
+        "audioKeys": [
+          "rocket",
+          "rocket_find",
+          "rocket_where",
+          "rocket_show"
+        ]
       },
       {
         "id": "q6_11",
@@ -609,7 +843,13 @@ window.DEFAULT_LEVELS = [
           "rocket",
           "helicopter"
         ],
-        "answer": "submarine"
+        "answer": "submarine",
+        "audioKeys": [
+          "submarine",
+          "submarine_find",
+          "submarine_where",
+          "submarine_show"
+        ]
       },
       {
         "id": "q6_12",
@@ -623,7 +863,13 @@ window.DEFAULT_LEVELS = [
           "helicopter",
           "submarine"
         ],
-        "answer": "hot_air_balloon"
+        "answer": "hot_air_balloon",
+        "audioKeys": [
+          "hot_air_balloon",
+          "hot_air_balloon_find",
+          "hot_air_balloon_where",
+          "hot_air_balloon_show"
+        ]
       },
       {
         "id": "q6_13",
@@ -637,7 +883,13 @@ window.DEFAULT_LEVELS = [
           "police_car",
           "ambulance"
         ],
-        "answer": "taxi"
+        "answer": "taxi",
+        "audioKeys": [
+          "taxi",
+          "taxi_find",
+          "taxi_where",
+          "taxi_show"
+        ]
       },
       {
         "id": "q6_14",
@@ -651,7 +903,13 @@ window.DEFAULT_LEVELS = [
           "cement_mixer",
           "tractor"
         ],
-        "answer": "garbage_truck"
+        "answer": "garbage_truck",
+        "audioKeys": [
+          "garbage_truck",
+          "garbage_truck_find",
+          "garbage_truck_where",
+          "garbage_truck_show"
+        ]
       }
     ]
   },
@@ -674,7 +932,13 @@ window.DEFAULT_LEVELS = [
           "blue_car",
           "red_bus"
         ],
-        "answer": "red_car"
+        "answer": "red_car",
+        "audioKeys": [
+          "red_car",
+          "red_car_find",
+          "red_car_where",
+          "red_car_show"
+        ]
       },
       {
         "id": "q7_2",
@@ -688,7 +952,13 @@ window.DEFAULT_LEVELS = [
           "yellow_bus",
           "green_bus"
         ],
-        "answer": "yellow_bus"
+        "answer": "yellow_bus",
+        "audioKeys": [
+          "yellow_bus",
+          "yellow_bus_find",
+          "yellow_bus_where",
+          "yellow_bus_show"
+        ]
       },
       {
         "id": "q7_3",
@@ -702,7 +972,13 @@ window.DEFAULT_LEVELS = [
           "yellow_digger",
           "yellow_bus"
         ],
-        "answer": "yellow_digger"
+        "answer": "yellow_digger",
+        "audioKeys": [
+          "yellow_digger",
+          "yellow_digger_find",
+          "yellow_digger_where",
+          "yellow_digger_show"
+        ]
       },
       {
         "id": "q7_4",
@@ -716,7 +992,13 @@ window.DEFAULT_LEVELS = [
           "red_car",
           "blue_car"
         ],
-        "answer": "blue_car"
+        "answer": "blue_car",
+        "audioKeys": [
+          "blue_car",
+          "blue_car_find",
+          "blue_car_where",
+          "blue_car_show"
+        ]
       },
       {
         "id": "q7_5",
@@ -730,7 +1012,13 @@ window.DEFAULT_LEVELS = [
           "green_digger",
           "red_bus"
         ],
-        "answer": "green_bus"
+        "answer": "green_bus",
+        "audioKeys": [
+          "green_bus",
+          "green_bus_find",
+          "green_bus_where",
+          "green_bus_show"
+        ]
       },
       {
         "id": "q7_6",
@@ -744,7 +1032,13 @@ window.DEFAULT_LEVELS = [
           "yellow_digger",
           "blue_digger"
         ],
-        "answer": "blue_digger"
+        "answer": "blue_digger",
+        "audioKeys": [
+          "blue_digger",
+          "blue_digger_find",
+          "blue_digger_where",
+          "blue_digger_show"
+        ]
       },
       {
         "id": "q7_7",
@@ -758,7 +1052,13 @@ window.DEFAULT_LEVELS = [
           "red_bus",
           "yellow_bus"
         ],
-        "answer": "red_bus"
+        "answer": "red_bus",
+        "audioKeys": [
+          "red_bus",
+          "red_bus_find",
+          "red_bus_where",
+          "red_bus_show"
+        ]
       },
       {
         "id": "q7_8",
@@ -772,7 +1072,13 @@ window.DEFAULT_LEVELS = [
           "green_bus",
           "blue_digger"
         ],
-        "answer": "green_digger"
+        "answer": "green_digger",
+        "audioKeys": [
+          "green_digger",
+          "green_digger_find",
+          "green_digger_where",
+          "green_digger_show"
+        ]
       },
       {
         "id": "q7_9",
@@ -786,7 +1092,13 @@ window.DEFAULT_LEVELS = [
           "red_car",
           "blue_car"
         ],
-        "answer": "yellow_car"
+        "answer": "yellow_car",
+        "audioKeys": [
+          "yellow_car",
+          "yellow_car_find",
+          "yellow_car_where",
+          "yellow_car_show"
+        ]
       }
     ]
   },
@@ -837,7 +1149,13 @@ window.DEFAULT_LEVELS = [
           "nose",
           "hands"
         ],
-        "answer": "head"
+        "answer": "head",
+        "audioKeys": [
+          "head",
+          "head_find",
+          "head_where",
+          "head_show"
+        ]
       },
       {
         "id": "q8_4",
@@ -865,7 +1183,13 @@ window.DEFAULT_LEVELS = [
           "feet",
           "jump"
         ],
-        "answer": "feet"
+        "answer": "feet",
+        "audioKeys": [
+          "feet",
+          "feet_find",
+          "feet_where",
+          "feet_show"
+        ]
       },
       {
         "id": "q8_6",
@@ -879,7 +1203,13 @@ window.DEFAULT_LEVELS = [
           "clap",
           "sleep"
         ],
-        "answer": "jump"
+        "answer": "jump",
+        "audioKeys": [
+          "jump",
+          "jump_find",
+          "jump_where",
+          "jump_show"
+        ]
       },
       {
         "id": "q8_7",
@@ -907,7 +1237,13 @@ window.DEFAULT_LEVELS = [
           "hands",
           "sleep"
         ],
-        "answer": "sleep"
+        "answer": "sleep",
+        "audioKeys": [
+          "sleep",
+          "sleep_find",
+          "sleep_where",
+          "sleep_show"
+        ]
       }
     ]
   },
@@ -930,7 +1266,13 @@ window.DEFAULT_LEVELS = [
           "banana",
           "orange"
         ],
-        "answer": "apple"
+        "answer": "apple",
+        "audioKeys": [
+          "apple",
+          "apple_find",
+          "apple_where",
+          "apple_show"
+        ]
       },
       {
         "id": "q9_2",
@@ -944,7 +1286,13 @@ window.DEFAULT_LEVELS = [
           "banana",
           "pear"
         ],
-        "answer": "banana"
+        "answer": "banana",
+        "audioKeys": [
+          "banana",
+          "banana_find",
+          "banana_where",
+          "banana_show"
+        ]
       },
       {
         "id": "q9_3",
@@ -958,7 +1306,13 @@ window.DEFAULT_LEVELS = [
           "watermelon",
           "strawberry"
         ],
-        "answer": "strawberry"
+        "answer": "strawberry",
+        "audioKeys": [
+          "strawberry",
+          "strawberry_find",
+          "strawberry_where",
+          "strawberry_show"
+        ]
       },
       {
         "id": "q9_4",
@@ -972,7 +1326,13 @@ window.DEFAULT_LEVELS = [
           "peach",
           "apple"
         ],
-        "answer": "orange"
+        "answer": "orange",
+        "audioKeys": [
+          "orange",
+          "orange_find",
+          "orange_where",
+          "orange_show"
+        ]
       },
       {
         "id": "q9_5",
@@ -986,7 +1346,13 @@ window.DEFAULT_LEVELS = [
           "watermelon",
           "pear"
         ],
-        "answer": "watermelon"
+        "answer": "watermelon",
+        "audioKeys": [
+          "watermelon",
+          "watermelon_find",
+          "watermelon_where",
+          "watermelon_show"
+        ]
       },
       {
         "id": "q9_6",
@@ -1000,7 +1366,13 @@ window.DEFAULT_LEVELS = [
           "grapes",
           "cherry"
         ],
-        "answer": "grapes"
+        "answer": "grapes",
+        "audioKeys": [
+          "grapes",
+          "grapes_find",
+          "grapes_where",
+          "grapes_show"
+        ]
       },
       {
         "id": "q9_7",
@@ -1014,7 +1386,13 @@ window.DEFAULT_LEVELS = [
           "avocado",
           "lemon"
         ],
-        "answer": "pear"
+        "answer": "pear",
+        "audioKeys": [
+          "pear",
+          "pear_find",
+          "pear_where",
+          "pear_show"
+        ]
       },
       {
         "id": "q9_8",
@@ -1028,7 +1406,13 @@ window.DEFAULT_LEVELS = [
           "apple",
           "cherry"
         ],
-        "answer": "cherry"
+        "answer": "cherry",
+        "audioKeys": [
+          "cherry",
+          "cherry_find",
+          "cherry_where",
+          "cherry_show"
+        ]
       },
       {
         "id": "q9_9",
@@ -1042,7 +1426,13 @@ window.DEFAULT_LEVELS = [
           "banana",
           "peach"
         ],
-        "answer": "pineapple"
+        "answer": "pineapple",
+        "audioKeys": [
+          "pineapple",
+          "pineapple_find",
+          "pineapple_where",
+          "pineapple_show"
+        ]
       },
       {
         "id": "q9_10",
@@ -1056,7 +1446,13 @@ window.DEFAULT_LEVELS = [
           "blueberry",
           "watermelon"
         ],
-        "answer": "blueberry"
+        "answer": "blueberry",
+        "audioKeys": [
+          "blueberry",
+          "blueberry_find",
+          "blueberry_where",
+          "blueberry_show"
+        ]
       },
       {
         "id": "q9_11",
@@ -1070,7 +1466,13 @@ window.DEFAULT_LEVELS = [
           "banana",
           "orange"
         ],
-        "answer": "lemon"
+        "answer": "lemon",
+        "audioKeys": [
+          "lemon",
+          "lemon_find",
+          "lemon_where",
+          "lemon_show"
+        ]
       },
       {
         "id": "q9_12",
@@ -1084,7 +1486,13 @@ window.DEFAULT_LEVELS = [
           "apple",
           "pear"
         ],
-        "answer": "peach"
+        "answer": "peach",
+        "audioKeys": [
+          "peach",
+          "peach_find",
+          "peach_where",
+          "peach_show"
+        ]
       },
       {
         "id": "q9_13",
@@ -1098,7 +1506,13 @@ window.DEFAULT_LEVELS = [
           "pear",
           "grapes"
         ],
-        "answer": "avocado"
+        "answer": "avocado",
+        "audioKeys": [
+          "avocado",
+          "avocado_find",
+          "avocado_where",
+          "avocado_show"
+        ]
       }
     ]
   },
@@ -1121,7 +1535,13 @@ window.DEFAULT_LEVELS = [
           "water",
           "bread"
         ],
-        "answer": "milk"
+        "answer": "milk",
+        "audioKeys": [
+          "milk",
+          "milk_find",
+          "milk_where",
+          "milk_show"
+        ]
       },
       {
         "id": "q10_2",
@@ -1135,7 +1555,13 @@ window.DEFAULT_LEVELS = [
           "egg",
           "yogurt"
         ],
-        "answer": "egg"
+        "answer": "egg",
+        "audioKeys": [
+          "egg",
+          "egg_find",
+          "egg_where",
+          "egg_show"
+        ]
       },
       {
         "id": "q10_3",
@@ -1149,7 +1575,13 @@ window.DEFAULT_LEVELS = [
           "pasta",
           "bread"
         ],
-        "answer": "bread"
+        "answer": "bread",
+        "audioKeys": [
+          "bread",
+          "bread_find",
+          "bread_where",
+          "bread_show"
+        ]
       },
       {
         "id": "q10_4",
@@ -1163,7 +1595,13 @@ window.DEFAULT_LEVELS = [
           "milk",
           "potato"
         ],
-        "answer": "cheese"
+        "answer": "cheese",
+        "audioKeys": [
+          "cheese",
+          "cheese_find",
+          "cheese_where",
+          "cheese_show"
+        ]
       },
       {
         "id": "q10_5",
@@ -1177,7 +1615,13 @@ window.DEFAULT_LEVELS = [
           "carrot",
           "pepper"
         ],
-        "answer": "carrot"
+        "answer": "carrot",
+        "audioKeys": [
+          "carrot",
+          "carrot_find",
+          "carrot_where",
+          "carrot_show"
+        ]
       },
       {
         "id": "q10_6",
@@ -1191,7 +1635,13 @@ window.DEFAULT_LEVELS = [
           "cucumber",
           "mushroom"
         ],
-        "answer": "tomato"
+        "answer": "tomato",
+        "audioKeys": [
+          "tomato",
+          "tomato_find",
+          "tomato_where",
+          "tomato_show"
+        ]
       },
       {
         "id": "q10_7",
@@ -1205,7 +1655,13 @@ window.DEFAULT_LEVELS = [
           "cucumber",
           "avocado"
         ],
-        "answer": "cucumber"
+        "answer": "cucumber",
+        "audioKeys": [
+          "cucumber",
+          "cucumber_find",
+          "cucumber_where",
+          "cucumber_show"
+        ]
       },
       {
         "id": "q10_8",
@@ -1219,7 +1675,13 @@ window.DEFAULT_LEVELS = [
           "carrot",
           "corn"
         ],
-        "answer": "broccoli"
+        "answer": "broccoli",
+        "audioKeys": [
+          "broccoli",
+          "broccoli_find",
+          "broccoli_where",
+          "broccoli_show"
+        ]
       },
       {
         "id": "q10_9",
@@ -1233,7 +1695,13 @@ window.DEFAULT_LEVELS = [
           "hazelnut",
           "cookie"
         ],
-        "answer": "hazelnut"
+        "answer": "hazelnut",
+        "audioKeys": [
+          "hazelnut",
+          "hazelnut_find",
+          "hazelnut_where",
+          "hazelnut_show"
+        ]
       },
       {
         "id": "q10_10",
@@ -1247,7 +1715,13 @@ window.DEFAULT_LEVELS = [
           "bread",
           "pasta"
         ],
-        "answer": "pasta"
+        "answer": "pasta",
+        "audioKeys": [
+          "pasta",
+          "pasta_find",
+          "pasta_where",
+          "pasta_show"
+        ]
       },
       {
         "id": "q10_11",
@@ -1261,7 +1735,13 @@ window.DEFAULT_LEVELS = [
           "milk",
           "cheese"
         ],
-        "answer": "yogurt"
+        "answer": "yogurt",
+        "audioKeys": [
+          "yogurt",
+          "yogurt_find",
+          "yogurt_where",
+          "yogurt_show"
+        ]
       },
       {
         "id": "q10_12",
@@ -1275,7 +1755,13 @@ window.DEFAULT_LEVELS = [
           "bread",
           "cheese"
         ],
-        "answer": "cookie"
+        "answer": "cookie",
+        "audioKeys": [
+          "cookie",
+          "cookie_find",
+          "cookie_where",
+          "cookie_show"
+        ]
       },
       {
         "id": "q10_13",
@@ -1289,7 +1775,13 @@ window.DEFAULT_LEVELS = [
           "carrot",
           "tomato"
         ],
-        "answer": "potato"
+        "answer": "potato",
+        "audioKeys": [
+          "potato",
+          "potato_find",
+          "potato_where",
+          "potato_show"
+        ]
       },
       {
         "id": "q10_14",
@@ -1303,7 +1795,13 @@ window.DEFAULT_LEVELS = [
           "carrot",
           "broccoli"
         ],
-        "answer": "corn"
+        "answer": "corn",
+        "audioKeys": [
+          "corn",
+          "corn_find",
+          "corn_where",
+          "corn_show"
+        ]
       },
       {
         "id": "q10_15",
@@ -1317,7 +1815,13 @@ window.DEFAULT_LEVELS = [
           "tomato",
           "cucumber"
         ],
-        "answer": "pepper"
+        "answer": "pepper",
+        "audioKeys": [
+          "pepper",
+          "pepper_find",
+          "pepper_where",
+          "pepper_show"
+        ]
       },
       {
         "id": "q10_16",
@@ -1331,7 +1835,13 @@ window.DEFAULT_LEVELS = [
           "broccoli",
           "potato"
         ],
-        "answer": "mushroom"
+        "answer": "mushroom",
+        "audioKeys": [
+          "mushroom",
+          "mushroom_find",
+          "mushroom_where",
+          "mushroom_show"
+        ]
       },
       {
         "id": "q10_17",
@@ -1345,7 +1855,13 @@ window.DEFAULT_LEVELS = [
           "hazelnut",
           "cookie"
         ],
-        "answer": "walnut"
+        "answer": "walnut",
+        "audioKeys": [
+          "walnut",
+          "walnut_find",
+          "walnut_where",
+          "walnut_show"
+        ]
       }
     ]
   },
@@ -1396,7 +1912,13 @@ window.DEFAULT_LEVELS = [
           "star",
           "moon"
         ],
-        "answer": "rainbow"
+        "answer": "rainbow",
+        "audioKeys": [
+          "rainbow",
+          "rainbow_find",
+          "rainbow_where",
+          "rainbow_show"
+        ]
       },
       {
         "id": "q11_4",
@@ -1410,7 +1932,13 @@ window.DEFAULT_LEVELS = [
           "moon",
           "cloudy"
         ],
-        "answer": "moon"
+        "answer": "moon",
+        "audioKeys": [
+          "moon",
+          "moon_find",
+          "moon_where",
+          "moon_show"
+        ]
       },
       {
         "id": "q11_5",
@@ -1424,7 +1952,13 @@ window.DEFAULT_LEVELS = [
           "rainbow",
           "rainy"
         ],
-        "answer": "star"
+        "answer": "star",
+        "audioKeys": [
+          "star",
+          "star_find",
+          "star_where",
+          "star_show"
+        ]
       },
       {
         "id": "q11_6",
@@ -1452,7 +1986,13 @@ window.DEFAULT_LEVELS = [
           "sunny",
           "rainy"
         ],
-        "answer": "cloudy"
+        "answer": "cloudy",
+        "audioKeys": [
+          "cloudy",
+          "cloudy_find",
+          "cloudy_where",
+          "cloudy_show"
+        ]
       },
       {
         "id": "q11_8",
@@ -1466,7 +2006,13 @@ window.DEFAULT_LEVELS = [
           "snowy",
           "rainbow"
         ],
-        "answer": "windy"
+        "answer": "windy",
+        "audioKeys": [
+          "windy",
+          "windy_find",
+          "windy_where",
+          "windy_show"
+        ]
       }
     ]
   },
@@ -1489,7 +2035,13 @@ window.DEFAULT_LEVELS = [
           "shoes",
           "hat"
         ],
-        "answer": "t_shirt"
+        "answer": "t_shirt",
+        "audioKeys": [
+          "t_shirt",
+          "t_shirt_find",
+          "t_shirt_where",
+          "t_shirt_show"
+        ]
       },
       {
         "id": "q12_2",
@@ -1503,7 +2055,13 @@ window.DEFAULT_LEVELS = [
           "shoes",
           "ball"
         ],
-        "answer": "shoes"
+        "answer": "shoes",
+        "audioKeys": [
+          "shoes",
+          "shoes_find",
+          "shoes_where",
+          "shoes_show"
+        ]
       },
       {
         "id": "q12_3",
@@ -1517,7 +2075,13 @@ window.DEFAULT_LEVELS = [
           "book",
           "teddy_bear"
         ],
-        "answer": "teddy_bear"
+        "answer": "teddy_bear",
+        "audioKeys": [
+          "teddy_bear",
+          "teddy_bear_find",
+          "teddy_bear_where",
+          "teddy_bear_show"
+        ]
       },
       {
         "id": "q12_4",
@@ -1531,7 +2095,13 @@ window.DEFAULT_LEVELS = [
           "spoon",
           "t_shirt"
         ],
-        "answer": "ball"
+        "answer": "ball",
+        "audioKeys": [
+          "ball",
+          "ball_find",
+          "ball_where",
+          "ball_show"
+        ]
       },
       {
         "id": "q12_5",
@@ -1545,7 +2115,13 @@ window.DEFAULT_LEVELS = [
           "blocks",
           "shoes"
         ],
-        "answer": "blocks"
+        "answer": "blocks",
+        "audioKeys": [
+          "blocks",
+          "blocks_find",
+          "blocks_where",
+          "blocks_show"
+        ]
       },
       {
         "id": "q12_6",
@@ -1559,7 +2135,13 @@ window.DEFAULT_LEVELS = [
           "hat",
           "book"
         ],
-        "answer": "book"
+        "answer": "book",
+        "audioKeys": [
+          "book",
+          "book_find",
+          "book_where",
+          "book_show"
+        ]
       },
       {
         "id": "q12_7",
@@ -1573,7 +2155,13 @@ window.DEFAULT_LEVELS = [
           "shoes",
           "t_shirt"
         ],
-        "answer": "hat"
+        "answer": "hat",
+        "audioKeys": [
+          "hat",
+          "hat_find",
+          "hat_where",
+          "hat_show"
+        ]
       },
       {
         "id": "q12_8",
@@ -1587,7 +2175,13 @@ window.DEFAULT_LEVELS = [
           "ball",
           "book"
         ],
-        "answer": "spoon"
+        "answer": "spoon",
+        "audioKeys": [
+          "spoon",
+          "spoon_find",
+          "spoon_where",
+          "spoon_show"
+        ]
       }
     ]
   },
@@ -1610,7 +2204,13 @@ window.DEFAULT_LEVELS = [
           "sad",
           "angry"
         ],
-        "answer": "happy"
+        "answer": "happy",
+        "audioKeys": [
+          "happy",
+          "happy_find",
+          "happy_where",
+          "happy_show"
+        ]
       },
       {
         "id": "q13_2",
@@ -1624,7 +2224,13 @@ window.DEFAULT_LEVELS = [
           "sad",
           "happy"
         ],
-        "answer": "sad"
+        "answer": "sad",
+        "audioKeys": [
+          "sad",
+          "sad_find",
+          "sad_where",
+          "sad_show"
+        ]
       },
       {
         "id": "q13_3",
@@ -1638,7 +2244,13 @@ window.DEFAULT_LEVELS = [
           "angry",
           "sleepy"
         ],
-        "answer": "angry"
+        "answer": "angry",
+        "audioKeys": [
+          "angry",
+          "angry_find",
+          "angry_where",
+          "angry_show"
+        ]
       },
       {
         "id": "q13_4",
@@ -1652,7 +2264,13 @@ window.DEFAULT_LEVELS = [
           "happy",
           "sleepy"
         ],
-        "answer": "sleepy"
+        "answer": "sleepy",
+        "audioKeys": [
+          "sleepy",
+          "sleepy_find",
+          "sleepy_where",
+          "sleepy_show"
+        ]
       }
     ]
   },
@@ -1768,7 +2386,13 @@ window.DEFAULT_LEVELS = [
           "bulldozer",
           "crane"
         ],
-        "answer": "dump_truck"
+        "answer": "dump_truck",
+        "audioKeys": [
+          "dump_truck",
+          "dump_truck_find",
+          "dump_truck_where",
+          "dump_truck_show"
+        ]
       },
       {
         "id": "q15_2",
@@ -1782,7 +2406,13 @@ window.DEFAULT_LEVELS = [
           "bulldozer",
           "wheel"
         ],
-        "answer": "bulldozer"
+        "answer": "bulldozer",
+        "audioKeys": [
+          "bulldozer",
+          "bulldozer_find",
+          "bulldozer_where",
+          "bulldozer_show"
+        ]
       },
       {
         "id": "q15_3",
@@ -1796,7 +2426,13 @@ window.DEFAULT_LEVELS = [
           "wheel",
           "crane"
         ],
-        "answer": "crane"
+        "answer": "crane",
+        "audioKeys": [
+          "crane",
+          "crane_find",
+          "crane_where",
+          "crane_show"
+        ]
       },
       {
         "id": "q15_4",
@@ -1810,7 +2446,13 @@ window.DEFAULT_LEVELS = [
           "road",
           "bridge"
         ],
-        "answer": "wheel"
+        "answer": "wheel",
+        "audioKeys": [
+          "wheel",
+          "wheel_find",
+          "wheel_where",
+          "wheel_show"
+        ]
       },
       {
         "id": "q15_5",
@@ -1824,7 +2466,13 @@ window.DEFAULT_LEVELS = [
           "road",
           "siren"
         ],
-        "answer": "road"
+        "answer": "road",
+        "audioKeys": [
+          "road",
+          "road_find",
+          "road_where",
+          "road_show"
+        ]
       },
       {
         "id": "q15_6",
@@ -1838,7 +2486,13 @@ window.DEFAULT_LEVELS = [
           "road",
           "garage"
         ],
-        "answer": "bridge"
+        "answer": "bridge",
+        "audioKeys": [
+          "bridge",
+          "bridge_find",
+          "bridge_where",
+          "bridge_show"
+        ]
       },
       {
         "id": "q15_7",
@@ -1852,7 +2506,13 @@ window.DEFAULT_LEVELS = [
           "bridge",
           "garage"
         ],
-        "answer": "garage"
+        "answer": "garage",
+        "audioKeys": [
+          "garage",
+          "garage_find",
+          "garage_where",
+          "garage_show"
+        ]
       },
       {
         "id": "q15_8",
@@ -1866,7 +2526,13 @@ window.DEFAULT_LEVELS = [
           "siren",
           "bulldozer"
         ],
-        "answer": "siren"
+        "answer": "siren",
+        "audioKeys": [
+          "siren",
+          "siren_find",
+          "siren_where",
+          "siren_show"
+        ]
       }
     ]
   },
@@ -1889,7 +2555,13 @@ window.DEFAULT_LEVELS = [
           "turtle",
           "crocodile"
         ],
-        "answer": "dinosaur"
+        "answer": "dinosaur",
+        "audioKeys": [
+          "dinosaur",
+          "dinosaur_find",
+          "dinosaur_where",
+          "dinosaur_show"
+        ]
       },
       {
         "id": "q16_2",
@@ -1903,7 +2575,13 @@ window.DEFAULT_LEVELS = [
           "turtle",
           "whale"
         ],
-        "answer": "turtle"
+        "answer": "turtle",
+        "audioKeys": [
+          "turtle",
+          "turtle_find",
+          "turtle_where",
+          "turtle_show"
+        ]
       },
       {
         "id": "q16_3",
@@ -1917,7 +2595,13 @@ window.DEFAULT_LEVELS = [
           "turtle",
           "shark"
         ],
-        "answer": "shark"
+        "answer": "shark",
+        "audioKeys": [
+          "shark",
+          "shark_find",
+          "shark_where",
+          "shark_show"
+        ]
       },
       {
         "id": "q16_4",
@@ -1931,7 +2615,13 @@ window.DEFAULT_LEVELS = [
           "shark",
           "dinosaur"
         ],
-        "answer": "whale"
+        "answer": "whale",
+        "audioKeys": [
+          "whale",
+          "whale_find",
+          "whale_where",
+          "whale_show"
+        ]
       },
       {
         "id": "q16_5",
@@ -1945,7 +2635,13 @@ window.DEFAULT_LEVELS = [
           "crocodile",
           "zebra"
         ],
-        "answer": "crocodile"
+        "answer": "crocodile",
+        "audioKeys": [
+          "crocodile",
+          "crocodile_find",
+          "crocodile_where",
+          "crocodile_show"
+        ]
       },
       {
         "id": "q16_6",
@@ -1959,7 +2655,13 @@ window.DEFAULT_LEVELS = [
           "tiger",
           "giraffe"
         ],
-        "answer": "giraffe"
+        "answer": "giraffe",
+        "audioKeys": [
+          "giraffe",
+          "giraffe_find",
+          "giraffe_where",
+          "giraffe_show"
+        ]
       },
       {
         "id": "q16_7",
@@ -1973,7 +2675,13 @@ window.DEFAULT_LEVELS = [
           "giraffe",
           "crocodile"
         ],
-        "answer": "zebra"
+        "answer": "zebra",
+        "audioKeys": [
+          "zebra",
+          "zebra_find",
+          "zebra_where",
+          "zebra_show"
+        ]
       },
       {
         "id": "q16_8",
@@ -1987,7 +2695,13 @@ window.DEFAULT_LEVELS = [
           "tiger",
           "dinosaur"
         ],
-        "answer": "tiger"
+        "answer": "tiger",
+        "audioKeys": [
+          "tiger",
+          "tiger_find",
+          "tiger_where",
+          "tiger_show"
+        ]
       }
     ]
   },
@@ -2010,7 +2724,13 @@ window.DEFAULT_LEVELS = [
           "chicken",
           "bird"
         ],
-        "answer": "duck"
+        "answer": "duck",
+        "audioKeys": [
+          "duck",
+          "duck_find",
+          "duck_where",
+          "duck_show"
+        ]
       },
       {
         "id": "q17_2",
@@ -2024,7 +2744,13 @@ window.DEFAULT_LEVELS = [
           "chicken",
           "duck"
         ],
-        "answer": "chicken"
+        "answer": "chicken",
+        "audioKeys": [
+          "chicken",
+          "chicken_find",
+          "chicken_where",
+          "chicken_show"
+        ]
       },
       {
         "id": "q17_3",
@@ -2038,7 +2764,13 @@ window.DEFAULT_LEVELS = [
           "bird",
           "bee"
         ],
-        "answer": "bird"
+        "answer": "bird",
+        "audioKeys": [
+          "bird",
+          "bird_find",
+          "bird_where",
+          "bird_show"
+        ]
       },
       {
         "id": "q17_4",
@@ -2052,7 +2784,13 @@ window.DEFAULT_LEVELS = [
           "ladybug",
           "butterfly"
         ],
-        "answer": "butterfly"
+        "answer": "butterfly",
+        "audioKeys": [
+          "butterfly",
+          "butterfly_find",
+          "butterfly_where",
+          "butterfly_show"
+        ]
       },
       {
         "id": "q17_5",
@@ -2066,7 +2804,13 @@ window.DEFAULT_LEVELS = [
           "dragonfly",
           "butterfly"
         ],
-        "answer": "bee"
+        "answer": "bee",
+        "audioKeys": [
+          "bee",
+          "bee_find",
+          "bee_where",
+          "bee_show"
+        ]
       },
       {
         "id": "q17_6",
@@ -2080,7 +2824,13 @@ window.DEFAULT_LEVELS = [
           "ladybug",
           "bee"
         ],
-        "answer": "ladybug"
+        "answer": "ladybug",
+        "audioKeys": [
+          "ladybug",
+          "ladybug_find",
+          "ladybug_where",
+          "ladybug_show"
+        ]
       },
       {
         "id": "q17_7",
@@ -2094,7 +2844,13 @@ window.DEFAULT_LEVELS = [
           "owl",
           "dragonfly"
         ],
-        "answer": "dragonfly"
+        "answer": "dragonfly",
+        "audioKeys": [
+          "dragonfly",
+          "dragonfly_find",
+          "dragonfly_where",
+          "dragonfly_show"
+        ]
       },
       {
         "id": "q17_8",
@@ -2108,7 +2864,13 @@ window.DEFAULT_LEVELS = [
           "bird",
           "chicken"
         ],
-        "answer": "owl"
+        "answer": "owl",
+        "audioKeys": [
+          "owl",
+          "owl_find",
+          "owl_where",
+          "owl_show"
+        ]
       }
     ]
   },
@@ -2131,7 +2893,13 @@ window.DEFAULT_LEVELS = [
           "purple",
           "pink"
         ],
-        "answer": "orange_color"
+        "answer": "orange_color",
+        "audioKeys": [
+          "color_orange",
+          "color_orange_find",
+          "color_orange_where",
+          "color_orange_show"
+        ]
       },
       {
         "id": "q18_2",
@@ -2145,7 +2913,13 @@ window.DEFAULT_LEVELS = [
           "purple",
           "orange_color"
         ],
-        "answer": "purple"
+        "answer": "purple",
+        "audioKeys": [
+          "purple",
+          "purple_find",
+          "purple_where",
+          "purple_show"
+        ]
       },
       {
         "id": "q18_3",
@@ -2159,7 +2933,13 @@ window.DEFAULT_LEVELS = [
           "brown",
           "purple"
         ],
-        "answer": "pink"
+        "answer": "pink",
+        "audioKeys": [
+          "pink",
+          "pink_find",
+          "pink_where",
+          "pink_show"
+        ]
       },
       {
         "id": "q18_4",
@@ -2173,7 +2953,13 @@ window.DEFAULT_LEVELS = [
           "pink",
           "brown"
         ],
-        "answer": "brown"
+        "answer": "brown",
+        "audioKeys": [
+          "brown",
+          "brown_find",
+          "brown_where",
+          "brown_show"
+        ]
       },
       {
         "id": "q18_5",
@@ -2187,7 +2973,13 @@ window.DEFAULT_LEVELS = [
           "square",
           "triangle"
         ],
-        "answer": "circle"
+        "answer": "circle",
+        "audioKeys": [
+          "circle",
+          "circle_find",
+          "circle_where",
+          "circle_show"
+        ]
       },
       {
         "id": "q18_6",
@@ -2201,7 +2993,13 @@ window.DEFAULT_LEVELS = [
           "square",
           "heart"
         ],
-        "answer": "square"
+        "answer": "square",
+        "audioKeys": [
+          "square",
+          "square_find",
+          "square_where",
+          "square_show"
+        ]
       },
       {
         "id": "q18_7",
@@ -2215,7 +3013,13 @@ window.DEFAULT_LEVELS = [
           "circle",
           "triangle"
         ],
-        "answer": "triangle"
+        "answer": "triangle",
+        "audioKeys": [
+          "triangle",
+          "triangle_find",
+          "triangle_where",
+          "triangle_show"
+        ]
       },
       {
         "id": "q18_8",
@@ -2229,7 +3033,13 @@ window.DEFAULT_LEVELS = [
           "heart",
           "circle"
         ],
-        "answer": "heart"
+        "answer": "heart",
+        "audioKeys": [
+          "heart",
+          "heart_find",
+          "heart_where",
+          "heart_show"
+        ]
       }
     ]
   },
@@ -2252,7 +3062,13 @@ window.DEFAULT_LEVELS = [
           "seven",
           "eight"
         ],
-        "answer": "six"
+        "answer": "six",
+        "audioKeys": [
+          "six",
+          "six_find",
+          "six_where",
+          "six_show"
+        ]
       },
       {
         "id": "q19_2",
@@ -2266,7 +3082,13 @@ window.DEFAULT_LEVELS = [
           "seven",
           "six"
         ],
-        "answer": "seven"
+        "answer": "seven",
+        "audioKeys": [
+          "seven",
+          "seven_find",
+          "seven_where",
+          "seven_show"
+        ]
       },
       {
         "id": "q19_3",
@@ -2280,7 +3102,13 @@ window.DEFAULT_LEVELS = [
           "ten",
           "eight"
         ],
-        "answer": "eight"
+        "answer": "eight",
+        "audioKeys": [
+          "eight",
+          "eight_find",
+          "eight_where",
+          "eight_show"
+        ]
       },
       {
         "id": "q19_4",
@@ -2294,7 +3122,13 @@ window.DEFAULT_LEVELS = [
           "eight",
           "ten"
         ],
-        "answer": "nine"
+        "answer": "nine",
+        "audioKeys": [
+          "nine",
+          "nine_find",
+          "nine_where",
+          "nine_show"
+        ]
       },
       {
         "id": "q19_5",
@@ -2308,7 +3142,13 @@ window.DEFAULT_LEVELS = [
           "nine",
           "ten"
         ],
-        "answer": "ten"
+        "answer": "ten",
+        "audioKeys": [
+          "ten",
+          "ten_find",
+          "ten_where",
+          "ten_show"
+        ]
       },
       {
         "id": "q19_6",
@@ -2322,7 +3162,13 @@ window.DEFAULT_LEVELS = [
           "all_gone",
           "six"
         ],
-        "answer": "many"
+        "answer": "many",
+        "audioKeys": [
+          "many",
+          "many_find",
+          "many_where",
+          "many_show"
+        ]
       },
       {
         "id": "q19_7",
@@ -2336,7 +3182,13 @@ window.DEFAULT_LEVELS = [
           "more",
           "seven"
         ],
-        "answer": "more"
+        "answer": "more",
+        "audioKeys": [
+          "more",
+          "more_find",
+          "more_where",
+          "more_show"
+        ]
       },
       {
         "id": "q19_8",
@@ -2350,7 +3202,13 @@ window.DEFAULT_LEVELS = [
           "more",
           "all_gone"
         ],
-        "answer": "all_gone"
+        "answer": "all_gone",
+        "audioKeys": [
+          "all_gone",
+          "all_gone_find",
+          "all_gone_where",
+          "all_gone_show"
+        ]
       }
     ]
   },
@@ -2373,7 +3231,13 @@ window.DEFAULT_LEVELS = [
           "doll",
           "crayon"
         ],
-        "answer": "puzzle"
+        "answer": "puzzle",
+        "audioKeys": [
+          "puzzle",
+          "puzzle_find",
+          "puzzle_where",
+          "puzzle_show"
+        ]
       },
       {
         "id": "q20_2",
@@ -2387,7 +3251,13 @@ window.DEFAULT_LEVELS = [
           "doll",
           "box"
         ],
-        "answer": "doll"
+        "answer": "doll",
+        "audioKeys": [
+          "doll",
+          "doll_find",
+          "doll_where",
+          "doll_show"
+        ]
       },
       {
         "id": "q20_3",
@@ -2401,7 +3271,13 @@ window.DEFAULT_LEVELS = [
           "chair",
           "crayon"
         ],
-        "answer": "crayon"
+        "answer": "crayon",
+        "audioKeys": [
+          "crayon",
+          "crayon_find",
+          "crayon_where",
+          "crayon_show"
+        ]
       },
       {
         "id": "q20_4",
@@ -2415,7 +3291,13 @@ window.DEFAULT_LEVELS = [
           "table",
           "bed"
         ],
-        "answer": "tower"
+        "answer": "tower",
+        "audioKeys": [
+          "tower",
+          "tower_find",
+          "tower_where",
+          "tower_show"
+        ]
       },
       {
         "id": "q20_5",
@@ -2429,7 +3311,13 @@ window.DEFAULT_LEVELS = [
           "chair",
           "door"
         ],
-        "answer": "chair"
+        "answer": "chair",
+        "audioKeys": [
+          "chair",
+          "chair_find",
+          "chair_where",
+          "chair_show"
+        ]
       },
       {
         "id": "q20_6",
@@ -2443,7 +3331,13 @@ window.DEFAULT_LEVELS = [
           "window",
           "light"
         ],
-        "answer": "table"
+        "answer": "table",
+        "audioKeys": [
+          "table",
+          "table_find",
+          "table_where",
+          "table_show"
+        ]
       },
       {
         "id": "q20_7",
@@ -2457,7 +3351,13 @@ window.DEFAULT_LEVELS = [
           "towel",
           "bed"
         ],
-        "answer": "bed"
+        "answer": "bed",
+        "audioKeys": [
+          "bed",
+          "bed_find",
+          "bed_where",
+          "bed_show"
+        ]
       },
       {
         "id": "q20_8",
@@ -2471,7 +3371,13 @@ window.DEFAULT_LEVELS = [
           "puzzle",
           "tower"
         ],
-        "answer": "box"
+        "answer": "box",
+        "audioKeys": [
+          "box",
+          "box_find",
+          "box_where",
+          "box_show"
+        ]
       },
       {
         "id": "q20_9",
@@ -2485,7 +3391,13 @@ window.DEFAULT_LEVELS = [
           "door",
           "light"
         ],
-        "answer": "door"
+        "answer": "door",
+        "audioKeys": [
+          "door",
+          "door_find",
+          "door_where",
+          "door_show"
+        ]
       },
       {
         "id": "q20_10",
@@ -2499,7 +3411,13 @@ window.DEFAULT_LEVELS = [
           "towel",
           "window"
         ],
-        "answer": "window"
+        "answer": "window",
+        "audioKeys": [
+          "window",
+          "window_find",
+          "window_where",
+          "window_show"
+        ]
       },
       {
         "id": "q20_11",
@@ -2513,7 +3431,13 @@ window.DEFAULT_LEVELS = [
           "table",
           "doll"
         ],
-        "answer": "light"
+        "answer": "light",
+        "audioKeys": [
+          "light",
+          "light_find",
+          "light_where",
+          "light_show"
+        ]
       },
       {
         "id": "q20_12",
@@ -2527,7 +3451,13 @@ window.DEFAULT_LEVELS = [
           "box",
           "towel"
         ],
-        "answer": "towel"
+        "answer": "towel",
+        "audioKeys": [
+          "towel",
+          "towel_find",
+          "towel_where",
+          "towel_show"
+        ]
       }
     ]
   },
@@ -2550,7 +3480,13 @@ window.DEFAULT_LEVELS = [
           "cup",
           "plate"
         ],
-        "answer": "fork"
+        "answer": "fork",
+        "audioKeys": [
+          "fork",
+          "fork_find",
+          "fork_where",
+          "fork_show"
+        ]
       },
       {
         "id": "q21_2",
@@ -2564,7 +3500,13 @@ window.DEFAULT_LEVELS = [
           "cup",
           "juice"
         ],
-        "answer": "cup"
+        "answer": "cup",
+        "audioKeys": [
+          "cup",
+          "cup_find",
+          "cup_where",
+          "cup_show"
+        ]
       },
       {
         "id": "q21_3",
@@ -2578,7 +3520,13 @@ window.DEFAULT_LEVELS = [
           "soup",
           "plate"
         ],
-        "answer": "plate"
+        "answer": "plate",
+        "audioKeys": [
+          "plate",
+          "plate_find",
+          "plate_where",
+          "plate_show"
+        ]
       },
       {
         "id": "q21_4",
@@ -2592,7 +3540,13 @@ window.DEFAULT_LEVELS = [
           "rice",
           "cup"
         ],
-        "answer": "juice"
+        "answer": "juice",
+        "audioKeys": [
+          "juice",
+          "juice_find",
+          "juice_where",
+          "juice_show"
+        ]
       },
       {
         "id": "q21_5",
@@ -2606,7 +3560,13 @@ window.DEFAULT_LEVELS = [
           "soup",
           "ice_cream"
         ],
-        "answer": "soup"
+        "answer": "soup",
+        "audioKeys": [
+          "soup",
+          "soup_find",
+          "soup_where",
+          "soup_show"
+        ]
       },
       {
         "id": "q21_6",
@@ -2620,7 +3580,13 @@ window.DEFAULT_LEVELS = [
           "fork",
           "juice"
         ],
-        "answer": "rice"
+        "answer": "rice",
+        "audioKeys": [
+          "rice",
+          "rice_find",
+          "rice_where",
+          "rice_show"
+        ]
       },
       {
         "id": "q21_7",
@@ -2634,7 +3600,13 @@ window.DEFAULT_LEVELS = [
           "plate",
           "chicken_food"
         ],
-        "answer": "chicken_food"
+        "answer": "chicken_food",
+        "audioKeys": [
+          "chicken_food",
+          "chicken_food_find",
+          "chicken_food_where",
+          "chicken_food_show"
+        ]
       },
       {
         "id": "q21_8",
@@ -2648,7 +3620,13 @@ window.DEFAULT_LEVELS = [
           "ice_cream",
           "rice"
         ],
-        "answer": "ice_cream"
+        "answer": "ice_cream",
+        "audioKeys": [
+          "ice_cream",
+          "ice_cream_find",
+          "ice_cream_where",
+          "ice_cream_show"
+        ]
       }
     ]
   },
@@ -2671,7 +3649,13 @@ window.DEFAULT_LEVELS = [
           "ears",
           "mouth"
         ],
-        "answer": "hair"
+        "answer": "hair",
+        "audioKeys": [
+          "hair",
+          "hair_find",
+          "hair_where",
+          "hair_show"
+        ]
       },
       {
         "id": "q22_2",
@@ -2699,7 +3683,13 @@ window.DEFAULT_LEVELS = [
           "knees",
           "hair"
         ],
-        "answer": "mouth"
+        "answer": "mouth",
+        "audioKeys": [
+          "mouth",
+          "mouth_find",
+          "mouth_where",
+          "mouth_show"
+        ]
       },
       {
         "id": "q22_4",
@@ -2713,7 +3703,13 @@ window.DEFAULT_LEVELS = [
           "teeth",
           "mouth"
         ],
-        "answer": "teeth"
+        "answer": "teeth",
+        "audioKeys": [
+          "brush_teeth",
+          "brush_teeth_find",
+          "brush_teeth_where",
+          "brush_teeth_show"
+        ]
       },
       {
         "id": "q22_5",
@@ -2727,7 +3723,13 @@ window.DEFAULT_LEVELS = [
           "knees",
           "pants"
         ],
-        "answer": "tummy"
+        "answer": "tummy",
+        "audioKeys": [
+          "tummy",
+          "tummy_find",
+          "tummy_where",
+          "tummy_show"
+        ]
       },
       {
         "id": "q22_6",
@@ -2755,7 +3757,13 @@ window.DEFAULT_LEVELS = [
           "jacket",
           "pajamas"
         ],
-        "answer": "pants"
+        "answer": "pants",
+        "audioKeys": [
+          "pants",
+          "pants_find",
+          "pants_where",
+          "pants_show"
+        ]
       },
       {
         "id": "q22_8",
@@ -2769,7 +3777,13 @@ window.DEFAULT_LEVELS = [
           "socks",
           "pants"
         ],
-        "answer": "socks"
+        "answer": "socks",
+        "audioKeys": [
+          "socks",
+          "socks_find",
+          "socks_where",
+          "socks_show"
+        ]
       },
       {
         "id": "q22_9",
@@ -2783,7 +3797,13 @@ window.DEFAULT_LEVELS = [
           "socks",
           "jacket"
         ],
-        "answer": "jacket"
+        "answer": "jacket",
+        "audioKeys": [
+          "jacket",
+          "jacket_find",
+          "jacket_where",
+          "jacket_show"
+        ]
       },
       {
         "id": "q22_10",
@@ -2797,7 +3817,13 @@ window.DEFAULT_LEVELS = [
           "pants",
           "jacket"
         ],
-        "answer": "pajamas"
+        "answer": "pajamas",
+        "audioKeys": [
+          "pajamas",
+          "pajamas_find",
+          "pajamas_where",
+          "pajamas_show"
+        ]
       }
     ]
   },
@@ -2820,7 +3846,13 @@ window.DEFAULT_LEVELS = [
           "flower",
           "leaf"
         ],
-        "answer": "tree"
+        "answer": "tree",
+        "audioKeys": [
+          "tree",
+          "tree_find",
+          "tree_where",
+          "tree_show"
+        ]
       },
       {
         "id": "q23_2",
@@ -2834,7 +3866,13 @@ window.DEFAULT_LEVELS = [
           "flower",
           "stone"
         ],
-        "answer": "flower"
+        "answer": "flower",
+        "audioKeys": [
+          "flower",
+          "flower_find",
+          "flower_where",
+          "flower_show"
+        ]
       },
       {
         "id": "q23_3",
@@ -2848,7 +3886,13 @@ window.DEFAULT_LEVELS = [
           "tree",
           "leaf"
         ],
-        "answer": "leaf"
+        "answer": "leaf",
+        "audioKeys": [
+          "leaf",
+          "leaf_find",
+          "leaf_where",
+          "leaf_show"
+        ]
       },
       {
         "id": "q23_4",
@@ -2862,7 +3906,13 @@ window.DEFAULT_LEVELS = [
           "sand",
           "stone"
         ],
-        "answer": "grass"
+        "answer": "grass",
+        "audioKeys": [
+          "grass",
+          "grass_find",
+          "grass_where",
+          "grass_show"
+        ]
       },
       {
         "id": "q23_5",
@@ -2876,7 +3926,13 @@ window.DEFAULT_LEVELS = [
           "stone",
           "mud"
         ],
-        "answer": "stone"
+        "answer": "stone",
+        "audioKeys": [
+          "stone",
+          "stone_find",
+          "stone_where",
+          "stone_show"
+        ]
       },
       {
         "id": "q23_6",
@@ -2890,7 +3946,13 @@ window.DEFAULT_LEVELS = [
           "leaf",
           "mud"
         ],
-        "answer": "mud"
+        "answer": "mud",
+        "audioKeys": [
+          "mud",
+          "mud_find",
+          "mud_where",
+          "mud_show"
+        ]
       },
       {
         "id": "q23_7",
@@ -2904,7 +3966,13 @@ window.DEFAULT_LEVELS = [
           "park",
           "grass"
         ],
-        "answer": "sand"
+        "answer": "sand",
+        "audioKeys": [
+          "sand",
+          "sand_find",
+          "sand_where",
+          "sand_show"
+        ]
       },
       {
         "id": "q23_8",
@@ -2918,7 +3986,13 @@ window.DEFAULT_LEVELS = [
           "mud",
           "park"
         ],
-        "answer": "park"
+        "answer": "park",
+        "audioKeys": [
+          "park",
+          "park_find",
+          "park_where",
+          "park_show"
+        ]
       }
     ]
   },
@@ -3326,7 +4400,13 @@ window.DEFAULT_LEVELS = [
           "load_1",
           "build_1"
         ],
-        "answer": "dig_1"
+        "answer": "dig_1",
+        "audioKeys": [
+          "act_dig",
+          "act_dig_find",
+          "act_dig_where",
+          "act_dig_show"
+        ]
       },
       {
         "id": "q26_2",
@@ -3340,7 +4420,13 @@ window.DEFAULT_LEVELS = [
           "load_1",
           "fix_1"
         ],
-        "answer": "load_1"
+        "answer": "load_1",
+        "audioKeys": [
+          "act_load",
+          "act_load_find",
+          "act_load_where",
+          "act_load_show"
+        ]
       },
       {
         "id": "q26_3",
@@ -3354,7 +4440,13 @@ window.DEFAULT_LEVELS = [
           "dig_2",
           "dump_1"
         ],
-        "answer": "dump_1"
+        "answer": "dump_1",
+        "audioKeys": [
+          "act_dump",
+          "act_dump_find",
+          "act_dump_where",
+          "act_dump_show"
+        ]
       },
       {
         "id": "q26_4",
@@ -3368,7 +4460,13 @@ window.DEFAULT_LEVELS = [
           "wash_1",
           "eat_1"
         ],
-        "answer": "build_1"
+        "answer": "build_1",
+        "audioKeys": [
+          "act_build",
+          "act_build_find",
+          "act_build_where",
+          "act_build_show"
+        ]
       },
       {
         "id": "q26_5",
@@ -3382,7 +4480,13 @@ window.DEFAULT_LEVELS = [
           "fix_1",
           "drink_1"
         ],
-        "answer": "fix_1"
+        "answer": "fix_1",
+        "audioKeys": [
+          "act_fix",
+          "act_fix_find",
+          "act_fix_where",
+          "act_fix_show"
+        ]
       },
       {
         "id": "q26_6",
@@ -3396,7 +4500,13 @@ window.DEFAULT_LEVELS = [
           "eat_2",
           "build_2"
         ],
-        "answer": "wash_1"
+        "answer": "wash_1",
+        "audioKeys": [
+          "act_wash",
+          "act_wash_find",
+          "act_wash_where",
+          "act_wash_show"
+        ]
       },
       {
         "id": "q26_7",
@@ -3410,7 +4520,13 @@ window.DEFAULT_LEVELS = [
           "wash_2",
           "brush_1"
         ],
-        "answer": "brush_1"
+        "answer": "brush_1",
+        "audioKeys": [
+          "act_brush",
+          "act_brush_find",
+          "act_brush_where",
+          "act_brush_show"
+        ]
       },
       {
         "id": "q26_8",
@@ -3424,7 +4540,13 @@ window.DEFAULT_LEVELS = [
           "thirsty_1",
           "scared_1"
         ],
-        "answer": "eat_1"
+        "answer": "eat_1",
+        "audioKeys": [
+          "act_eat",
+          "act_eat_find",
+          "act_eat_where",
+          "act_eat_show"
+        ]
       },
       {
         "id": "q26_9",
@@ -3438,7 +4560,13 @@ window.DEFAULT_LEVELS = [
           "drink_1",
           "surprised_1"
         ],
-        "answer": "drink_1"
+        "answer": "drink_1",
+        "audioKeys": [
+          "act_drink",
+          "act_drink_find",
+          "act_drink_where",
+          "act_drink_show"
+        ]
       },
       {
         "id": "q26_10",
@@ -3452,7 +4580,13 @@ window.DEFAULT_LEVELS = [
           "scared_2",
           "silly_1"
         ],
-        "answer": "hungry_1"
+        "answer": "hungry_1",
+        "audioKeys": [
+          "feel_hungry",
+          "feel_hungry_find",
+          "feel_hungry_where",
+          "feel_hungry_show"
+        ]
       },
       {
         "id": "q26_11",
@@ -3466,7 +4600,13 @@ window.DEFAULT_LEVELS = [
           "thirsty_1",
           "fix_2"
         ],
-        "answer": "thirsty_1"
+        "answer": "thirsty_1",
+        "audioKeys": [
+          "feel_thirsty",
+          "feel_thirsty_find",
+          "feel_thirsty_where",
+          "feel_thirsty_show"
+        ]
       },
       {
         "id": "q26_12",
@@ -3480,7 +4620,13 @@ window.DEFAULT_LEVELS = [
           "eat_2",
           "scared_1"
         ],
-        "answer": "scared_1"
+        "answer": "scared_1",
+        "audioKeys": [
+          "feel_scared",
+          "feel_scared_find",
+          "feel_scared_where",
+          "feel_scared_show"
+        ]
       },
       {
         "id": "q26_13",
@@ -3494,7 +4640,13 @@ window.DEFAULT_LEVELS = [
           "hungry_2",
           "wash_2"
         ],
-        "answer": "surprised_1"
+        "answer": "surprised_1",
+        "audioKeys": [
+          "feel_surprised",
+          "feel_surprised_find",
+          "feel_surprised_where",
+          "feel_surprised_show"
+        ]
       },
       {
         "id": "q26_14",
@@ -3508,7 +4660,13 @@ window.DEFAULT_LEVELS = [
           "scared_2",
           "silly_1"
         ],
-        "answer": "silly_1"
+        "answer": "silly_1",
+        "audioKeys": [
+          "feel_silly",
+          "feel_silly_find",
+          "feel_silly_where",
+          "feel_silly_show"
+        ]
       }
     ]
   },
