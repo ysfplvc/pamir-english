@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pamir-english-v7';
+const CACHE_NAME = 'pamir-english-v8';
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
@@ -829,11 +829,33 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
+  if (event.request.method !== 'GET') return;
+  const url = new URL(event.request.url);
+  const isAppShell =
+    event.request.mode === 'navigate' ||
+    url.pathname.endsWith('/') ||
+    /\.(html|js|json)$/i.test(url.pathname);
+
+  if (isAppShell) {
+    event.respondWith(
+      fetch(event.request)
+        .then((resp) => {
+          if (resp && resp.status === 200) {
+            const clone = resp.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+          }
+          return resp;
+        })
+        .catch(() => caches.match(event.request))
+    );
+    return;
+  }
+
   event.respondWith(
     caches.match(event.request).then((cached) => {
       if (cached) return cached;
       return fetch(event.request).then((resp) => {
-        if (resp && resp.status === 200 && event.request.method === 'GET') {
+        if (resp && resp.status === 200) {
           const clone = resp.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
         }
