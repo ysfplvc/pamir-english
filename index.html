@@ -290,12 +290,12 @@
       display: flex;
     }
     .task-avatar {
-      width: 88px;
-      height: 88px;
-      border-radius: 20px;
+      width: clamp(130px, 22vh, 185px);
+      height: clamp(130px, 22vh, 185px);
+      border-radius: 26px;
       background: #FFFFFF;
-      border: 3px solid var(--border);
-      padding: 6px;
+      border: 4px solid var(--border);
+      padding: 8px;
       box-shadow: var(--shadow);
       object-fit: contain;
     }
@@ -896,12 +896,28 @@
     // --- OPTIONAL SFX PLAYER (for sound_match mode) ---
     function playOptionalSfx(sfxKey) {
       if (!sfxKey) return Promise.resolve();
+      const seq = ++playSeqId;
+      if (currentAudioObj) {
+        currentAudioObj.pause();
+        currentAudioObj = null;
+      }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
       return new Promise((resolve) => {
         const audio = new Audio(`./assets/sfx/${sfxKey}.mp3`);
-        audio.onended = () => resolve();
-        audio.onerror = () => resolve();
+        currentAudioObj = audio;
+        let settled = false;
+        const done = () => {
+          if (settled) return;
+          settled = true;
+          clearTimeout(guard);
+          resolve();
+        };
+        const guard = setTimeout(done, 4500);
+        audio.onended = done;
+        audio.onerror = done;
         audio.oncanplaythrough = () => {
-          audio.play().catch(() => resolve());
+          if (seq !== playSeqId) { done(); return; }
+          audio.play().catch(done);
         };
       });
     }

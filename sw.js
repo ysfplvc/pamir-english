@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pamir-english-v10';
+const CACHE_NAME = 'pamir-english-v11';
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
@@ -1065,6 +1065,16 @@ const PRECACHE_ASSETS = [
   "./assets/audio/recast_rice.mp3",
   "./assets/audio/recast_road.mp3",
   "./assets/audio/recast_rocket.mp3",
+  "./assets/audio/recast_rt2_brush_teeth.mp3",
+  "./assets/audio/recast_rt2_cold_jacket.mp3",
+  "./assets/audio/recast_rt2_hot_icecream.mp3",
+  "./assets/audio/recast_rt2_sleepy_bed.mp3",
+  "./assets/audio/recast_rt2_wet_towel.mp3",
+  "./assets/audio/recast_rt3_build_tower.mp3",
+  "./assets/audio/recast_rt3_empty_milk.mp3",
+  "./assets/audio/recast_rt3_fix_wheel.mp3",
+  "./assets/audio/recast_rt3_mud_wash.mp3",
+  "./assets/audio/recast_rt3_scared_teddy.mp3",
   "./assets/audio/recast_rt_cleanup_box.mp3",
   "./assets/audio/recast_rt_dirty_car.mp3",
   "./assets/audio/recast_rt_hungry_banana.mp3",
@@ -1161,6 +1171,16 @@ const PRECACHE_ASSETS = [
   "./assets/audio/rocket_find.mp3",
   "./assets/audio/rocket_show.mp3",
   "./assets/audio/rocket_where.mp3",
+  "./assets/audio/rt2_brush_teeth.mp3",
+  "./assets/audio/rt2_cold_jacket.mp3",
+  "./assets/audio/rt2_hot_icecream.mp3",
+  "./assets/audio/rt2_sleepy_bed.mp3",
+  "./assets/audio/rt2_wet_towel.mp3",
+  "./assets/audio/rt3_build_tower.mp3",
+  "./assets/audio/rt3_empty_milk.mp3",
+  "./assets/audio/rt3_fix_wheel.mp3",
+  "./assets/audio/rt3_mud_wash.mp3",
+  "./assets/audio/rt3_scared_teddy.mp3",
   "./assets/audio/rt_cleanup_box.mp3",
   "./assets/audio/rt_dirty_car.mp3",
   "./assets/audio/rt_hungry_banana.mp3",
@@ -1384,7 +1404,17 @@ const PRECACHE_ASSETS = [
   "./assets/audio/zebra.mp3",
   "./assets/audio/zebra_find.mp3",
   "./assets/audio/zebra_show.mp3",
-  "./assets/audio/zebra_where.mp3"
+  "./assets/audio/zebra_where.mp3",
+  "./assets/sfx/bee.mp3",
+  "./assets/sfx/cow.mp3",
+  "./assets/sfx/dinosaur.mp3",
+  "./assets/sfx/door_knock.mp3",
+  "./assets/sfx/duck.mp3",
+  "./assets/sfx/fire_truck.mp3",
+  "./assets/sfx/frog.mp3",
+  "./assets/sfx/lion.mp3",
+  "./assets/sfx/owl.mp3",
+  "./assets/sfx/train.mp3"
 ];
 
 self.addEventListener('install', (event) => {

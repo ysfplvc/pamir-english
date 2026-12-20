@@ -4761,6 +4761,186 @@ window.DEFAULT_LEVELS = [
     ]
   },
   {
+    "id": "lvl_routine_2",
+    "title": "Morning & Care",
+    "tr": "Sabah & Bakım Görevi",
+    "icon": "assets/cards/jacket.png",
+    "color": "#E0F2FE",
+    "badge": "🧸 Görev 2",
+    "questions": [
+      {
+        "id": "qr2_1",
+        "mode": "routine_task",
+        "taskImage": "cold_1",
+        "taskSuccessImage": "jacket",
+        "prompt": "Brrr, I am cold! Give me a warm jacket, please!",
+        "audioKey": "rt2_cold_jacket",
+        "recastText": "Thank you! Now I am warm in my jacket!",
+        "recastAudioKey": "recast_rt2_cold_jacket",
+        "cards": [
+          "jacket",
+          "ice_cream",
+          "ball"
+        ],
+        "answer": "jacket"
+      },
+      {
+        "id": "qr2_2",
+        "mode": "routine_task",
+        "taskImage": "wet_1",
+        "taskSuccessImage": "dry_1",
+        "prompt": "Oh no, I am wet! Let us dry with a towel!",
+        "audioKey": "rt2_wet_towel",
+        "recastText": "Rub, rub, rub! All dry with the towel!",
+        "recastAudioKey": "recast_rt2_wet_towel",
+        "cards": [
+          "towel",
+          "spoon",
+          "hat"
+        ],
+        "answer": "towel"
+      },
+      {
+        "id": "qr2_3",
+        "mode": "routine_task",
+        "taskImage": "teeth",
+        "taskSuccessImage": "brush_1",
+        "prompt": "Time to brush our teeth! Where is the toothbrush?",
+        "audioKey": "rt2_brush_teeth",
+        "recastText": "Brush, brush, brush! Shiny clean teeth!",
+        "recastAudioKey": "recast_rt2_brush_teeth",
+        "cards": [
+          "brush_1",
+          "cookie",
+          "truck"
+        ],
+        "answer": "brush_1"
+      },
+      {
+        "id": "qr2_4",
+        "mode": "routine_task",
+        "taskImage": "hot_1",
+        "taskSuccessImage": "ice_cream",
+        "prompt": "Phew, it is so hot! Let us eat cold ice cream!",
+        "audioKey": "rt2_hot_icecream",
+        "recastText": "Yum! Cold sweet ice cream on a hot day!",
+        "recastAudioKey": "recast_rt2_hot_icecream",
+        "cards": [
+          "ice_cream",
+          "socks",
+          "soup"
+        ],
+        "answer": "ice_cream"
+      },
+      {
+        "id": "qr2_5",
+        "mode": "routine_task",
+        "taskImage": "sleepy",
+        "taskSuccessImage": "bed",
+        "prompt": "I am so sleepy! Take me to my cozy bed!",
+        "audioKey": "rt2_sleepy_bed",
+        "recastText": "Good night! Time to rest in bed!",
+        "recastAudioKey": "recast_rt2_sleepy_bed",
+        "cards": [
+          "bed",
+          "bicycle",
+          "train"
+        ],
+        "answer": "bed"
+      }
+    ]
+  },
+  {
+    "id": "lvl_routine_3",
+    "title": "Play & Help",
+    "tr": "Oyun & Yardım Görevi",
+    "icon": "assets/cards/fix_1.png",
+    "color": "#FCE7F3",
+    "badge": "🧸 Görev 3",
+    "questions": [
+      {
+        "id": "qr3_1",
+        "mode": "routine_task",
+        "taskImage": "wheel",
+        "taskSuccessImage": "fix_1",
+        "prompt": "Oh no, the wheel is broken! Let us fix it!",
+        "audioKey": "rt3_fix_wheel",
+        "recastText": "Tap, tap, tap! All fixed! Good job, helper!",
+        "recastAudioKey": "recast_rt3_fix_wheel",
+        "cards": [
+          "fix_1",
+          "eat_1",
+          "sleep"
+        ],
+        "answer": "fix_1"
+      },
+      {
+        "id": "qr3_2",
+        "mode": "routine_task",
+        "taskImage": "empty_1",
+        "taskSuccessImage": "full_1",
+        "prompt": "The cup is empty! Let us pour some milk!",
+        "audioKey": "rt3_empty_milk",
+        "recastText": "Pour, pour, pour! Now the cup is full of milk!",
+        "recastAudioKey": "recast_rt3_empty_milk",
+        "cards": [
+          "milk",
+          "shoes",
+          "leaf"
+        ],
+        "answer": "milk"
+      },
+      {
+        "id": "qr3_3",
+        "mode": "routine_task",
+        "taskImage": "scared_1",
+        "taskSuccessImage": "happy",
+        "prompt": "Oh no, I am scared! Give me a hug with the teddy bear!",
+        "audioKey": "rt3_scared_teddy",
+        "recastText": "Big hug! Teddy bear makes me happy!",
+        "recastAudioKey": "recast_rt3_scared_teddy",
+        "cards": [
+          "teddy_bear",
+          "shark",
+          "stone"
+        ],
+        "answer": "teddy_bear"
+      },
+      {
+        "id": "qr3_4",
+        "mode": "routine_task",
+        "taskImage": "mud",
+        "taskSuccessImage": "clean_1",
+        "prompt": "Yuck, there is mud everywhere! Let us wash it!",
+        "audioKey": "rt3_mud_wash",
+        "recastText": "Splash, splash! All clean now!",
+        "recastAudioKey": "recast_rt3_mud_wash",
+        "cards": [
+          "wash_1",
+          "cheese",
+          "book"
+        ],
+        "answer": "wash_1"
+      },
+      {
+        "id": "qr3_5",
+        "mode": "routine_task",
+        "taskImage": "blocks",
+        "taskSuccessImage": "tower",
+        "prompt": "Let us play with blocks! Time to build a tall tower!",
+        "audioKey": "rt3_build_tower",
+        "recastText": "Up, up, up! What a tall tower!",
+        "recastAudioKey": "recast_rt3_build_tower",
+        "cards": [
+          "build_1",
+          "drink_1",
+          "hat"
+        ],
+        "answer": "build_1"
+      }
+    ]
+  },
+  {
     "id": "lvl_sound_1",
     "title": "Guess the Sound",
     "tr": "Sesle Tahmin (v2)",
@@ -4771,7 +4951,7 @@ window.DEFAULT_LEVELS = [
       {
         "id": "qs_1",
         "mode": "sound_match",
-        "prompt": "Moo! Who says moo? Show me the cow!",
+        "prompt": "Who makes that sound? Show me the cow!",
         "audioKey": "snd_cow",
         "recastText": "Yes! The cow says moo!",
         "recastAudioKey": "recast_snd_cow",
@@ -4780,12 +4960,13 @@ window.DEFAULT_LEVELS = [
           "cat",
           "dog"
         ],
-        "answer": "cow"
+        "answer": "cow",
+        "sfxKey": "cow"
       },
       {
         "id": "qs_2",
         "mode": "sound_match",
-        "prompt": "Roar! Who says roar? Show me the lion!",
+        "prompt": "Who makes that sound? Show me the lion!",
         "audioKey": "snd_lion",
         "recastText": "Yes! The big lion says roar!",
         "recastAudioKey": "recast_snd_lion",
@@ -4794,12 +4975,13 @@ window.DEFAULT_LEVELS = [
           "lion",
           "sheep"
         ],
-        "answer": "lion"
+        "answer": "lion",
+        "sfxKey": "lion"
       },
       {
         "id": "qs_3",
         "mode": "sound_match",
-        "prompt": "Wee-ooo, wee-ooo! What sound does the fire truck make?",
+        "prompt": "What vehicle makes that sound? Show me the fire truck!",
         "audioKey": "snd_fire_truck",
         "recastText": "Yes! The red fire truck goes wee-ooo!",
         "recastAudioKey": "recast_snd_fire_truck",
@@ -4808,12 +4990,13 @@ window.DEFAULT_LEVELS = [
           "bicycle",
           "boat"
         ],
-        "answer": "fire_truck"
+        "answer": "fire_truck",
+        "sfxKey": "fire_truck"
       },
       {
         "id": "qs_4",
         "mode": "sound_match",
-        "prompt": "Choo-choo! Who says choo-choo? Show me the train!",
+        "prompt": "What goes like that? Show me the train!",
         "audioKey": "snd_train",
         "recastText": "Yes! The train goes choo-choo!",
         "recastAudioKey": "recast_snd_train",
@@ -4822,12 +5005,13 @@ window.DEFAULT_LEVELS = [
           "train",
           "car"
         ],
-        "answer": "train"
+        "answer": "train",
+        "sfxKey": "train"
       },
       {
         "id": "qs_5",
         "mode": "sound_match",
-        "prompt": "Ribbit, ribbit! Who jumps like a frog?",
+        "prompt": "Who jumps and makes that sound? Show me the frog!",
         "audioKey": "snd_frog",
         "recastText": "Yes! The green frog says ribbit! Jump, jump!",
         "recastAudioKey": "recast_snd_frog",
@@ -4836,7 +5020,8 @@ window.DEFAULT_LEVELS = [
           "bear",
           "frog"
         ],
-        "answer": "frog"
+        "answer": "frog",
+        "sfxKey": "frog"
       }
     ]
   },
@@ -4851,7 +5036,7 @@ window.DEFAULT_LEVELS = [
       {
         "id": "qs2_1",
         "mode": "sound_match",
-        "prompt": "Quack, quack! Who says quack? Show me the duck!",
+        "prompt": "Who makes that sound? Show me the duck!",
         "audioKey": "snd2_duck",
         "recastText": "Yes! The yellow duck says quack, quack!",
         "recastAudioKey": "recast_snd2_duck",
@@ -4860,12 +5045,13 @@ window.DEFAULT_LEVELS = [
           "owl",
           "butterfly"
         ],
-        "answer": "duck"
+        "answer": "duck",
+        "sfxKey": "duck"
       },
       {
         "id": "qs2_2",
         "mode": "sound_match",
-        "prompt": "Buzz, buzz! Who flies around the flower?",
+        "prompt": "Who flies around the flower and makes that sound?",
         "audioKey": "snd2_bee",
         "recastText": "Yes! The busy little bee says buzz, buzz!",
         "recastAudioKey": "recast_snd2_bee",
@@ -4874,12 +5060,13 @@ window.DEFAULT_LEVELS = [
           "bee",
           "shark"
         ],
-        "answer": "bee"
+        "answer": "bee",
+        "sfxKey": "bee"
       },
       {
         "id": "qs2_3",
         "mode": "sound_match",
-        "prompt": "Hoo-hoo! Who sits in the tree at night?",
+        "prompt": "Who sits in the tree at night and makes that sound?",
         "audioKey": "snd2_owl",
         "recastText": "Yes! The brown owl says hoo-hoo!",
         "recastAudioKey": "recast_snd2_owl",
@@ -4888,12 +5075,13 @@ window.DEFAULT_LEVELS = [
           "ladybug",
           "owl"
         ],
-        "answer": "owl"
+        "answer": "owl",
+        "sfxKey": "owl"
       },
       {
         "id": "qs2_4",
         "mode": "sound_match",
-        "prompt": "Rawr! Who is the big green dinosaur?",
+        "prompt": "Who is the big green dinosaur?",
         "audioKey": "snd2_dino",
         "recastText": "Rawr! The green dinosaur says rawr!",
         "recastAudioKey": "recast_snd2_dino",
@@ -4902,12 +5090,13 @@ window.DEFAULT_LEVELS = [
           "zebra",
           "giraffe"
         ],
-        "answer": "dinosaur"
+        "answer": "dinosaur",
+        "sfxKey": "dinosaur"
       },
       {
         "id": "qs2_5",
         "mode": "sound_match",
-        "prompt": "Knock, knock! Who is at the door?",
+        "prompt": "Listen! Who is at the door?",
         "audioKey": "snd2_door",
         "recastText": "Knock, knock! Open the door!",
         "recastAudioKey": "recast_snd2_door",
@@ -4916,7 +5105,8 @@ window.DEFAULT_LEVELS = [
           "door",
           "towel"
         ],
-        "answer": "door"
+        "answer": "door",
+        "sfxKey": "door_knock"
       }
     ]
   },

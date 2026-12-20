@@ -9,7 +9,7 @@ import edge_tts
 VOICE_FEMALE_UK = "en-GB-LibbyNeural"  # Genel konuşmacı (Kadın - UK)
 VOICE_MALE_UK = "en-GB-RyanNeural"     # Genel konuşmacı (Erkek - UK)
 VOICE_BUDDY = "en-US-AnaNeural"        # Oyun arkadaşı (Çocuk sesi)
-BUDDY_LEVELS = {"lvl_routine_1", "lvl_coplay_1", "lvl_coplay_2"}
+BUDDY_LEVELS = {"lvl_routine_1", "lvl_routine_2", "lvl_routine_3", "lvl_coplay_1", "lvl_coplay_2"}
 RATE = "-10%"              # 3-4 yaş algısına uygun %10 yavaşlatılmış net okuma
 AUDIO_DIR = "assets/audio"
 
