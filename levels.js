@@ -5315,5 +5315,2030 @@ window.DEFAULT_LEVELS = [
         "recastAudioKey": "co2_rec_in"
       }
     ]
+  },
+  {
+    "id": "lvl_shadow_1",
+    "title": "Shadow Animals",
+    "tr": "Gölge Hayvanlar",
+    "icon": "assets/cards/elephant.png",
+    "color": "#EDE9FE",
+    "badge": "👤 Gölge",
+    "questionsPerRun": 6,
+    "questions": [
+      {
+        "id": "qsh1_1",
+        "mode": "shadow_match",
+        "prompt": "Where is the cat?",
+        "audioKey": "cat_where",
+        "recastText": "Yes! It is a cute cat! Meow, meow!",
+        "recastAudioKey": "recast_cat",
+        "cards": [
+          "cat",
+          "sheep",
+          "elephant"
+        ],
+        "answer": "cat"
+      },
+      {
+        "id": "qsh1_2",
+        "mode": "shadow_match",
+        "prompt": "Where is the dog?",
+        "audioKey": "dog_where",
+        "recastText": "Yes! It is a happy dog! Woof, woof!",
+        "recastAudioKey": "recast_dog",
+        "cards": [
+          "dog",
+          "horse",
+          "monkey"
+        ],
+        "answer": "dog"
+      },
+      {
+        "id": "qsh1_3",
+        "mode": "shadow_match",
+        "prompt": "Where is the cow?",
+        "audioKey": "cow_where",
+        "recastText": "Yes! It is a big cow! Moo, moo!",
+        "recastAudioKey": "recast_cow",
+        "cards": [
+          "cow",
+          "rabbit",
+          "bear"
+        ],
+        "answer": "cow"
+      },
+      {
+        "id": "qsh1_4",
+        "mode": "shadow_match",
+        "prompt": "Where is the sheep?",
+        "audioKey": "sheep_where",
+        "recastText": "Yes! A soft white sheep! Baa, baa!",
+        "recastAudioKey": "recast_sheep",
+        "cards": [
+          "sheep",
+          "lion",
+          "frog"
+        ],
+        "answer": "sheep"
+      },
+      {
+        "id": "qsh1_5",
+        "mode": "shadow_match",
+        "prompt": "Where is the horse?",
+        "audioKey": "horse_where",
+        "recastText": "Yes! A fast brown horse! Neigh!",
+        "recastAudioKey": "recast_horse",
+        "cards": [
+          "horse",
+          "elephant",
+          "fish"
+        ],
+        "answer": "horse"
+      },
+      {
+        "id": "qsh1_6",
+        "mode": "shadow_match",
+        "prompt": "Where is the rabbit?",
+        "audioKey": "rabbit_where",
+        "recastText": "Yes! A little white rabbit! Hop, hop, hop!",
+        "recastAudioKey": "recast_rabbit",
+        "cards": [
+          "rabbit",
+          "monkey",
+          "dinosaur"
+        ],
+        "answer": "rabbit"
+      },
+      {
+        "id": "qsh1_7",
+        "mode": "shadow_match",
+        "prompt": "Where is the lion?",
+        "audioKey": "lion_where",
+        "recastText": "Yes! It is a big lion! Roar like a lion!",
+        "recastAudioKey": "recast_lion",
+        "cards": [
+          "lion",
+          "bear",
+          "turtle"
+        ],
+        "answer": "lion"
+      },
+      {
+        "id": "qsh1_8",
+        "mode": "shadow_match",
+        "prompt": "Where is the elephant?",
+        "audioKey": "elephant_where",
+        "recastText": "Yes! A big gray elephant! Stomp, stomp!",
+        "recastAudioKey": "recast_elephant",
+        "cards": [
+          "elephant",
+          "frog",
+          "shark"
+        ],
+        "answer": "elephant"
+      },
+      {
+        "id": "qsh1_9",
+        "mode": "shadow_match",
+        "prompt": "Where is the monkey?",
+        "audioKey": "monkey_where",
+        "recastText": "Yes! A silly monkey with a yellow banana!",
+        "recastAudioKey": "recast_monkey",
+        "cards": [
+          "monkey",
+          "fish",
+          "whale"
+        ],
+        "answer": "monkey"
+      },
+      {
+        "id": "qsh1_10",
+        "mode": "shadow_match",
+        "prompt": "Where is the bear?",
+        "audioKey": "bear_where",
+        "recastText": "Yes! A big brown bear! Hello, bear!",
+        "recastAudioKey": "recast_bear",
+        "cards": [
+          "bear",
+          "dinosaur",
+          "crocodile"
+        ],
+        "answer": "bear"
+      },
+      {
+        "id": "qsh1_11",
+        "mode": "shadow_match",
+        "prompt": "Where is the frog?",
+        "audioKey": "frog_where",
+        "recastText": "Yes! A green frog! Jump like a frog!",
+        "recastAudioKey": "recast_frog",
+        "cards": [
+          "frog",
+          "turtle",
+          "giraffe"
+        ],
+        "answer": "frog"
+      },
+      {
+        "id": "qsh1_12",
+        "mode": "shadow_match",
+        "prompt": "Where is the fish?",
+        "audioKey": "fish_where",
+        "recastText": "Yes! A little fish swimming in the water!",
+        "recastAudioKey": "recast_fish",
+        "cards": [
+          "fish",
+          "shark",
+          "duck"
+        ],
+        "answer": "fish"
+      },
+      {
+        "id": "qsh1_13",
+        "mode": "shadow_match",
+        "prompt": "Where is the dinosaur?",
+        "audioKey": "dinosaur_where",
+        "recastText": "Yes! A cute green dinosaur! Rawr!",
+        "recastAudioKey": "recast_dinosaur",
+        "cards": [
+          "dinosaur",
+          "whale",
+          "butterfly"
+        ],
+        "answer": "dinosaur"
+      },
+      {
+        "id": "qsh1_14",
+        "mode": "shadow_match",
+        "prompt": "Where is the turtle?",
+        "audioKey": "turtle_where",
+        "recastText": "Yes! A green sea turtle swimming slowly!",
+        "recastAudioKey": "recast_turtle",
+        "cards": [
+          "turtle",
+          "crocodile",
+          "owl"
+        ],
+        "answer": "turtle"
+      },
+      {
+        "id": "qsh1_15",
+        "mode": "shadow_match",
+        "prompt": "Where is the shark?",
+        "audioKey": "shark_where",
+        "recastText": "Yes! A blue shark in the ocean! Baby shark, doo-doo!",
+        "recastAudioKey": "recast_shark",
+        "cards": [
+          "shark",
+          "giraffe",
+          "cat"
+        ],
+        "answer": "shark"
+      },
+      {
+        "id": "qsh1_16",
+        "mode": "shadow_match",
+        "prompt": "Where is the whale?",
+        "audioKey": "whale_where",
+        "recastText": "Yes! A huge blue whale spouting water!",
+        "recastAudioKey": "recast_whale",
+        "cards": [
+          "whale",
+          "duck",
+          "dog"
+        ],
+        "answer": "whale"
+      },
+      {
+        "id": "qsh1_17",
+        "mode": "shadow_match",
+        "prompt": "Where is the crocodile?",
+        "audioKey": "crocodile_where",
+        "recastText": "Yes! A green crocodile! Snap, snap!",
+        "recastAudioKey": "recast_crocodile",
+        "cards": [
+          "crocodile",
+          "butterfly",
+          "cow"
+        ],
+        "answer": "crocodile"
+      },
+      {
+        "id": "qsh1_18",
+        "mode": "shadow_match",
+        "prompt": "Where is the giraffe?",
+        "audioKey": "giraffe_where",
+        "recastText": "Yes! A tall spotted giraffe with a long neck!",
+        "recastAudioKey": "recast_giraffe",
+        "cards": [
+          "giraffe",
+          "owl",
+          "sheep"
+        ],
+        "answer": "giraffe"
+      },
+      {
+        "id": "qsh1_19",
+        "mode": "shadow_match",
+        "prompt": "Where is the duck?",
+        "audioKey": "duck_where",
+        "recastText": "Yes! A cute yellow duck! Quack, quack!",
+        "recastAudioKey": "recast_duck",
+        "cards": [
+          "duck",
+          "cat",
+          "horse"
+        ],
+        "answer": "duck"
+      },
+      {
+        "id": "qsh1_20",
+        "mode": "shadow_match",
+        "prompt": "Where is the butterfly?",
+        "audioKey": "butterfly_where",
+        "recastText": "Yes! A pretty butterfly flying in the garden!",
+        "recastAudioKey": "recast_butterfly",
+        "cards": [
+          "butterfly",
+          "dog",
+          "rabbit"
+        ],
+        "answer": "butterfly"
+      },
+      {
+        "id": "qsh1_21",
+        "mode": "shadow_match",
+        "prompt": "Where is the owl?",
+        "audioKey": "owl_where",
+        "recastText": "Yes! A brown owl sitting on a branch! Hoo-hoo!",
+        "recastAudioKey": "recast_owl",
+        "cards": [
+          "owl",
+          "cow",
+          "lion"
+        ],
+        "answer": "owl"
+      }
+    ]
+  },
+  {
+    "id": "lvl_shadow_2",
+    "title": "Shadow Vehicles & Toys",
+    "tr": "Gölge Taşıtlar & Nesneler",
+    "icon": "assets/cards/digger.png",
+    "color": "#E0F2FE",
+    "badge": "👤 Gölge 2",
+    "questionsPerRun": 6,
+    "questions": [
+      {
+        "id": "qsh2_1",
+        "mode": "shadow_match",
+        "prompt": "Where is the car?",
+        "audioKey": "car_where",
+        "recastText": "Yes! A red car! Beep-beep! Car go fast!",
+        "recastAudioKey": "recast_car",
+        "cards": [
+          "car",
+          "truck",
+          "boat"
+        ],
+        "answer": "car"
+      },
+      {
+        "id": "qsh2_2",
+        "mode": "shadow_match",
+        "prompt": "Where is the bus?",
+        "audioKey": "bus_where",
+        "recastText": "Yes! A big yellow bus! The wheels go round and round!",
+        "recastAudioKey": "recast_bus",
+        "cards": [
+          "bus",
+          "train",
+          "helicopter"
+        ],
+        "answer": "bus"
+      },
+      {
+        "id": "qsh2_3",
+        "mode": "shadow_match",
+        "prompt": "Where is the digger?",
+        "audioKey": "digger_where",
+        "recastText": "Yes! The yellow digger is digging! Dig, dig, dig!",
+        "recastAudioKey": "recast_digger",
+        "cards": [
+          "digger",
+          "plane",
+          "tractor"
+        ],
+        "answer": "digger"
+      },
+      {
+        "id": "qsh2_4",
+        "mode": "shadow_match",
+        "prompt": "Where is the truck?",
+        "audioKey": "truck_where",
+        "recastText": "Yes! A big blue truck! Load the blocks!",
+        "recastAudioKey": "recast_truck",
+        "cards": [
+          "truck",
+          "fire_truck",
+          "rocket"
+        ],
+        "answer": "truck"
+      },
+      {
+        "id": "qsh2_5",
+        "mode": "shadow_match",
+        "prompt": "Where is the train?",
+        "audioKey": "train_where",
+        "recastText": "Yes! It is a train! Choo-choo!",
+        "recastAudioKey": "recast_train",
+        "cards": [
+          "train",
+          "boat",
+          "submarine"
+        ],
+        "answer": "train"
+      },
+      {
+        "id": "qsh2_6",
+        "mode": "shadow_match",
+        "prompt": "Where is the plane?",
+        "audioKey": "plane_where",
+        "recastText": "Yes! An airplane up in the sky!",
+        "recastAudioKey": "recast_plane",
+        "cards": [
+          "plane",
+          "helicopter",
+          "hot_air_balloon"
+        ],
+        "answer": "plane"
+      },
+      {
+        "id": "qsh2_7",
+        "mode": "shadow_match",
+        "prompt": "Where is the fire truck?",
+        "audioKey": "fire_truck_where",
+        "recastText": "Yes! A red fire truck! Wee-ooo, wee-ooo!",
+        "recastAudioKey": "recast_fire_truck",
+        "cards": [
+          "fire_truck",
+          "tractor",
+          "bicycle"
+        ],
+        "answer": "fire_truck"
+      },
+      {
+        "id": "qsh2_8",
+        "mode": "shadow_match",
+        "prompt": "Where is the boat?",
+        "audioKey": "boat_where",
+        "recastText": "Yes! A boat on the water! Row, row, row!",
+        "recastAudioKey": "recast_boat",
+        "cards": [
+          "boat",
+          "rocket",
+          "dump_truck"
+        ],
+        "answer": "boat"
+      },
+      {
+        "id": "qsh2_9",
+        "mode": "shadow_match",
+        "prompt": "Where is the helicopter?",
+        "audioKey": "helicopter_where",
+        "recastText": "Yes! A blue helicopter flying up high!",
+        "recastAudioKey": "recast_helicopter",
+        "cards": [
+          "helicopter",
+          "submarine",
+          "bulldozer"
+        ],
+        "answer": "helicopter"
+      },
+      {
+        "id": "qsh2_10",
+        "mode": "shadow_match",
+        "prompt": "Where is the tractor?",
+        "audioKey": "tractor_where",
+        "recastText": "Yes! A big green tractor on the farm!",
+        "recastAudioKey": "recast_tractor",
+        "cards": [
+          "tractor",
+          "hot_air_balloon",
+          "crane"
+        ],
+        "answer": "tractor"
+      },
+      {
+        "id": "qsh2_11",
+        "mode": "shadow_match",
+        "prompt": "Where is the rocket?",
+        "audioKey": "rocket_where",
+        "recastText": "Yes! Three, two, one, blast off! Rocket goes up!",
+        "recastAudioKey": "recast_rocket",
+        "cards": [
+          "rocket",
+          "bicycle",
+          "teddy_bear"
+        ],
+        "answer": "rocket"
+      },
+      {
+        "id": "qsh2_12",
+        "mode": "shadow_match",
+        "prompt": "Where is the submarine?",
+        "audioKey": "submarine_where",
+        "recastText": "Yes! A yellow submarine under the water!",
+        "recastAudioKey": "recast_submarine",
+        "cards": [
+          "submarine",
+          "dump_truck",
+          "ball"
+        ],
+        "answer": "submarine"
+      },
+      {
+        "id": "qsh2_13",
+        "mode": "shadow_match",
+        "prompt": "Where is the hot air balloon?",
+        "audioKey": "hot_air_balloon_where",
+        "recastText": "Yes! A colorful hot air balloon up in the sky!",
+        "recastAudioKey": "recast_hot_air_balloon",
+        "cards": [
+          "hot_air_balloon",
+          "bulldozer",
+          "book"
+        ],
+        "answer": "hot_air_balloon"
+      },
+      {
+        "id": "qsh2_14",
+        "mode": "shadow_match",
+        "prompt": "Where is the bicycle?",
+        "audioKey": "bicycle_where",
+        "recastText": "Yes! A green bicycle! Ring, ring!",
+        "recastAudioKey": "recast_bicycle",
+        "cards": [
+          "bicycle",
+          "crane",
+          "apple"
+        ],
+        "answer": "bicycle"
+      },
+      {
+        "id": "qsh2_15",
+        "mode": "shadow_match",
+        "prompt": "Where is the dump truck?",
+        "audioKey": "dump_truck_where",
+        "recastText": "Yes! A big yellow dump truck! Load the sand!",
+        "recastAudioKey": "recast_dump_truck",
+        "cards": [
+          "dump_truck",
+          "teddy_bear",
+          "banana"
+        ],
+        "answer": "dump_truck"
+      },
+      {
+        "id": "qsh2_16",
+        "mode": "shadow_match",
+        "prompt": "Where is the bulldozer?",
+        "audioKey": "bulldozer_where",
+        "recastText": "Yes! A strong orange bulldozer pushing dirt!",
+        "recastAudioKey": "recast_bulldozer",
+        "cards": [
+          "bulldozer",
+          "ball",
+          "pineapple"
+        ],
+        "answer": "bulldozer"
+      },
+      {
+        "id": "qsh2_17",
+        "mode": "shadow_match",
+        "prompt": "Where is the crane?",
+        "audioKey": "crane_where",
+        "recastText": "Yes! A tall yellow crane lifting the box up high!",
+        "recastAudioKey": "recast_crane",
+        "cards": [
+          "crane",
+          "book",
+          "star"
+        ],
+        "answer": "crane"
+      },
+      {
+        "id": "qsh2_18",
+        "mode": "shadow_match",
+        "prompt": "Where is the teddy bear?",
+        "audioKey": "teddy_bear_where",
+        "recastText": "Yes! Give Teddy a big bear hug!",
+        "recastAudioKey": "recast_teddy_bear",
+        "cards": [
+          "teddy_bear",
+          "apple",
+          "car"
+        ],
+        "answer": "teddy_bear"
+      },
+      {
+        "id": "qsh2_19",
+        "mode": "shadow_match",
+        "prompt": "Where is the ball?",
+        "audioKey": "ball_where",
+        "recastText": "Yes! Roll the ball to me! Catch it!",
+        "recastAudioKey": "recast_ball",
+        "cards": [
+          "ball",
+          "banana",
+          "bus"
+        ],
+        "answer": "ball"
+      },
+      {
+        "id": "qsh2_20",
+        "mode": "shadow_match",
+        "prompt": "Where is the book?",
+        "audioKey": "book_where",
+        "recastText": "Yes! Story time! Turn the page!",
+        "recastAudioKey": "recast_book",
+        "cards": [
+          "book",
+          "pineapple",
+          "digger"
+        ],
+        "answer": "book"
+      },
+      {
+        "id": "qsh2_21",
+        "mode": "shadow_match",
+        "prompt": "Where is the apple?",
+        "audioKey": "apple_where",
+        "recastText": "Mmm, a yummy red apple! Take a big bite!",
+        "recastAudioKey": "recast_apple",
+        "cards": [
+          "apple",
+          "star",
+          "truck"
+        ],
+        "answer": "apple"
+      },
+      {
+        "id": "qsh2_22",
+        "mode": "shadow_match",
+        "prompt": "Where is the banana?",
+        "audioKey": "banana_where",
+        "recastText": "Yes! A yummy yellow banana! Peel it!",
+        "recastAudioKey": "recast_banana",
+        "cards": [
+          "banana",
+          "car",
+          "train"
+        ],
+        "answer": "banana"
+      },
+      {
+        "id": "qsh2_23",
+        "mode": "shadow_match",
+        "prompt": "Where is the pineapple?",
+        "audioKey": "pineapple_where",
+        "recastText": "Yes! A yellow pineapple!",
+        "recastAudioKey": "recast_pineapple",
+        "cards": [
+          "pineapple",
+          "bus",
+          "plane"
+        ],
+        "answer": "pineapple"
+      },
+      {
+        "id": "qsh2_24",
+        "mode": "shadow_match",
+        "prompt": "Where is the star?",
+        "audioKey": "star_where",
+        "recastText": "Yes! Twinkle, twinkle, little star!",
+        "recastAudioKey": "recast_star",
+        "cards": [
+          "star",
+          "digger",
+          "fire_truck"
+        ],
+        "answer": "star"
+      }
+    ]
+  },
+  {
+    "id": "lvl_line_opposites",
+    "title": "Match Opposites",
+    "tr": "Zıtları Çizerek Eşleştir",
+    "icon": "assets/cards/big_1.png",
+    "color": "#FEF3C7",
+    "badge": "〰️ Zıtlar",
+    "questionsPerRun": 3,
+    "questions": [
+      {
+        "id": "qlo_1",
+        "mode": "line_match",
+        "prompt": "Match the opposites!",
+        "pairs": [
+          {
+            "id": "op1",
+            "left": {
+              "type": "card",
+              "cardId": "big_1",
+              "audioKey": "opp_big_1"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "small_1"
+            },
+            "recastText": "Yes! The bear is big, and the mouse is small!",
+            "recastAudioKey": "recast_opp_big_1"
+          },
+          {
+            "id": "op2",
+            "left": {
+              "type": "card",
+              "cardId": "fast_1",
+              "audioKey": "opp_fast_1"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "slow_1"
+            },
+            "recastText": "Vroom! The sport car goes super fast! The snail is slow!",
+            "recastAudioKey": "recast_opp_fast_1"
+          },
+          {
+            "id": "op3",
+            "left": {
+              "type": "card",
+              "cardId": "dirty_1",
+              "audioKey": "opp_dirty_1"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "clean_1"
+            },
+            "recastText": "Oh no! The puppy played in the mud and got dirty! Let us wash him!",
+            "recastAudioKey": "recast_opp_dirty_1"
+          }
+        ]
+      },
+      {
+        "id": "qlo_2",
+        "mode": "line_match",
+        "prompt": "Match the opposites!",
+        "pairs": [
+          {
+            "id": "op4",
+            "left": {
+              "type": "card",
+              "cardId": "big_2",
+              "audioKey": "co2_big_small"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "small_2",
+              "audioKey": "opp_small_2"
+            },
+            "recastText": "Yes! A tiny small chick! The elephant is big!",
+            "recastAudioKey": "recast_opp_small_2"
+          },
+          {
+            "id": "op5",
+            "left": {
+              "type": "card",
+              "cardId": "fast_2"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "slow_2",
+              "audioKey": "opp_slow_2"
+            },
+            "recastText": "Yes! The turtle walks slow, and the rabbit runs fast!",
+            "recastAudioKey": "recast_opp_slow_2"
+          },
+          {
+            "id": "op6",
+            "left": {
+              "type": "card",
+              "cardId": "dirty_2"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "clean_2",
+              "audioKey": "opp_clean_2"
+            },
+            "recastText": "Sparkle, sparkle! The blue car is clean!",
+            "recastAudioKey": "recast_opp_clean_2"
+          }
+        ]
+      },
+      {
+        "id": "qlo_3",
+        "mode": "line_match",
+        "prompt": "Match the opposites!",
+        "pairs": [
+          {
+            "id": "op7",
+            "left": {
+              "type": "card",
+              "cardId": "full_1",
+              "audioKey": "opp_full_1"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "empty_1"
+            },
+            "recastText": "Yes! This glass is full of yummy berries! That one is empty!",
+            "recastAudioKey": "recast_opp_full_1"
+          },
+          {
+            "id": "op8",
+            "left": {
+              "type": "card",
+              "cardId": "hot_1"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "cold_1",
+              "audioKey": "opp_cold_1"
+            },
+            "recastText": "Brrr! Ice is cold! Hot cocoa is hot!",
+            "recastAudioKey": "recast_opp_cold_1"
+          },
+          {
+            "id": "op9",
+            "left": {
+              "type": "card",
+              "cardId": "open_1"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "close_1",
+              "audioKey": "opp_close_1"
+            },
+            "recastText": "Yes! The treasure box is closed! Can you open it?",
+            "recastAudioKey": "recast_opp_close_1"
+          }
+        ]
+      },
+      {
+        "id": "qlo_4",
+        "mode": "line_match",
+        "prompt": "Match the opposites!",
+        "pairs": [
+          {
+            "id": "op10",
+            "left": {
+              "type": "card",
+              "cardId": "full_2"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "empty_2",
+              "audioKey": "opp_empty_2"
+            },
+            "recastText": "Yes! The wagon is empty! All the toys are out!",
+            "recastAudioKey": "recast_opp_empty_2"
+          },
+          {
+            "id": "op11",
+            "left": {
+              "type": "card",
+              "cardId": "hot_2",
+              "audioKey": "opp_hot_2"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "cold_2"
+            },
+            "recastText": "Careful, the soup is hot! Blow on it!",
+            "recastAudioKey": "recast_opp_hot_2"
+          },
+          {
+            "id": "op12",
+            "left": {
+              "type": "card",
+              "cardId": "open_2",
+              "audioKey": "opp_open_2"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "close_2"
+            },
+            "recastText": "Yes! The storybook is open! Let us read!",
+            "recastAudioKey": "recast_opp_open_2"
+          }
+        ]
+      },
+      {
+        "id": "qlo_5",
+        "mode": "line_match",
+        "prompt": "Match the opposites!",
+        "pairs": [
+          {
+            "id": "op13",
+            "left": {
+              "type": "card",
+              "cardId": "wet_1"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "dry_1",
+              "audioKey": "opp_dry_1"
+            },
+            "recastText": "Yes! Under the warm sun, the umbrella is dry!",
+            "recastAudioKey": "recast_opp_dry_1"
+          },
+          {
+            "id": "op14",
+            "left": {
+              "type": "card",
+              "cardId": "wet_2",
+              "audioKey": "opp_wet_2"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "dry_2"
+            },
+            "recastText": "Splash! Wet in the rain! And sunny is dry!",
+            "recastAudioKey": "recast_opp_wet_2"
+          },
+          {
+            "id": "op15",
+            "left": {
+              "type": "card",
+              "cardId": "big_1",
+              "audioKey": "opp_big_1"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "small_1"
+            },
+            "recastText": "Yes! The bear is big, and the mouse is small!",
+            "recastAudioKey": "recast_opp_big_1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lvl_line_sounds",
+    "title": "Match the Sound",
+    "tr": "Sesi Çizerek Eşleştir",
+    "icon": "assets/cards/lion.png",
+    "color": "#DCFCE7",
+    "badge": "〰️ Ses",
+    "questionsPerRun": 3,
+    "questions": [
+      {
+        "id": "qls_1",
+        "mode": "line_match",
+        "prompt": "Listen and match the sounds!",
+        "pairs": [
+          {
+            "id": "sf1",
+            "left": {
+              "type": "sfx",
+              "sfxKey": "cow",
+              "label": "cow"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "cow",
+              "audioKey": "cow"
+            },
+            "recastText": "Yes! The cow says moo!",
+            "recastAudioKey": "recast_snd_cow"
+          },
+          {
+            "id": "sf2",
+            "left": {
+              "type": "sfx",
+              "sfxKey": "lion",
+              "label": "lion"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "lion",
+              "audioKey": "lion"
+            },
+            "recastText": "Yes! The big lion says roar!",
+            "recastAudioKey": "recast_snd_lion"
+          },
+          {
+            "id": "sf3",
+            "left": {
+              "type": "sfx",
+              "sfxKey": "fire_truck",
+              "label": "fire_truck"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "fire_truck",
+              "audioKey": "fire_truck"
+            },
+            "recastText": "Yes! The red fire truck goes wee-ooo!",
+            "recastAudioKey": "recast_snd_fire_truck"
+          }
+        ]
+      },
+      {
+        "id": "qls_2",
+        "mode": "line_match",
+        "prompt": "Listen and match the sounds!",
+        "pairs": [
+          {
+            "id": "sf4",
+            "left": {
+              "type": "sfx",
+              "sfxKey": "train",
+              "label": "train"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "train",
+              "audioKey": "train"
+            },
+            "recastText": "Yes! The train goes choo-choo!",
+            "recastAudioKey": "recast_snd_train"
+          },
+          {
+            "id": "sf5",
+            "left": {
+              "type": "sfx",
+              "sfxKey": "frog",
+              "label": "frog"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "frog",
+              "audioKey": "frog"
+            },
+            "recastText": "Yes! The green frog says ribbit! Jump, jump!",
+            "recastAudioKey": "recast_snd_frog"
+          },
+          {
+            "id": "sf6",
+            "left": {
+              "type": "sfx",
+              "sfxKey": "duck",
+              "label": "duck"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "duck",
+              "audioKey": "duck"
+            },
+            "recastText": "Yes! The yellow duck says quack, quack!",
+            "recastAudioKey": "recast_snd2_duck"
+          }
+        ]
+      },
+      {
+        "id": "qls_3",
+        "mode": "line_match",
+        "prompt": "Listen and match the sounds!",
+        "pairs": [
+          {
+            "id": "sf7",
+            "left": {
+              "type": "sfx",
+              "sfxKey": "bee",
+              "label": "bee"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "bee",
+              "audioKey": "bee"
+            },
+            "recastText": "Yes! The busy little bee says buzz, buzz!",
+            "recastAudioKey": "recast_snd2_bee"
+          },
+          {
+            "id": "sf8",
+            "left": {
+              "type": "sfx",
+              "sfxKey": "owl",
+              "label": "owl"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "owl",
+              "audioKey": "owl"
+            },
+            "recastText": "Yes! The brown owl says hoo-hoo!",
+            "recastAudioKey": "recast_snd2_owl"
+          },
+          {
+            "id": "sf9",
+            "left": {
+              "type": "sfx",
+              "sfxKey": "dinosaur",
+              "label": "dinosaur"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "dinosaur",
+              "audioKey": "dinosaur"
+            },
+            "recastText": "Rawr! The green dinosaur says rawr!",
+            "recastAudioKey": "recast_snd2_dino"
+          }
+        ]
+      },
+      {
+        "id": "qls_4",
+        "mode": "line_match",
+        "prompt": "Listen and match the sounds!",
+        "pairs": [
+          {
+            "id": "sf10",
+            "left": {
+              "type": "sfx",
+              "sfxKey": "door_knock",
+              "label": "door"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "door",
+              "audioKey": "door"
+            },
+            "recastText": "Knock, knock! Open the door!",
+            "recastAudioKey": "recast_snd2_door"
+          },
+          {
+            "id": "sf11",
+            "left": {
+              "type": "sfx",
+              "sfxKey": "cow",
+              "label": "cow"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "cow",
+              "audioKey": "cow"
+            },
+            "recastText": "Yes! The cow says moo!",
+            "recastAudioKey": "recast_snd_cow"
+          },
+          {
+            "id": "sf12",
+            "left": {
+              "type": "sfx",
+              "sfxKey": "train",
+              "label": "train"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "train",
+              "audioKey": "train"
+            },
+            "recastText": "Yes! The train goes choo-choo!",
+            "recastAudioKey": "recast_snd_train"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lvl_line_colors",
+    "title": "Match the Color",
+    "tr": "Rengi Çizerek Eşleştir",
+    "icon": "assets/cards/rainbow.png",
+    "color": "#FCE7F3",
+    "badge": "〰️ Renk",
+    "questionsPerRun": 3,
+    "questions": [
+      {
+        "id": "qlc_1",
+        "mode": "line_match",
+        "prompt": "Match the colors!",
+        "pairs": [
+          {
+            "id": "cl1",
+            "left": {
+              "type": "color",
+              "color": "red",
+              "label": "red",
+              "audioKey": "red"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "red_car",
+              "audioKey": "red_car"
+            },
+            "recastText": "Yes! A fast red car! Drive the red car!",
+            "recastAudioKey": "recast_red_car"
+          },
+          {
+            "id": "cl2",
+            "left": {
+              "type": "color",
+              "color": "blue",
+              "label": "blue",
+              "audioKey": "blue"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "blue_digger",
+              "audioKey": "blue_digger"
+            },
+            "recastText": "Yes! A cool blue digger!",
+            "recastAudioKey": "recast_blue_digger"
+          },
+          {
+            "id": "cl3",
+            "left": {
+              "type": "color",
+              "color": "yellow",
+              "label": "yellow",
+              "audioKey": "yellow"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "banana",
+              "audioKey": "banana"
+            },
+            "recastText": "Yes! A yummy yellow banana! Peel it!",
+            "recastAudioKey": "recast_banana"
+          }
+        ]
+      },
+      {
+        "id": "qlc_2",
+        "mode": "line_match",
+        "prompt": "Match the colors!",
+        "pairs": [
+          {
+            "id": "cl4",
+            "left": {
+              "type": "color",
+              "color": "green",
+              "label": "green",
+              "audioKey": "green"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "frog",
+              "audioKey": "frog"
+            },
+            "recastText": "Yes! A green frog! Jump like a frog!",
+            "recastAudioKey": "recast_frog"
+          },
+          {
+            "id": "cl5",
+            "left": {
+              "type": "color",
+              "color": "red",
+              "label": "red",
+              "audioKey": "red"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "strawberry",
+              "audioKey": "strawberry"
+            },
+            "recastText": "Yes! A sweet red strawberry! Yummy!",
+            "recastAudioKey": "recast_strawberry"
+          },
+          {
+            "id": "cl6",
+            "left": {
+              "type": "color",
+              "color": "orange",
+              "label": "orange",
+              "audioKey": "color_orange"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "carrot",
+              "audioKey": "carrot"
+            },
+            "recastText": "Yes! A crunchy orange carrot!",
+            "recastAudioKey": "recast_carrot"
+          }
+        ]
+      },
+      {
+        "id": "qlc_3",
+        "mode": "line_match",
+        "prompt": "Match the colors!",
+        "pairs": [
+          {
+            "id": "cl7",
+            "left": {
+              "type": "color",
+              "color": "yellow",
+              "label": "yellow",
+              "audioKey": "yellow"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "yellow_bus",
+              "audioKey": "yellow_bus"
+            },
+            "recastText": "Yes! It is a big yellow bus!",
+            "recastAudioKey": "recast_yellow_bus"
+          },
+          {
+            "id": "cl8",
+            "left": {
+              "type": "color",
+              "color": "blue",
+              "label": "blue",
+              "audioKey": "blue"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "blueberry",
+              "audioKey": "blueberry"
+            },
+            "recastText": "Yes! Little blue blueberries! Yummy!",
+            "recastAudioKey": "recast_blueberry"
+          },
+          {
+            "id": "cl9",
+            "left": {
+              "type": "color",
+              "color": "green",
+              "label": "green",
+              "audioKey": "green"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "broccoli",
+              "audioKey": "broccoli"
+            },
+            "recastText": "Yes! Healthy green broccoli! Looks like a little tree!",
+            "recastAudioKey": "recast_broccoli"
+          }
+        ]
+      },
+      {
+        "id": "qlc_4",
+        "mode": "line_match",
+        "prompt": "Match the colors!",
+        "pairs": [
+          {
+            "id": "cl10",
+            "left": {
+              "type": "color",
+              "color": "red",
+              "label": "red",
+              "audioKey": "red"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "fire_truck",
+              "audioKey": "fire_truck"
+            },
+            "recastText": "Yes! A red fire truck! Wee-ooo, wee-ooo!",
+            "recastAudioKey": "recast_fire_truck"
+          },
+          {
+            "id": "cl11",
+            "left": {
+              "type": "color",
+              "color": "yellow",
+              "label": "yellow",
+              "audioKey": "yellow"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "duck",
+              "audioKey": "duck"
+            },
+            "recastText": "Yes! A cute yellow duck! Quack, quack!",
+            "recastAudioKey": "recast_duck"
+          },
+          {
+            "id": "cl12",
+            "left": {
+              "type": "color",
+              "color": "green",
+              "label": "green",
+              "audioKey": "green"
+            },
+            "right": {
+              "type": "card",
+              "cardId": "dinosaur",
+              "audioKey": "dinosaur"
+            },
+            "recastText": "Yes! A cute green dinosaur! Rawr!",
+            "recastAudioKey": "recast_dinosaur"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lvl_sort_animals_vehicles",
+    "title": "Animals vs Vehicles",
+    "tr": "Hayvanlar / Taşıtlar Sepeti",
+    "icon": "assets/cards/truck.png",
+    "color": "#FEF3C7",
+    "badge": "🧺 Sepet",
+    "questionsPerRun": 2,
+    "questions": [
+      {
+        "id": "qsv_1",
+        "mode": "bucket_sort",
+        "buckets": [
+          {
+            "id": "animals",
+            "label": "Animals",
+            "icon": "lion",
+            "color": "#F59E0B"
+          },
+          {
+            "id": "vehicles",
+            "label": "Vehicles",
+            "icon": "digger",
+            "color": "#3B82F6"
+          }
+        ],
+        "items": [
+          {
+            "cardId": "cat",
+            "bucketId": "animals",
+            "recastText": "Yes! It is a cute cat! Meow, meow!",
+            "recastAudioKey": "recast_cat"
+          },
+          {
+            "cardId": "dog",
+            "bucketId": "animals",
+            "recastText": "Yes! It is a happy dog! Woof, woof!",
+            "recastAudioKey": "recast_dog"
+          },
+          {
+            "cardId": "elephant",
+            "bucketId": "animals",
+            "recastText": "Yes! A big gray elephant! Stomp, stomp!",
+            "recastAudioKey": "recast_elephant"
+          },
+          {
+            "cardId": "car",
+            "bucketId": "vehicles",
+            "recastText": "Yes! A red car! Beep-beep! Car go fast!",
+            "recastAudioKey": "recast_car"
+          },
+          {
+            "cardId": "bus",
+            "bucketId": "vehicles",
+            "recastText": "Yes! A big yellow bus! The wheels go round and round!",
+            "recastAudioKey": "recast_bus"
+          },
+          {
+            "cardId": "fire_truck",
+            "bucketId": "vehicles",
+            "recastText": "Yes! A red fire truck! Wee-ooo, wee-ooo!",
+            "recastAudioKey": "recast_fire_truck"
+          }
+        ]
+      },
+      {
+        "id": "qsv_2",
+        "mode": "bucket_sort",
+        "buckets": [
+          {
+            "id": "animals",
+            "label": "Animals",
+            "icon": "lion",
+            "color": "#F59E0B"
+          },
+          {
+            "id": "vehicles",
+            "label": "Vehicles",
+            "icon": "digger",
+            "color": "#3B82F6"
+          }
+        ],
+        "items": [
+          {
+            "cardId": "cow",
+            "bucketId": "animals",
+            "recastText": "Yes! It is a big cow! Moo, moo!",
+            "recastAudioKey": "recast_cow"
+          },
+          {
+            "cardId": "rabbit",
+            "bucketId": "animals",
+            "recastText": "Yes! A little white rabbit! Hop, hop, hop!",
+            "recastAudioKey": "recast_rabbit"
+          },
+          {
+            "cardId": "giraffe",
+            "bucketId": "animals",
+            "recastText": "Yes! A tall spotted giraffe with a long neck!",
+            "recastAudioKey": "recast_giraffe"
+          },
+          {
+            "cardId": "train",
+            "bucketId": "vehicles",
+            "recastText": "Yes! It is a train! Choo-choo!",
+            "recastAudioKey": "recast_train"
+          },
+          {
+            "cardId": "plane",
+            "bucketId": "vehicles",
+            "recastText": "Yes! An airplane up in the sky!",
+            "recastAudioKey": "recast_plane"
+          },
+          {
+            "cardId": "helicopter",
+            "bucketId": "vehicles",
+            "recastText": "Yes! A blue helicopter flying up high!",
+            "recastAudioKey": "recast_helicopter"
+          }
+        ]
+      },
+      {
+        "id": "qsv_3",
+        "mode": "bucket_sort",
+        "buckets": [
+          {
+            "id": "animals",
+            "label": "Animals",
+            "icon": "lion",
+            "color": "#F59E0B"
+          },
+          {
+            "id": "vehicles",
+            "label": "Vehicles",
+            "icon": "digger",
+            "color": "#3B82F6"
+          }
+        ],
+        "items": [
+          {
+            "cardId": "duck",
+            "bucketId": "animals",
+            "recastText": "Yes! A cute yellow duck! Quack, quack!",
+            "recastAudioKey": "recast_duck"
+          },
+          {
+            "cardId": "zebra",
+            "bucketId": "animals",
+            "recastText": "Yes! A black and white striped zebra!",
+            "recastAudioKey": "recast_zebra"
+          },
+          {
+            "cardId": "turtle",
+            "bucketId": "animals",
+            "recastText": "Yes! A green sea turtle swimming slowly!",
+            "recastAudioKey": "recast_turtle"
+          },
+          {
+            "cardId": "boat",
+            "bucketId": "vehicles",
+            "recastText": "Yes! A boat on the water! Row, row, row!",
+            "recastAudioKey": "recast_boat"
+          },
+          {
+            "cardId": "rocket",
+            "bucketId": "vehicles",
+            "recastText": "Yes! Three, two, one, blast off! Rocket goes up!",
+            "recastAudioKey": "recast_rocket"
+          },
+          {
+            "cardId": "dump_truck",
+            "bucketId": "vehicles",
+            "recastText": "Yes! A big yellow dump truck! Load the sand!",
+            "recastAudioKey": "recast_dump_truck"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lvl_sort_fruits_veggies",
+    "title": "Fruits vs Veggies",
+    "tr": "Meyveler / Sebzeler Sepeti",
+    "icon": "assets/cards/avocado.png",
+    "color": "#DCFCE7",
+    "badge": "🧺 Sepet 2",
+    "questionsPerRun": 2,
+    "questions": [
+      {
+        "id": "qsf_1",
+        "mode": "bucket_sort",
+        "buckets": [
+          {
+            "id": "fruits",
+            "label": "Fruits",
+            "icon": "apple",
+            "color": "#EF4444"
+          },
+          {
+            "id": "veggies",
+            "label": "Veggies",
+            "icon": "carrot",
+            "color": "#22C55E"
+          }
+        ],
+        "items": [
+          {
+            "cardId": "apple",
+            "bucketId": "fruits",
+            "recastText": "Mmm, a yummy red apple! Take a big bite!",
+            "recastAudioKey": "recast_apple"
+          },
+          {
+            "cardId": "banana",
+            "bucketId": "fruits",
+            "recastText": "Yes! A yummy yellow banana! Peel it!",
+            "recastAudioKey": "recast_banana"
+          },
+          {
+            "cardId": "avocado",
+            "bucketId": "fruits",
+            "recastText": "Yes! A green avocado!",
+            "recastAudioKey": "recast_avocado"
+          },
+          {
+            "cardId": "carrot",
+            "bucketId": "veggies",
+            "recastText": "Yes! A crunchy orange carrot!",
+            "recastAudioKey": "recast_carrot"
+          },
+          {
+            "cardId": "broccoli",
+            "bucketId": "veggies",
+            "recastText": "Yes! Healthy green broccoli! Looks like a little tree!",
+            "recastAudioKey": "recast_broccoli"
+          },
+          {
+            "cardId": "cucumber",
+            "bucketId": "veggies",
+            "recastText": "Yes! A crunchy green cucumber!",
+            "recastAudioKey": "recast_cucumber"
+          }
+        ]
+      },
+      {
+        "id": "qsf_2",
+        "mode": "bucket_sort",
+        "buckets": [
+          {
+            "id": "fruits",
+            "label": "Fruits",
+            "icon": "apple",
+            "color": "#EF4444"
+          },
+          {
+            "id": "veggies",
+            "label": "Veggies",
+            "icon": "carrot",
+            "color": "#22C55E"
+          }
+        ],
+        "items": [
+          {
+            "cardId": "strawberry",
+            "bucketId": "fruits",
+            "recastText": "Yes! A sweet red strawberry! Yummy!",
+            "recastAudioKey": "recast_strawberry"
+          },
+          {
+            "cardId": "orange",
+            "bucketId": "fruits",
+            "recastText": "Yes! A juicy orange!",
+            "recastAudioKey": "recast_orange"
+          },
+          {
+            "cardId": "watermelon",
+            "bucketId": "fruits",
+            "recastText": "Yes! Sweet red watermelon! Delicious!",
+            "recastAudioKey": "recast_watermelon"
+          },
+          {
+            "cardId": "potato",
+            "bucketId": "veggies",
+            "recastText": "Yes! A brown potato!",
+            "recastAudioKey": "recast_potato"
+          },
+          {
+            "cardId": "corn",
+            "bucketId": "veggies",
+            "recastText": "Yes! Sweet yellow corn!",
+            "recastAudioKey": "recast_corn"
+          },
+          {
+            "cardId": "pepper",
+            "bucketId": "veggies",
+            "recastText": "Yes! A crunchy pepper!",
+            "recastAudioKey": "recast_pepper"
+          }
+        ]
+      },
+      {
+        "id": "qsf_3",
+        "mode": "bucket_sort",
+        "buckets": [
+          {
+            "id": "fruits",
+            "label": "Fruits",
+            "icon": "apple",
+            "color": "#EF4444"
+          },
+          {
+            "id": "veggies",
+            "label": "Veggies",
+            "icon": "carrot",
+            "color": "#22C55E"
+          }
+        ],
+        "items": [
+          {
+            "cardId": "grapes",
+            "bucketId": "fruits",
+            "recastText": "Yes! Purple grapes! Yummy!",
+            "recastAudioKey": "recast_grapes"
+          },
+          {
+            "cardId": "lemon",
+            "bucketId": "fruits",
+            "recastText": "Yes! A sour yellow lemon!",
+            "recastAudioKey": "recast_lemon"
+          },
+          {
+            "cardId": "peach",
+            "bucketId": "fruits",
+            "recastText": "Yes! A soft sweet peach!",
+            "recastAudioKey": "recast_peach"
+          },
+          {
+            "cardId": "mushroom",
+            "bucketId": "veggies",
+            "recastText": "Yes! A little mushroom!",
+            "recastAudioKey": "recast_mushroom"
+          },
+          {
+            "cardId": "carrot",
+            "bucketId": "veggies",
+            "recastText": "Yes! A crunchy orange carrot!",
+            "recastAudioKey": "recast_carrot"
+          },
+          {
+            "cardId": "broccoli",
+            "bucketId": "veggies",
+            "recastText": "Yes! Healthy green broccoli! Looks like a little tree!",
+            "recastAudioKey": "recast_broccoli"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lvl_sort_colors",
+    "title": "Color Baskets",
+    "tr": "Renk Sepetleri",
+    "icon": "assets/cards/yellow_digger.png",
+    "color": "#DBEAFE",
+    "badge": "🧺 Renk",
+    "questionsPerRun": 2,
+    "questions": [
+      {
+        "id": "qsc_1",
+        "mode": "bucket_sort",
+        "buckets": [
+          {
+            "id": "red",
+            "label": "Red",
+            "swatch": "#EF4444",
+            "audioKey": "red",
+            "color": "#EF4444"
+          },
+          {
+            "id": "blue",
+            "label": "Blue",
+            "swatch": "#3B82F6",
+            "audioKey": "blue",
+            "color": "#3B82F6"
+          }
+        ],
+        "items": [
+          {
+            "cardId": "red_car",
+            "bucketId": "red",
+            "recastText": "Yes! A fast red car! Drive the red car!",
+            "recastAudioKey": "recast_red_car"
+          },
+          {
+            "cardId": "apple",
+            "bucketId": "red",
+            "recastText": "Mmm, a yummy red apple! Take a big bite!",
+            "recastAudioKey": "recast_apple"
+          },
+          {
+            "cardId": "ladybug",
+            "bucketId": "red",
+            "recastText": "Yes! A cute red ladybug on a green leaf!",
+            "recastAudioKey": "recast_ladybug"
+          },
+          {
+            "cardId": "blue_car",
+            "bucketId": "blue",
+            "recastText": "Yes! Park the blue car in the garage!",
+            "recastAudioKey": "recast_blue_car"
+          },
+          {
+            "cardId": "blueberry",
+            "bucketId": "blue",
+            "recastText": "Yes! Little blue blueberries! Yummy!",
+            "recastAudioKey": "recast_blueberry"
+          },
+          {
+            "cardId": "whale",
+            "bucketId": "blue",
+            "recastText": "Yes! A huge blue whale spouting water!",
+            "recastAudioKey": "recast_whale"
+          }
+        ]
+      },
+      {
+        "id": "qsc_2",
+        "mode": "bucket_sort",
+        "buckets": [
+          {
+            "id": "yellow",
+            "label": "Yellow",
+            "swatch": "#FACC15",
+            "audioKey": "yellow",
+            "color": "#EAB308"
+          },
+          {
+            "id": "green",
+            "label": "Green",
+            "swatch": "#22C55E",
+            "audioKey": "green",
+            "color": "#22C55E"
+          }
+        ],
+        "items": [
+          {
+            "cardId": "yellow_digger",
+            "bucketId": "yellow",
+            "recastText": "Yes! A big yellow digger! Dig, dig, dig!",
+            "recastAudioKey": "recast_yellow_digger"
+          },
+          {
+            "cardId": "banana",
+            "bucketId": "yellow",
+            "recastText": "Yes! A yummy yellow banana! Peel it!",
+            "recastAudioKey": "recast_banana"
+          },
+          {
+            "cardId": "duck",
+            "bucketId": "yellow",
+            "recastText": "Yes! A cute yellow duck! Quack, quack!",
+            "recastAudioKey": "recast_duck"
+          },
+          {
+            "cardId": "green_bus",
+            "bucketId": "green",
+            "recastText": "Yes! Green bus! Green light, go!",
+            "recastAudioKey": "recast_green_bus"
+          },
+          {
+            "cardId": "frog",
+            "bucketId": "green",
+            "recastText": "Yes! A green frog! Jump like a frog!",
+            "recastAudioKey": "recast_frog"
+          },
+          {
+            "cardId": "dinosaur",
+            "bucketId": "green",
+            "recastText": "Yes! A cute green dinosaur! Rawr!",
+            "recastAudioKey": "recast_dinosaur"
+          }
+        ]
+      },
+      {
+        "id": "qsc_3",
+        "mode": "bucket_sort",
+        "buckets": [
+          {
+            "id": "red",
+            "label": "Red",
+            "swatch": "#EF4444",
+            "audioKey": "red",
+            "color": "#EF4444"
+          },
+          {
+            "id": "yellow",
+            "label": "Yellow",
+            "swatch": "#FACC15",
+            "audioKey": "yellow",
+            "color": "#EAB308"
+          }
+        ],
+        "items": [
+          {
+            "cardId": "red_bus",
+            "bucketId": "red",
+            "recastText": "Yes! A big red bus! Red light, stop!",
+            "recastAudioKey": "recast_red_bus"
+          },
+          {
+            "cardId": "cherry",
+            "bucketId": "red",
+            "recastText": "Yes! Two little red cherries!",
+            "recastAudioKey": "recast_cherry"
+          },
+          {
+            "cardId": "fire_truck",
+            "bucketId": "red",
+            "recastText": "Yes! A red fire truck! Wee-ooo, wee-ooo!",
+            "recastAudioKey": "recast_fire_truck"
+          },
+          {
+            "cardId": "yellow_car",
+            "bucketId": "yellow",
+            "recastText": "Yes! A shiny yellow car!",
+            "recastAudioKey": "recast_yellow_car"
+          },
+          {
+            "cardId": "lemon",
+            "bucketId": "yellow",
+            "recastText": "Yes! A sour yellow lemon!",
+            "recastAudioKey": "recast_lemon"
+          },
+          {
+            "cardId": "corn",
+            "bucketId": "yellow",
+            "recastText": "Yes! Sweet yellow corn!",
+            "recastAudioKey": "recast_corn"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lvl_sort_big_small",
+    "title": "Big vs Small",
+    "tr": "Büyük / Küçük Sepeti",
+    "icon": "assets/cards/whale.png",
+    "color": "#EDE9FE",
+    "badge": "🧺 Boyut",
+    "questionsPerRun": 2,
+    "questions": [
+      {
+        "id": "qsb_1",
+        "mode": "bucket_sort",
+        "buckets": [
+          {
+            "id": "big",
+            "label": "Big",
+            "icon": "big_1",
+            "color": "#8B5CF6"
+          },
+          {
+            "id": "small",
+            "label": "Small",
+            "icon": "small_1",
+            "color": "#EC4899"
+          }
+        ],
+        "items": [
+          {
+            "cardId": "big_1",
+            "bucketId": "big",
+            "recastText": "Yes! The bear is big, and the mouse is small!",
+            "recastAudioKey": "recast_opp_big_1"
+          },
+          {
+            "cardId": "elephant",
+            "bucketId": "big",
+            "recastText": "Yes! A big gray elephant! Stomp, stomp!",
+            "recastAudioKey": "recast_elephant"
+          },
+          {
+            "cardId": "whale",
+            "bucketId": "big",
+            "recastText": "Yes! A huge blue whale spouting water!",
+            "recastAudioKey": "recast_whale"
+          },
+          {
+            "cardId": "small_1",
+            "bucketId": "small",
+            "recastText": "Yes! The bear is big, and the mouse is small!",
+            "recastAudioKey": "recast_opp_big_1"
+          },
+          {
+            "cardId": "bee",
+            "bucketId": "small",
+            "recastText": "Yes! A busy yellow bee! Buzz, buzz!",
+            "recastAudioKey": "recast_bee"
+          },
+          {
+            "cardId": "cherry",
+            "bucketId": "small",
+            "recastText": "Yes! Two little red cherries!",
+            "recastAudioKey": "recast_cherry"
+          }
+        ]
+      },
+      {
+        "id": "qsb_2",
+        "mode": "bucket_sort",
+        "buckets": [
+          {
+            "id": "big",
+            "label": "Big",
+            "icon": "big_2",
+            "color": "#8B5CF6"
+          },
+          {
+            "id": "small",
+            "label": "Small",
+            "icon": "small_2",
+            "color": "#EC4899"
+          }
+        ],
+        "items": [
+          {
+            "cardId": "dinosaur",
+            "bucketId": "big",
+            "recastText": "Yes! A cute green dinosaur! Rawr!",
+            "recastAudioKey": "recast_dinosaur"
+          },
+          {
+            "cardId": "bus",
+            "bucketId": "big",
+            "recastText": "Yes! A big yellow bus! The wheels go round and round!",
+            "recastAudioKey": "recast_bus"
+          },
+          {
+            "cardId": "train",
+            "bucketId": "big",
+            "recastText": "Yes! It is a train! Choo-choo!",
+            "recastAudioKey": "recast_train"
+          },
+          {
+            "cardId": "small_2",
+            "bucketId": "small",
+            "recastText": "Yes! A tiny small chick! The elephant is big!",
+            "recastAudioKey": "recast_opp_small_2"
+          },
+          {
+            "cardId": "ladybug",
+            "bucketId": "small",
+            "recastText": "Yes! A cute red ladybug on a green leaf!",
+            "recastAudioKey": "recast_ladybug"
+          },
+          {
+            "cardId": "blueberry",
+            "bucketId": "small",
+            "recastText": "Yes! Little blue blueberries! Yummy!",
+            "recastAudioKey": "recast_blueberry"
+          }
+        ]
+      }
+    ]
   }
 ];

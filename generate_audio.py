@@ -55,6 +55,10 @@ def update_service_worker():
         "./",
         "./index.html",
         "./levels.js",
+        "./game-engine.js",
+        "./modes/shadow-match.js",
+        "./modes/line-match.js",
+        "./modes/bucket-sort.js",
         "./manifest.json",
     ]
     for folder in ["assets/icons", "assets/cards", "assets/audio", "assets/sfx"]:

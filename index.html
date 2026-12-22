@@ -346,6 +346,326 @@
       box-shadow: 0 18px 34px rgba(34, 197, 94, 0.28);
     }
 
+    /* --- NEW INTERACTIVE MODES SHARED CSS (TOUCH-FIRST) --- */
+    .cards-stage.custom-mode {
+      touch-action: none;
+      position: relative;
+      width: 100%;
+    }
+    .is-dragging {
+      cursor: grabbing !important;
+      box-shadow: 0 24px 44px rgba(15, 23, 42, 0.22) !important;
+    }
+
+    /* CELEBRATION CONFETTI */
+    .celebrate-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 200;
+      overflow: hidden;
+    }
+    .celebrate-dot {
+      position: absolute;
+      border-radius: 50%;
+      transform: translate(-50%, -50%) scale(0.6);
+      animation: confettiBurst 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes confettiBurst {
+      0% { opacity: 1; transform: translate(-50%, -50%) scale(0.6); }
+      75% { opacity: 1; }
+      100% { opacity: 0; transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) scale(1.1); }
+    }
+
+    /* MOD 1: SHADOW MATCH */
+    .shadow-stage {
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 4px 12px 6px;
+    }
+    .shadow-drop-wrap {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 0;
+    }
+    .shadow-target {
+      width: clamp(165px, 28vh, 240px);
+      height: clamp(165px, 28vh, 240px);
+      border-radius: 32px;
+      background: #F1F5F9;
+      border: 5px dashed #94A3B8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+    .shadow-target.drop-hover {
+      border-color: var(--amber);
+      background: #FEF3C7;
+      transform: scale(1.07);
+      box-shadow: 0 16px 32px rgba(245, 158, 11, 0.25);
+    }
+    .shadow-target.revealed {
+      border: 6px solid var(--green);
+      background: #FFFFFF;
+      transform: scale(1.06);
+      box-shadow: 0 20px 38px rgba(34, 197, 94, 0.3);
+      padding: 10px;
+    }
+    .shadow-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      pointer-events: none;
+    }
+    .shadow-img.shadow-fallback-filter {
+      filter: brightness(0.18) contrast(1.5);
+    }
+    .shadow-options {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      width: 100%;
+      flex-shrink: 0;
+    }
+    .shadow-drag-card {
+      width: clamp(130px, 22vw, 210px);
+      height: clamp(145px, 24vh, 220px);
+      max-height: none;
+      max-width: none;
+      flex: 0 0 auto;
+      touch-action: none;
+      cursor: grab;
+      padding: 6px;
+    }
+    .shadow-drag-card.dimmed {
+      opacity: 0.32;
+      transition: opacity 0.25s ease;
+      pointer-events: none;
+    }
+
+    /* MOD 2: LINE MATCH */
+    .line-stage {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: stretch;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 8px 18px;
+      gap: 0;
+    }
+    .line-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 5;
+      overflow: visible;
+    }
+    .line-svg .line-drawing {
+      opacity: 0.85;
+    }
+    .line-svg .line-locked {
+      filter: drop-shadow(0 4px 10px rgba(34, 197, 94, 0.32));
+    }
+    .line-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      gap: 14px;
+      z-index: 10;
+      width: clamp(138px, 26vw, 210px);
+    }
+    .line-item {
+      position: relative;
+      flex: 1;
+      max-height: 158px;
+      background: #FFFFFF;
+      border-radius: 24px;
+      border: 5px solid var(--border);
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 8px;
+      touch-action: none;
+      cursor: grab;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .line-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      pointer-events: none;
+    }
+    .line-item.active-draw {
+      border-color: var(--amber);
+      transform: scale(1.05);
+      box-shadow: 0 12px 26px rgba(245, 158, 11, 0.25);
+    }
+    .line-item.drop-hover {
+      border-color: var(--blue);
+      transform: scale(1.07);
+      background: #EFF6FF;
+    }
+    .line-item.matched {
+      border-color: var(--green);
+      background: #F0FDF4;
+      cursor: default;
+    }
+    .line-anchor {
+      position: absolute;
+      top: 50%;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      border: 5px solid #94A3B8;
+      transform: translateY(-50%);
+      pointer-events: none;
+      transition: border-color 0.16s ease, background 0.16s ease;
+    }
+    .line-anchor.anchor-left { right: -14px; }
+    .line-anchor.anchor-right { left: -14px; }
+    .line-item.active-draw .line-anchor { border-color: var(--amber); background: var(--amber); }
+    .line-item.matched .line-anchor { border-color: var(--green); background: var(--green); }
+    .line-sfx-node {
+      background: linear-gradient(180deg, #FEF3C7 0%, #FDE68A 100%);
+      border-color: #F59E0B;
+    }
+    .line-sfx-icon {
+      font-size: clamp(2.4rem, 6vh, 3.4rem);
+      pointer-events: none;
+    }
+    .line-color-blob {
+      width: clamp(54px, 9vh, 78px);
+      height: clamp(54px, 9vh, 78px);
+      border-radius: 50%;
+      box-shadow: inset 0 -6px 12px rgba(0, 0, 0, 0.16), 0 6px 14px rgba(0, 0, 0, 0.12);
+      border: 4px solid #FFFFFF;
+      pointer-events: none;
+    }
+    .line-color-label {
+      margin-top: 6px;
+      font-size: 0.92rem;
+      font-weight: 900;
+      color: #1E293B;
+      letter-spacing: 0.04em;
+      pointer-events: none;
+    }
+
+    /* MOD 3: BUCKET SORT */
+    .sort-stage {
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 6px 16px 8px;
+    }
+    .sort-buckets {
+      display: flex;
+      justify-content: center;
+      gap: clamp(20px, 5vw, 56px);
+      width: 100%;
+      max-width: 860px;
+      flex: 0 0 auto;
+    }
+    .sort-bucket {
+      flex: 1;
+      max-width: 340px;
+      min-height: clamp(140px, 24vh, 210px);
+      background: #FFFFFF;
+      border: 5px dashed var(--bucket-color, #3B82F6);
+      border-radius: 30px;
+      box-shadow: var(--shadow);
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    }
+    .sort-bucket.drop-hover {
+      transform: scale(1.06);
+      background: #F0FDF4;
+      border-style: solid;
+      box-shadow: 0 20px 38px rgba(34, 197, 94, 0.28);
+    }
+    .sort-bucket.bucket-flash {
+      animation: bucketPop 0.42s ease;
+      background: #DCFCE7;
+    }
+    @keyframes bucketPop {
+      0% { transform: scale(1); }
+      45% { transform: scale(1.09); }
+      100% { transform: scale(1); }
+    }
+    .sort-bucket-top {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      pointer-events: none;
+    }
+    .sort-bucket-top img {
+      width: clamp(72px, 12vh, 108px);
+      height: clamp(72px, 12vh, 108px);
+      object-fit: contain;
+      border-radius: 16px;
+    }
+    .sort-bucket-swatch {
+      width: clamp(68px, 11vh, 96px);
+      height: clamp(68px, 11vh, 96px);
+      border-radius: 50%;
+      border: 5px solid #FFFFFF;
+      box-shadow: inset 0 -6px 12px rgba(0, 0, 0, 0.15), 0 8px 18px rgba(0, 0, 0, 0.12);
+    }
+    .sort-bucket-label {
+      font-size: clamp(1.15rem, 2.6vh, 1.5rem);
+      font-weight: 900;
+      color: #1E293B;
+      letter-spacing: 0.02em;
+    }
+    .sort-bucket-count {
+      min-height: 22px;
+      font-size: 1rem;
+      letter-spacing: 2px;
+      pointer-events: none;
+    }
+    .sort-deck-area {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 0;
+    }
+    .sort-card-slot {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .sort-card {
+      width: clamp(185px, 30vh, 260px);
+      height: clamp(205px, 32vh, 280px);
+      max-height: none;
+      max-width: none;
+      flex: 0 0 auto;
+      touch-action: none;
+      cursor: grab;
+      padding: 8px;
+      animation: popIn 0.24s ease-out;
+    }
+
     /* BOTTOM CENTER NEXT BUTTON */
     .game-bottom {
       height: 86px;
@@ -784,6 +1104,10 @@
   </div>
 
   <script src="./levels.js"></script>
+  <script src="./game-engine.js"></script>
+  <script src="./modes/shadow-match.js"></script>
+  <script src="./modes/line-match.js"></script>
+  <script src="./modes/bucket-sort.js"></script>
   <script>
     // --- SERVICE WORKER REGISTRATION ---
     if ('serviceWorker' in navigator) {
@@ -861,6 +1185,7 @@
     let currentAudioObj = null;
     let playSeqId = 0;
     let lastFeedback = null;
+    let activeModeInstance = null;
 
     function allLevels() {
       return [...(window.DEFAULT_LEVELS || []), ...customLevels];
@@ -1062,12 +1387,13 @@
 
       // Preserve sequential story order for Teddy's Day (lvl_routine_1); shuffle & slice others
       let ordered;
+      const runLimit = lvl.questionsPerRun || MAX_QUESTIONS_PER_RUN;
       if (lvl.id === 'lvl_routine_1') {
         ordered = [...sourcePool];
       } else {
         ordered = prioritizeUnseen(sourcePool, lvl.id);
-        if (ordered.length > MAX_QUESTIONS_PER_RUN) {
-          ordered = ordered.slice(0, MAX_QUESTIONS_PER_RUN);
+        if (ordered.length > runLimit) {
+          ordered = ordered.slice(0, runLimit);
         }
       }
 
@@ -1078,6 +1404,10 @@
 
       const sessionQuestions = ordered.map((q) => {
         const mode = q.mode || 'standard';
+        const isCustomMode = !!(window.GameEngine && window.GameEngine.getMode(mode));
+        if (isCustomMode) {
+          return { ...q };
+        }
         let cards;
         if ((mode === 'standard' || mode === 'sound_match') && q.answer && q.answer !== 'ANY' && levelCardPool.length >= 3) {
           const distractors = shuffleArray(levelCardPool.filter(c => c !== q.answer)).slice(0, 2);
@@ -1117,8 +1447,73 @@
       return `./assets/cards/${cardId}.png`;
     }
 
+    function cleanupActiveMode() {
+      if (activeModeInstance && typeof activeModeInstance.cleanup === 'function') {
+        try { activeModeInstance.cleanup(); } catch (_) {}
+      }
+      activeModeInstance = null;
+    }
+
+    function recordSolvedQuestion(q) {
+      if (currentLevel && q && q.id) {
+        const list = (recentQuestions[currentLevel.id] || []).filter(id => id !== q.id);
+        list.push(q.id);
+        const cap = Math.max(1, (currentLevel._totalPoolSize || currentLevel.questions.length) - 3);
+        recentQuestions[currentLevel.id] = list.slice(-cap);
+        localStorage.setItem('pamir_recent_q', JSON.stringify(recentQuestions));
+      }
+    }
+
+    function createModeContext(q) {
+      return {
+        getCardImageSrc,
+        speakPhrase,
+        playOptionalSfx,
+        playTrink,
+        getSettings: () => settings,
+        isSolved: () => questionSolved,
+        setFeedback: (text, key) => {
+          lastFeedback = text ? { text, audioKey: key || null } : null;
+        },
+        playPrompt: (text, key) => {
+          clearTimeout(repeatTimer);
+          const playBtn = document.getElementById('play-btn');
+          playBtn.classList.add('pulse');
+          setTimeout(() => playBtn.classList.remove('pulse'), 1400);
+          speakPhrase(text, key);
+        },
+        markSolved: (feedbackText, feedbackKey) => {
+          if (questionSolved) return;
+          questionSolved = true;
+          clearTimeout(repeatTimer);
+          playTrink();
+          recordSolvedQuestion(q);
+
+          const fbText = feedbackText || (settings.praise ? window.GameEngine.pickRandomPraise().text : null);
+          const fbKey = feedbackKey || null;
+          lastFeedback = fbText ? { text: fbText, audioKey: fbKey } : null;
+
+          if (fbText) {
+            setTimeout(async () => {
+              await speakPhrase(fbText, fbKey);
+              if (questionSolved && currentLevel && currentLevel.questions[qIndex] === q) {
+                document.getElementById('next-btn').classList.add('visible');
+              }
+            }, 300);
+          } else {
+            setTimeout(() => {
+              if (questionSolved && currentLevel && currentLevel.questions[qIndex] === q) {
+                document.getElementById('next-btn').classList.add('visible');
+              }
+            }, 320);
+          }
+        }
+      };
+    }
+
     function renderQuestion() {
       clearTimeout(repeatTimer);
+      cleanupActiveMode();
       questionSolved = false;
       lastFeedback = null;
       const nextBtn = document.getElementById('next-btn');
@@ -1142,6 +1537,16 @@
       }
 
       const stage = document.getElementById('cards-stage');
+
+      // Delegate to modular registered interactive mode if available
+      const modeDef = window.GameEngine && window.GameEngine.getMode(q.mode);
+      if (modeDef) {
+        activeModeInstance = modeDef;
+        const ctx = createModeContext(q);
+        modeDef.mount(stage, q, ctx);
+        return;
+      }
+
       stage.className = q.mode === 'coplay_choice' ? 'cards-stage coplay' : 'cards-stage';
       stage.innerHTML = '';
 
@@ -1249,12 +1654,16 @@
         playBtn.classList.add('pulse');
         setTimeout(() => playBtn.classList.remove('pulse'), 1400);
         speakPhrase(lastFeedback.text, lastFeedback.audioKey);
+      } else if (activeModeInstance && currentLevel && typeof activeModeInstance.replay === 'function') {
+        const q = currentLevel.questions[qIndex];
+        activeModeInstance.replay(q, createModeContext(q));
       } else {
         triggerPromptAudio();
       }
     };
     document.getElementById('home-btn').onclick = () => {
       clearTimeout(repeatTimer);
+      cleanupActiveMode();
       currentLevel = null;
       renderHome();
       showScreen('home-screen');
@@ -1327,6 +1736,7 @@
     // --- SCREEN TIME & SLEEP CLOSURE ---
     function triggerSleepScreen() {
       clearTimeout(repeatTimer);
+      cleanupActiveMode();
       clearInterval(countdownInterval);
       document.getElementById('parent-modal').classList.remove('open');
       showScreen('sleep-screen');
@@ -1506,7 +1916,9 @@
 
       const items = [];
       lvl.questions.forEach(q => {
-        items.push({ key: q.audioKey, label: `Soru: ${q.prompt}`, raw: q.prompt });
+        if (q.audioKey) {
+          items.push({ key: q.audioKey, label: `Soru: ${q.prompt || q.id}`, raw: q.prompt || q.id });
+        }
         if (q.recastAudioKey && q.recastText) {
           items.push({ key: q.recastAudioKey, label: `Genişletme: ${q.recastText}`, raw: q.recastText });
         }

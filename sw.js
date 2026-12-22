@@ -1,8 +1,12 @@
-const CACHE_NAME = 'pamir-english-v11';
+const CACHE_NAME = 'pamir-english-v12';
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
   "./levels.js",
+  "./game-engine.js",
+  "./modes/shadow-match.js",
+  "./modes/line-match.js",
+  "./modes/bucket-sort.js",
   "./manifest.json",
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png",
