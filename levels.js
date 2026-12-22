@@ -7340,5 +7340,223 @@ window.DEFAULT_LEVELS = [
         ]
       }
     ]
+  },
+  {
+    "id": "lvl_count_1",
+    "title": "Count Together 1-5",
+    "tr": "Birlikte Sayalım 1-5",
+    "icon": "assets/cards/five.png",
+    "color": "#FEF3C7",
+    "badge": "🔢 Say",
+    "questionsPerRun": 5,
+    "questions": [
+      {
+        "id": "qct_1",
+        "mode": "count_together",
+        "cardId": "apple",
+        "count": 3,
+        "singular": "apple",
+        "plural": "apples",
+        "prompt": "Let's count the apples!"
+      },
+      {
+        "id": "qct_2",
+        "mode": "count_together",
+        "cardId": "digger",
+        "count": 2,
+        "singular": "digger",
+        "plural": "diggers",
+        "prompt": "Let's count the diggers!"
+      },
+      {
+        "id": "qct_3",
+        "mode": "count_together",
+        "cardId": "duck",
+        "count": 4,
+        "singular": "duck",
+        "plural": "ducks",
+        "prompt": "Let's count the ducks!"
+      },
+      {
+        "id": "qct_4",
+        "mode": "count_together",
+        "cardId": "star",
+        "count": 5,
+        "singular": "star",
+        "plural": "stars",
+        "prompt": "Let's count the stars!"
+      },
+      {
+        "id": "qct_5",
+        "mode": "count_together",
+        "cardId": "car",
+        "count": 3,
+        "singular": "car",
+        "plural": "cars",
+        "prompt": "Let's count the cars!"
+      },
+      {
+        "id": "qct_6",
+        "mode": "count_together",
+        "cardId": "banana",
+        "count": 4,
+        "singular": "banana",
+        "plural": "bananas",
+        "prompt": "Let's count the bananas!"
+      },
+      {
+        "id": "qct_7",
+        "mode": "count_together",
+        "cardId": "cat",
+        "count": 2,
+        "singular": "cat",
+        "plural": "cats",
+        "prompt": "Let's count the cats!"
+      },
+      {
+        "id": "qct_8",
+        "mode": "count_together",
+        "cardId": "dinosaur",
+        "count": 5,
+        "singular": "dinosaur",
+        "plural": "dinosaurs",
+        "prompt": "Let's count the dinosaurs!"
+      },
+      {
+        "id": "qct_9",
+        "mode": "count_together",
+        "cardId": "ball",
+        "count": 1,
+        "singular": "ball",
+        "plural": "balls",
+        "prompt": "Let's count the ball!"
+      },
+      {
+        "id": "qct_10",
+        "mode": "count_together",
+        "cardId": "butterfly",
+        "count": 3,
+        "singular": "butterfly",
+        "plural": "butterflies",
+        "prompt": "Let's count the butterflies!"
+      }
+    ]
+  },
+  {
+    "id": "lvl_memory_easy",
+    "title": "Mini Memory 2x2",
+    "tr": "Mini Hafıza (Kolay)",
+    "icon": "assets/cards/star.png",
+    "color": "#DBEAFE",
+    "badge": "🃏 2×2",
+    "questionsPerRun": 3,
+    "questions": [
+      {
+        "id": "qme_1",
+        "mode": "memory_pairs",
+        "prompt": "Find the matching pairs!",
+        "pairCards": [
+          "cat",
+          "digger"
+        ]
+      },
+      {
+        "id": "qme_2",
+        "mode": "memory_pairs",
+        "prompt": "Find the matching pairs!",
+        "pairCards": [
+          "apple",
+          "banana"
+        ]
+      },
+      {
+        "id": "qme_3",
+        "mode": "memory_pairs",
+        "prompt": "Find the matching pairs!",
+        "pairCards": [
+          "lion",
+          "duck"
+        ]
+      },
+      {
+        "id": "qme_4",
+        "mode": "memory_pairs",
+        "prompt": "Find the matching pairs!",
+        "pairCards": [
+          "fire_truck",
+          "train"
+        ]
+      },
+      {
+        "id": "qme_5",
+        "mode": "memory_pairs",
+        "prompt": "Find the matching pairs!",
+        "pairCards": [
+          "teddy_bear",
+          "ball"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lvl_memory_medium",
+    "title": "Memory Match 2x3",
+    "tr": "Hafıza Kartları (Orta)",
+    "icon": "assets/cards/rainbow.png",
+    "color": "#EDE9FE",
+    "badge": "🃏 2×3",
+    "questionsPerRun": 3,
+    "questions": [
+      {
+        "id": "qmm_1",
+        "mode": "memory_pairs",
+        "prompt": "Find the matching pairs!",
+        "pairCards": [
+          "dog",
+          "cow",
+          "frog"
+        ]
+      },
+      {
+        "id": "qmm_2",
+        "mode": "memory_pairs",
+        "prompt": "Find the matching pairs!",
+        "pairCards": [
+          "car",
+          "bus",
+          "plane"
+        ]
+      },
+      {
+        "id": "qmm_3",
+        "mode": "memory_pairs",
+        "prompt": "Find the matching pairs!",
+        "pairCards": [
+          "strawberry",
+          "orange",
+          "watermelon"
+        ]
+      },
+      {
+        "id": "qmm_4",
+        "mode": "memory_pairs",
+        "prompt": "Find the matching pairs!",
+        "pairCards": [
+          "dinosaur",
+          "turtle",
+          "whale"
+        ]
+      },
+      {
+        "id": "qmm_5",
+        "mode": "memory_pairs",
+        "prompt": "Find the matching pairs!",
+        "pairCards": [
+          "rocket",
+          "boat",
+          "helicopter"
+        ]
+      }
+    ]
   }
 ];

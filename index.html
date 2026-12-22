@@ -705,6 +705,247 @@
       animation: popIn 0.24s ease-out;
     }
 
+    /* MOD 4: ROUTINE TASK DRAG & DROP */
+    .routine-stage {
+      flex-direction: column;
+      justify-content: space-between;
+      gap: clamp(8px, 2vh, 16px);
+      padding: 4px 12px 6px;
+      height: 100%;
+      min-height: 0;
+      overflow: hidden;
+    }
+    .routine-drop-wrap {
+      flex: 1 1 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 0;
+    }
+    .routine-target {
+      height: 100%;
+      width: auto;
+      aspect-ratio: 1 / 1;
+      max-height: 245px;
+      max-width: 245px;
+      border-radius: clamp(20px, 4.5vh, 32px);
+      background: #FFFFFF;
+      border: clamp(3px, 0.7vh, 5px) dashed var(--amber);
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(6px, 1.5vh, 12px);
+      cursor: pointer;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+    .routine-target.drop-hover {
+      border-color: var(--green);
+      border-style: solid;
+      background: #F0FDF4;
+      transform: scale(1.08);
+      box-shadow: 0 20px 38px rgba(34, 197, 94, 0.28);
+    }
+    .routine-target.revealed {
+      border: clamp(4px, 0.8vh, 6px) solid var(--green);
+      background: #F0FDF4;
+      transform: scale(1.07);
+      box-shadow: 0 22px 42px rgba(34, 197, 94, 0.34);
+    }
+    .routine-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      pointer-events: none;
+    }
+    .routine-options {
+      flex: 1 1 48%;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(10px, 2.5vw, 24px);
+      width: 100%;
+    }
+    .routine-drag-card {
+      height: 100%;
+      width: auto;
+      aspect-ratio: 296 / 329;
+      max-height: 220px;
+      max-width: 28vw;
+      flex: 0 1 auto;
+      min-height: 0;
+      touch-action: none;
+      cursor: grab;
+      padding: clamp(4px, 1vh, 6px);
+      border-radius: clamp(16px, 3.5vh, 28px);
+      border-width: clamp(3px, 0.7vh, 6px);
+    }
+    .routine-drag-card.dimmed {
+      opacity: 0.32;
+      transition: opacity 0.25s ease;
+      pointer-events: none;
+    }
+
+    /* MOD 5: COUNT TOGETHER 1-5 */
+    .count-stage {
+      padding: 6px 12px;
+      height: 100%;
+      min-height: 0;
+      overflow: hidden;
+    }
+    .count-field {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .count-item {
+      position: absolute;
+      width: clamp(86px, 22vh, 178px);
+      height: clamp(94px, 24vh, 196px);
+      transform: translate(-50%, -50%) rotate(var(--base-rot, 0deg));
+      background: #FFFFFF;
+      border-radius: clamp(16px, 3.5vh, 26px);
+      border: clamp(3px, 0.7vh, 5px) solid var(--border);
+      box-shadow: var(--shadow);
+      padding: clamp(4px, 1vh, 8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      touch-action: none;
+      transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .count-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      pointer-events: none;
+    }
+    .count-item.counted {
+      border-color: var(--green);
+      background: #F0FDF4;
+      transform: translate(-50%, -50%) rotate(0deg) scale(1.08);
+      box-shadow: 0 18px 34px rgba(34, 197, 94, 0.3);
+      animation: countBounce 0.35s ease;
+      cursor: default;
+    }
+    @keyframes countBounce {
+      0% { transform: translate(-50%, -50%) scale(0.95); }
+      50% { transform: translate(-50%, -58%) scale(1.16); }
+      100% { transform: translate(-50%, -50%) scale(1.08); }
+    }
+    .count-badge {
+      display: none;
+      position: absolute;
+      top: -12px;
+      right: -12px;
+      width: clamp(30px, 5.5vh, 44px);
+      height: clamp(30px, 5.5vh, 44px);
+      border-radius: 50%;
+      background: linear-gradient(180deg, #FBBF24 0%, #F59E0B 100%);
+      color: #FFFFFF;
+      font-size: clamp(1rem, 2.8vh, 1.5rem);
+      font-weight: 900;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 6px 14px rgba(245, 158, 11, 0.4);
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      animation: popIn 0.22s ease-out;
+    }
+    .count-item.counted .count-badge {
+      display: flex;
+    }
+
+    /* MOD 6: MINI MEMORY PAIRS (2x2 & 2x3) */
+    .memory-stage {
+      height: 100%;
+      min-height: 0;
+      padding: 6px 12px;
+      align-items: center;
+      justify-content: center;
+    }
+    .memory-grid {
+      display: grid;
+      gap: clamp(10px, 2.2vh, 20px);
+      width: 100%;
+      height: 100%;
+      max-height: 480px;
+      align-items: stretch;
+      justify-items: stretch;
+      min-height: 0;
+    }
+    .memory-grid.cols-2 {
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+      max-width: 520px;
+    }
+    .memory-grid.cols-3 {
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+      max-width: 780px;
+    }
+    .memory-card {
+      perspective: 900px;
+      cursor: pointer;
+      touch-action: none;
+      min-height: 0;
+      min-width: 0;
+    }
+    .memory-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      transition: transform 0.45s cubic-bezier(0.34, 1.32, 0.64, 1);
+    }
+    .memory-card.flipped .memory-card-inner,
+    .memory-card.matched .memory-card-inner {
+      transform: rotateY(180deg);
+    }
+    .memory-face {
+      position: absolute;
+      inset: 0;
+      border-radius: clamp(16px, 3.5vh, 26px);
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .memory-back {
+      background: linear-gradient(135deg, #93C5FD 0%, #60A5FA 50%, #818CF8 100%);
+      border: clamp(3px, 0.7vh, 5px) solid #FFFFFF;
+    }
+    .memory-star {
+      font-size: clamp(2rem, 7vh, 3.6rem);
+      filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.16));
+      pointer-events: none;
+    }
+    .memory-front {
+      background: #FFFFFF;
+      border: clamp(3px, 0.7vh, 6px) solid var(--border);
+      padding: clamp(4px, 1vh, 10px);
+      transform: rotateY(180deg);
+    }
+    .memory-front img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      pointer-events: none;
+    }
+    .memory-card.matched .memory-front {
+      border-color: var(--green);
+      background: #F0FDF4;
+      box-shadow: 0 14px 28px rgba(34, 197, 94, 0.32);
+    }
+
     /* COMPACT CHROME FOR PHONE LANDSCAPE & SHORT VIEWPORTS */
     @media (max-height: 580px) {
       #app {
@@ -805,6 +1046,27 @@
       }
       .line-color-label {
         font-size: 0.65rem;
+      }
+      .routine-target {
+        max-height: 150px;
+        max-width: 150px;
+      }
+      .routine-drag-card {
+        max-height: 150px;
+      }
+      .count-item {
+        width: clamp(78px, 24vh, 104px);
+        height: clamp(86px, 26vh, 112px);
+      }
+      .memory-grid {
+        gap: 8px;
+        max-height: 100%;
+      }
+      .memory-grid.cols-2 {
+        max-width: 360px;
+      }
+      .memory-grid.cols-3 {
+        max-width: 540px;
       }
     }
 
@@ -1250,6 +1512,9 @@
   <script src="./modes/shadow-match.js"></script>
   <script src="./modes/line-match.js"></script>
   <script src="./modes/bucket-sort.js"></script>
+  <script src="./modes/routine-drag.js"></script>
+  <script src="./modes/count-together.js"></script>
+  <script src="./modes/memory-pairs.js"></script>
   <script>
     // --- SERVICE WORKER REGISTRATION ---
     if ('serviceWorker' in navigator) {
@@ -1668,25 +1933,26 @@
         return `<span class="${cls}"></span>`;
       }).join('');
 
-      // Optional Routine Task Banner (Mod E)
+      const stage = document.getElementById('cards-stage');
       const banner = document.getElementById('task-banner');
       const avatar = document.getElementById('task-avatar');
+
+      // Delegate to modular registered interactive mode if available
+      const modeDef = window.GameEngine && window.GameEngine.getMode(q.mode);
+      if (modeDef) {
+        banner.classList.remove('visible');
+        activeModeInstance = modeDef;
+        const ctx = createModeContext(q);
+        modeDef.mount(stage, q, ctx);
+        return;
+      }
+
+      // Optional Routine Task Banner fallback
       if (q.mode === 'routine_task' && q.taskImage) {
         avatar.src = getCardImageSrc(q.taskImage);
         banner.classList.add('visible');
       } else {
         banner.classList.remove('visible');
-      }
-
-      const stage = document.getElementById('cards-stage');
-
-      // Delegate to modular registered interactive mode if available
-      const modeDef = window.GameEngine && window.GameEngine.getMode(q.mode);
-      if (modeDef) {
-        activeModeInstance = modeDef;
-        const ctx = createModeContext(q);
-        modeDef.mount(stage, q, ctx);
-        return;
       }
 
       stage.className = q.mode === 'coplay_choice' ? 'cards-stage coplay' : 'cards-stage';

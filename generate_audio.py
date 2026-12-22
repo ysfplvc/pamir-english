@@ -59,6 +59,9 @@ def update_service_worker():
         "./modes/shadow-match.js",
         "./modes/line-match.js",
         "./modes/bucket-sort.js",
+        "./modes/routine-drag.js",
+        "./modes/count-together.js",
+        "./modes/memory-pairs.js",
         "./manifest.json",
     ]
     for folder in ["assets/icons", "assets/cards", "assets/audio", "assets/sfx"]:

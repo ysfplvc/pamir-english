@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pamir-english-v13';
+const CACHE_NAME = 'pamir-english-v14';
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
@@ -7,6 +7,9 @@ const PRECACHE_ASSETS = [
   "./modes/shadow-match.js",
   "./modes/line-match.js",
   "./modes/bucket-sort.js",
+  "./modes/routine-drag.js",
+  "./modes/count-together.js",
+  "./modes/memory-pairs.js",
   "./manifest.json",
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png",
