@@ -32,9 +32,9 @@
     { id: 'preposition-play', legacyMode: 'preposition_play', group: 'logic', title: 'Preposition Play', tr: 'Yer & Yön Oyunu', icon: '📦', implemented: true, defaultEnabled: true, levelIds: ['lvl_prep_play_1'] },
 
     // Group 4: Listen, Speak & Move (Dinle, Konuş ve Hareket)
-    { id: 'listen-sequence', legacyMode: 'listen_sequence', group: 'active', title: 'Listen Sequence', tr: 'Sırayla Dokun', icon: '🎧', implemented: false, defaultEnabled: true },
-    { id: 'echo-mic', legacyMode: 'echo_mic', group: 'active', title: 'Echo Mic', tr: 'Mikrofonla Tekrar Et', icon: '🎤', implemented: false, defaultEnabled: true },
-    { id: 'action-wheel', legacyMode: 'action_wheel', group: 'active', title: 'Action Wheel', tr: 'Hareket Çarkı', icon: '🎡', implemented: false, defaultEnabled: true }
+    { id: 'listen-sequence', legacyMode: 'listen_sequence', group: 'active', title: 'Listen Sequence', tr: 'Sırayla Dokun', icon: '🎧', implemented: true, defaultEnabled: true, levelIds: ['lvl_sequence_1'] },
+    { id: 'echo-mic', legacyMode: 'echo_mic', group: 'active', title: 'Echo Mic', tr: 'Mikrofonla Tekrar Et', icon: '🎤', implemented: true, defaultEnabled: true, levelIds: ['lvl_echo_1'] },
+    { id: 'action-wheel', legacyMode: 'action_wheel', group: 'active', title: 'Action Wheel', tr: 'Hareket Çarkı', icon: '🎡', implemented: true, defaultEnabled: true, levelIds: ['lvl_wheel_1'] }
   ];
 
   const byId = new Map();

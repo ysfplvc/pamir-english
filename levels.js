@@ -8519,5 +8519,521 @@ window.DEFAULT_LEVELS = [
         "recastText": "Yes! The duck is behind the table!"
       }
     ]
+  },
+  {
+    "id": "lvl_sequence_1",
+    "modeId": "listen-sequence",
+    "title": "Listen Sequence",
+    "tr": "Dinle ve Sırayla Dokun",
+    "icon": "assets/cards/frog.png",
+    "color": "#DBEAFE",
+    "badge": "🎧 Sıra",
+    "questionsPerRun": 6,
+    "questions": [
+      {
+        "id": "qsq_1",
+        "mode": "listen-sequence",
+        "sequence": [
+          "cow",
+          "lion",
+          "duck"
+        ],
+        "distractors": [
+          "cat",
+          "car"
+        ],
+        "sfxMap": {
+          "cow": "cow",
+          "lion": "lion",
+          "duck": "duck"
+        }
+      },
+      {
+        "id": "qsq_2",
+        "mode": "listen-sequence",
+        "sequence": [
+          "fire_truck",
+          "train",
+          "cow"
+        ],
+        "distractors": [
+          "bus",
+          "apple"
+        ],
+        "sfxMap": {
+          "fire_truck": "fire_truck",
+          "train": "train",
+          "cow": "cow"
+        }
+      },
+      {
+        "id": "qsq_3",
+        "mode": "listen-sequence",
+        "sequence": [
+          "frog",
+          "duck",
+          "owl"
+        ],
+        "distractors": [
+          "dog",
+          "ball"
+        ],
+        "sfxMap": {
+          "frog": "frog",
+          "duck": "duck",
+          "owl": "owl"
+        }
+      },
+      {
+        "id": "qsq_4",
+        "mode": "listen-sequence",
+        "sequence": [
+          "bee",
+          "dinosaur",
+          "lion"
+        ],
+        "distractors": [
+          "rabbit",
+          "plane"
+        ],
+        "sfxMap": {
+          "bee": "bee",
+          "dinosaur": "dinosaur",
+          "lion": "lion"
+        }
+      },
+      {
+        "id": "qsq_5",
+        "mode": "listen-sequence",
+        "sequence": [
+          "train",
+          "frog",
+          "fire_truck"
+        ],
+        "distractors": [
+          "boat",
+          "banana"
+        ],
+        "sfxMap": {
+          "train": "train",
+          "frog": "frog",
+          "fire_truck": "fire_truck"
+        }
+      },
+      {
+        "id": "qsq_6",
+        "mode": "listen-sequence",
+        "sequence": [
+          "duck",
+          "cow",
+          "bee"
+        ],
+        "distractors": [
+          "sheep",
+          "truck"
+        ],
+        "sfxMap": {
+          "duck": "duck",
+          "cow": "cow",
+          "bee": "bee"
+        }
+      },
+      {
+        "id": "qsq_7",
+        "mode": "listen-sequence",
+        "sequence": [
+          "owl",
+          "lion",
+          "dinosaur"
+        ],
+        "distractors": [
+          "monkey",
+          "rocket"
+        ],
+        "sfxMap": {
+          "owl": "owl",
+          "lion": "lion",
+          "dinosaur": "dinosaur"
+        }
+      },
+      {
+        "id": "qsq_8",
+        "mode": "listen-sequence",
+        "sequence": [
+          "fire_truck",
+          "bee",
+          "train"
+        ],
+        "distractors": [
+          "digger",
+          "star"
+        ],
+        "sfxMap": {
+          "fire_truck": "fire_truck",
+          "bee": "bee",
+          "train": "train"
+        }
+      },
+      {
+        "id": "qsq_9",
+        "mode": "listen-sequence",
+        "sequence": [
+          "dinosaur",
+          "frog",
+          "cow"
+        ],
+        "distractors": [
+          "elephant",
+          "bus"
+        ],
+        "sfxMap": {
+          "dinosaur": "dinosaur",
+          "frog": "frog",
+          "cow": "cow"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lvl_echo_1",
+    "modeId": "echo-mic",
+    "title": "Echo Mic",
+    "tr": "Mikrofonla Tekrar Et",
+    "icon": "assets/cards/monkey.png",
+    "color": "#FCE7F3",
+    "badge": "🎤 Yankı",
+    "questionsPerRun": 6,
+    "questions": [
+      {
+        "id": "qec_1",
+        "mode": "echo-mic",
+        "prompt": "Say it with me!",
+        "answer": "cat",
+        "recastText": "Yes! It is a cute cat! Meow, meow!",
+        "recastAudioKey": "recast_cat"
+      },
+      {
+        "id": "qec_2",
+        "mode": "echo-mic",
+        "prompt": "Say it with me!",
+        "answer": "dog",
+        "recastText": "Yes! It is a happy dog! Woof, woof!",
+        "recastAudioKey": "recast_dog"
+      },
+      {
+        "id": "qec_3",
+        "mode": "echo-mic",
+        "prompt": "Say it with me!",
+        "answer": "cow",
+        "recastText": "Yes! It is a big cow! Moo, moo!",
+        "recastAudioKey": "recast_cow"
+      },
+      {
+        "id": "qec_4",
+        "mode": "echo-mic",
+        "prompt": "Say it with me!",
+        "answer": "lion",
+        "recastText": "Yes! It is a big lion! Roar like a lion!",
+        "recastAudioKey": "recast_lion"
+      },
+      {
+        "id": "qec_5",
+        "mode": "echo-mic",
+        "prompt": "Say it with me!",
+        "answer": "duck",
+        "recastText": "Yes! A cute yellow duck! Quack, quack!",
+        "recastAudioKey": "recast_duck"
+      },
+      {
+        "id": "qec_6",
+        "mode": "echo-mic",
+        "prompt": "Say it with me!",
+        "answer": "car",
+        "recastText": "Yes! A red car! Beep-beep! Car go fast!",
+        "recastAudioKey": "recast_car"
+      },
+      {
+        "id": "qec_7",
+        "mode": "echo-mic",
+        "prompt": "Say it with me!",
+        "answer": "bus",
+        "recastText": "Yes! A big yellow bus! The wheels go round and round!",
+        "recastAudioKey": "recast_bus"
+      },
+      {
+        "id": "qec_8",
+        "mode": "echo-mic",
+        "prompt": "Say it with me!",
+        "answer": "digger",
+        "recastText": "Yes! The yellow digger is digging! Dig, dig, dig!",
+        "recastAudioKey": "recast_digger"
+      },
+      {
+        "id": "qec_9",
+        "mode": "echo-mic",
+        "prompt": "Say it with me!",
+        "answer": "train",
+        "recastText": "Yes! It is a train! Choo-choo!",
+        "recastAudioKey": "recast_train"
+      },
+      {
+        "id": "qec_10",
+        "mode": "echo-mic",
+        "prompt": "Say it with me!",
+        "answer": "apple",
+        "recastText": "Mmm, a yummy red apple! Take a big bite!",
+        "recastAudioKey": "recast_apple"
+      },
+      {
+        "id": "qec_11",
+        "mode": "echo-mic",
+        "prompt": "Say it with me!",
+        "answer": "banana",
+        "recastText": "Yes! A yummy yellow banana! Peel it!",
+        "recastAudioKey": "recast_banana"
+      },
+      {
+        "id": "qec_12",
+        "mode": "echo-mic",
+        "prompt": "Say it with me!",
+        "answer": "blue",
+        "recastText": "Yes! It is blue! A little blue bird!",
+        "recastAudioKey": "recast_blue"
+      }
+    ]
+  },
+  {
+    "id": "lvl_wheel_1",
+    "modeId": "action-wheel",
+    "title": "Action Wheel",
+    "tr": "Hareket ve Duygu Çarkı",
+    "icon": "assets/cards/jump.png",
+    "color": "#FEF3C7",
+    "badge": "🎡 Çark",
+    "questionsPerRun": 5,
+    "questions": [
+      {
+        "id": "qwh_1",
+        "mode": "action-wheel",
+        "prompt": "Spin the wheel!",
+        "wheelItems": [
+          {
+            "cardId": "jump",
+            "audioKey": "jump",
+            "prompt": "Jump!"
+          },
+          {
+            "cardId": "clap",
+            "audioKey": "clap_hands",
+            "prompt": "Clap your hands!"
+          },
+          {
+            "cardId": "nose",
+            "audioKey": "touch_nose",
+            "prompt": "Touch your nose!"
+          },
+          {
+            "cardId": "eyes",
+            "audioKey": "touch_eyes",
+            "prompt": "Touch your eyes!"
+          },
+          {
+            "cardId": "happy",
+            "audioKey": "happy",
+            "prompt": "Happy!"
+          },
+          {
+            "cardId": "silly_1",
+            "audioKey": "feel_silly",
+            "prompt": "Silly!"
+          }
+        ]
+      },
+      {
+        "id": "qwh_2",
+        "mode": "action-wheel",
+        "prompt": "Spin the wheel!",
+        "wheelItems": [
+          {
+            "cardId": "sleep",
+            "audioKey": "sleep",
+            "prompt": "Sleep!"
+          },
+          {
+            "cardId": "wash_1",
+            "audioKey": "act_wash",
+            "prompt": "Wash!"
+          },
+          {
+            "cardId": "eyes",
+            "audioKey": "touch_eyes",
+            "prompt": "Touch your eyes!"
+          },
+          {
+            "cardId": "head",
+            "audioKey": "head",
+            "prompt": "Head!"
+          },
+          {
+            "cardId": "silly_1",
+            "audioKey": "feel_silly",
+            "prompt": "Silly!"
+          },
+          {
+            "cardId": "surprised_1",
+            "audioKey": "feel_surprised",
+            "prompt": "Surprised!"
+          }
+        ]
+      },
+      {
+        "id": "qwh_3",
+        "mode": "action-wheel",
+        "prompt": "Spin the wheel!",
+        "wheelItems": [
+          {
+            "cardId": "brush_1",
+            "audioKey": "act_brush",
+            "prompt": "Brush!"
+          },
+          {
+            "cardId": "eat_1",
+            "audioKey": "act_eat",
+            "prompt": "Eat!"
+          },
+          {
+            "cardId": "nose",
+            "audioKey": "touch_nose",
+            "prompt": "Touch your nose!"
+          },
+          {
+            "cardId": "head",
+            "audioKey": "head",
+            "prompt": "Head!"
+          },
+          {
+            "cardId": "happy",
+            "audioKey": "happy",
+            "prompt": "Happy!"
+          },
+          {
+            "cardId": "surprised_1",
+            "audioKey": "feel_surprised",
+            "prompt": "Surprised!"
+          }
+        ]
+      },
+      {
+        "id": "qwh_4",
+        "mode": "action-wheel",
+        "prompt": "Spin the wheel!",
+        "wheelItems": [
+          {
+            "cardId": "jump",
+            "audioKey": "jump",
+            "prompt": "Jump!"
+          },
+          {
+            "cardId": "wash_1",
+            "audioKey": "act_wash",
+            "prompt": "Wash!"
+          },
+          {
+            "cardId": "nose",
+            "audioKey": "touch_nose",
+            "prompt": "Touch your nose!"
+          },
+          {
+            "cardId": "eyes",
+            "audioKey": "touch_eyes",
+            "prompt": "Touch your eyes!"
+          },
+          {
+            "cardId": "silly_1",
+            "audioKey": "feel_silly",
+            "prompt": "Silly!"
+          },
+          {
+            "cardId": "surprised_1",
+            "audioKey": "feel_surprised",
+            "prompt": "Surprised!"
+          }
+        ]
+      },
+      {
+        "id": "qwh_5",
+        "mode": "action-wheel",
+        "prompt": "Spin the wheel!",
+        "wheelItems": [
+          {
+            "cardId": "clap",
+            "audioKey": "clap_hands",
+            "prompt": "Clap your hands!"
+          },
+          {
+            "cardId": "eat_1",
+            "audioKey": "act_eat",
+            "prompt": "Eat!"
+          },
+          {
+            "cardId": "eyes",
+            "audioKey": "touch_eyes",
+            "prompt": "Touch your eyes!"
+          },
+          {
+            "cardId": "head",
+            "audioKey": "head",
+            "prompt": "Head!"
+          },
+          {
+            "cardId": "happy",
+            "audioKey": "happy",
+            "prompt": "Happy!"
+          },
+          {
+            "cardId": "silly_1",
+            "audioKey": "feel_silly",
+            "prompt": "Silly!"
+          }
+        ]
+      },
+      {
+        "id": "qwh_6",
+        "mode": "action-wheel",
+        "prompt": "Spin the wheel!",
+        "wheelItems": [
+          {
+            "cardId": "jump",
+            "audioKey": "jump",
+            "prompt": "Jump!"
+          },
+          {
+            "cardId": "sleep",
+            "audioKey": "sleep",
+            "prompt": "Sleep!"
+          },
+          {
+            "cardId": "brush_1",
+            "audioKey": "act_brush",
+            "prompt": "Brush!"
+          },
+          {
+            "cardId": "nose",
+            "audioKey": "touch_nose",
+            "prompt": "Touch your nose!"
+          },
+          {
+            "cardId": "happy",
+            "audioKey": "happy",
+            "prompt": "Happy!"
+          },
+          {
+            "cardId": "surprised_1",
+            "audioKey": "feel_surprised",
+            "prompt": "Surprised!"
+          }
+        ]
+      }
+    ]
   }
 ];

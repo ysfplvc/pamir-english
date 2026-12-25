@@ -1,16 +1,20 @@
-const CACHE_NAME = 'pamir-english-v18';
+const CACHE_NAME = 'pamir-english-v19';
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
   "./levels.js",
   "./core/audio-queue.js",
   "./core/game-shell.js",
+  "./core/mic-detector.js",
   "./core/mode-registry.js",
   "./core/settings-store.js",
+  "./modes/action-wheel.js",
   "./modes/bucket-sort.js",
   "./modes/count-together.js",
   "./modes/door-reveal.js",
+  "./modes/echo-mic.js",
   "./modes/line-match.js",
+  "./modes/listen-sequence.js",
   "./modes/matrix-2x2.js",
   "./modes/memory-pairs.js",
   "./modes/odd-one-out.js",

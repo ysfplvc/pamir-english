@@ -9,7 +9,9 @@
     praise: true,
     autoRepeat: true,
     rate: 0.85,
-    timeLimitMin: 15
+    timeLimitMin: 15,
+    micAllowed: true,
+    sequenceLength: 2
   };
 
   function safeParse(key, fallback) {
