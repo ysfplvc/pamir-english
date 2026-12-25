@@ -1026,6 +1026,231 @@
       box-shadow: 0 14px 28px rgba(34, 197, 94, 0.32);
     }
 
+    /* MOD 7: WIPE & REVEAL (MUD / FROST) */
+    .wipe-stage {
+      height: 100%;
+      min-height: 0;
+      padding: 6px 12px;
+      align-items: center;
+      justify-content: center;
+    }
+    .wipe-card-wrap {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 0;
+    }
+    .wipe-card {
+      position: relative;
+      height: 100%;
+      width: auto;
+      aspect-ratio: 296 / 329;
+      max-height: 380px;
+      max-width: 82vw;
+      flex: 0 0 auto;
+      overflow: hidden;
+      padding: clamp(6px, 1.2vh, 10px);
+    }
+    .wipe-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      touch-action: none;
+      cursor: pointer;
+      z-index: 5;
+      transition: opacity 0.45s ease;
+    }
+    .wipe-canvas.cleared {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .wipe-hint {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: clamp(2.6rem, 8vh, 4.2rem);
+      z-index: 6;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+      animation: gentlePulse 1.6s infinite ease-in-out;
+      filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.28));
+    }
+
+    /* MOD 8: SPOTLIGHT SEARCH */
+    .spotlight-stage {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 0;
+      border-radius: 26px;
+      overflow: hidden;
+      background: #0F172A;
+      padding: 0;
+    }
+    .spot-cards {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(12px, 3vw, 28px);
+      width: 100%;
+      height: 100%;
+      padding: clamp(10px, 2.2vh, 24px);
+    }
+    .spot-card {
+      position: relative;
+      height: 100%;
+      width: auto;
+      aspect-ratio: 296 / 329;
+      max-height: 340px;
+      max-width: 28vw;
+      flex: 0 1 auto;
+      min-height: 0;
+      padding: clamp(5px, 1vh, 10px);
+    }
+    .spot-dwell-ring {
+      position: absolute;
+      inset: -4px;
+      border-radius: inherit;
+      border: 6px solid transparent;
+      pointer-events: none;
+      z-index: 4;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .spot-card.dwelling .spot-dwell-ring {
+      border-color: var(--amber);
+      box-shadow: 0 0 0 6px rgba(245, 158, 11, 0.35), 0 0 28px rgba(250, 204, 21, 0.65);
+      animation: dwellPulse 0.6s linear forwards;
+    }
+    @keyframes dwellPulse {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.04); border-color: var(--green); }
+    }
+    .spot-mask {
+      position: absolute;
+      inset: 0;
+      z-index: 20;
+      pointer-events: none;
+      transition: opacity 0.55s ease;
+      background: radial-gradient(
+        circle var(--sr, 122px) at var(--sx, 50%) var(--sy, 50%),
+        rgba(15, 23, 42, 0) 0%,
+        rgba(15, 23, 42, 0.12) 56%,
+        rgba(15, 23, 42, 0.94) 100%
+      );
+    }
+    .spot-mask.spot-idle {
+      animation: spotIdle 2.2s infinite ease-in-out;
+    }
+    @keyframes spotIdle {
+      0%, 100% { opacity: 0.95; }
+      50% { opacity: 0.84; }
+    }
+    .spot-mask.revealed {
+      opacity: 0;
+    }
+
+    /* MOD 9: DOOR REVEAL (LIFT-THE-FLAP) */
+    .door-stage {
+      height: 100%;
+      min-height: 0;
+      padding: 6px 12px;
+      align-items: center;
+      justify-content: center;
+    }
+    .door-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(12px, 3vw, 30px);
+      width: 100%;
+      height: 100%;
+      max-width: 920px;
+      min-height: 0;
+    }
+    .door-slot {
+      position: relative;
+      height: 100%;
+      width: auto;
+      aspect-ratio: 296 / 329;
+      max-height: 360px;
+      max-width: 28vw;
+      flex: 0 1 auto;
+      min-height: 0;
+      perspective: 1100px;
+      cursor: pointer;
+      touch-action: none;
+    }
+    .door-behind {
+      position: absolute;
+      inset: 0;
+      background: #FFFFFF;
+      border-radius: clamp(16px, 3.5vh, 26px);
+      border: clamp(3px, 0.7vh, 6px) solid var(--border);
+      box-shadow: var(--shadow);
+      padding: clamp(5px, 1vh, 10px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .door-behind img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      pointer-events: none;
+    }
+    .door-slot.matched .door-behind {
+      border-color: var(--green);
+      background: #F0FDF4;
+      box-shadow: 0 18px 34px rgba(34, 197, 94, 0.34);
+    }
+    .door-leaf {
+      position: absolute;
+      inset: 0;
+      border-radius: clamp(16px, 3.5vh, 26px);
+      background: var(--door-bg, #60A5FA);
+      border: clamp(3px, 0.7vh, 6px) solid var(--door-border, #2563EB);
+      box-shadow: inset -6px 0 14px rgba(0, 0, 0, 0.14), var(--shadow);
+      transform-origin: left center;
+      transform-style: preserve-3d;
+      transition: transform 0.52s cubic-bezier(0.34, 1.32, 0.64, 1), opacity 0.4s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 13% 12%;
+      z-index: 4;
+    }
+    .door-slot.open .door-leaf {
+      transform: rotateY(-118deg);
+      opacity: 0.22;
+      pointer-events: none;
+    }
+    .door-panel-top,
+    .door-panel-bot {
+      width: 100%;
+      height: 36%;
+      border-radius: 12px;
+      background: var(--door-panel, #3B82F6);
+      opacity: 0.55;
+      pointer-events: none;
+    }
+    .door-knob {
+      position: absolute;
+      right: 11%;
+      top: 50%;
+      transform: translateY(-50%);
+      width: clamp(14px, 3.2vh, 24px);
+      height: clamp(14px, 3.2vh, 24px);
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #FEF08A, #F59E0B);
+      border: 2px solid #B45309;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.24);
+      pointer-events: none;
+    }
+
     /* COMPACT CHROME FOR PHONE LANDSCAPE & SHORT VIEWPORTS */
     @media (max-height: 580px) {
       #app {
@@ -1147,6 +1372,18 @@
       }
       .memory-grid.cols-3 {
         max-width: 540px;
+      }
+      .wipe-card {
+        max-height: 270px;
+      }
+      .spot-card {
+        max-height: 240px;
+      }
+      .spot-mask {
+        --sr: 86px;
+      }
+      .door-slot {
+        max-height: 250px;
       }
     }
 
@@ -1389,7 +1626,7 @@
         <div class="brand">
           <img src="./assets/icons/icon-192.png" alt="Pamir English" />
           <span>Pamir English</span>
-          <span class="version-tag">v16</span>
+          <span class="version-tag">v17</span>
         </div>
         <div id="timer-badge" class="timer-pill">⏱ <span id="timer-text">15:00</span></div>
         <button id="lock-btn" class="lock-btn" title="Ebeveyn Paneli (2.5 sn basılı tutun)">
@@ -1437,7 +1674,7 @@
   <div id="parent-modal" class="modal-backdrop">
     <div class="modal">
       <div class="modal-header">
-        <h2>Ebeveyn Kontrolü & Stüdyo (v16)</h2>
+        <h2>Ebeveyn Kontrolü & Stüdyo (v17)</h2>
         <button id="close-modal-btn" class="btn">Kapat ✕</button>
       </div>
       <div class="tabs">
@@ -1607,6 +1844,9 @@
   <script src="./modes/routine-drag.js"></script>
   <script src="./modes/count-together.js"></script>
   <script src="./modes/memory-pairs.js"></script>
+  <script src="./modes/wipe-reveal.js"></script>
+  <script src="./modes/spotlight-search.js"></script>
+  <script src="./modes/door-reveal.js"></script>
   <script src="./ui/mode-selector.js"></script>
   <script src="./ui/parent-panel.js"></script>
   <script>

@@ -7558,5 +7558,406 @@ window.DEFAULT_LEVELS = [
         ]
       }
     ]
+  },
+  {
+    "id": "lvl_wipe_1",
+    "modeId": "wipe-reveal",
+    "title": "Wipe & Reveal",
+    "tr": "Sil ve Keşfet (Çamur / Buz)",
+    "icon": "assets/cards/digger.png",
+    "color": "#FEF3C7",
+    "badge": "🧽 Temizle",
+    "questionsPerRun": 6,
+    "questions": [
+      {
+        "id": "qwp_1",
+        "mode": "wipe-reveal",
+        "coating": "mud",
+        "prompt": "Wash the mud! Who is hiding?",
+        "answer": "digger",
+        "recastText": "Yes! The yellow digger is digging! Dig, dig, dig!",
+        "recastAudioKey": "recast_digger"
+      },
+      {
+        "id": "qwp_2",
+        "mode": "wipe-reveal",
+        "coating": "mud",
+        "prompt": "Wash the mud! Who is hiding?",
+        "answer": "fire_truck",
+        "recastText": "Yes! A red fire truck! Wee-ooo, wee-ooo!",
+        "recastAudioKey": "recast_fire_truck"
+      },
+      {
+        "id": "qwp_3",
+        "mode": "wipe-reveal",
+        "coating": "mud",
+        "prompt": "Wash the mud! Who is hiding?",
+        "answer": "dump_truck",
+        "recastText": "Yes! A big yellow dump truck! Load the sand!",
+        "recastAudioKey": "recast_dump_truck"
+      },
+      {
+        "id": "qwp_4",
+        "mode": "wipe-reveal",
+        "coating": "mud",
+        "prompt": "Wash the mud! Who is hiding?",
+        "answer": "tractor",
+        "recastText": "Yes! A big green tractor on the farm!",
+        "recastAudioKey": "recast_tractor"
+      },
+      {
+        "id": "qwp_5",
+        "mode": "wipe-reveal",
+        "coating": "mud",
+        "prompt": "Wash the mud! Who is hiding?",
+        "answer": "bus",
+        "recastText": "Yes! A big yellow bus! The wheels go round and round!",
+        "recastAudioKey": "recast_bus"
+      },
+      {
+        "id": "qwp_6",
+        "mode": "wipe-reveal",
+        "coating": "frost",
+        "prompt": "Wipe the frost! Who is hiding?",
+        "answer": "cat",
+        "recastText": "Yes! It is a cute cat! Meow, meow!",
+        "recastAudioKey": "recast_cat"
+      },
+      {
+        "id": "qwp_7",
+        "mode": "wipe-reveal",
+        "coating": "frost",
+        "prompt": "Wipe the frost! Who is hiding?",
+        "answer": "elephant",
+        "recastText": "Yes! A big gray elephant! Stomp, stomp!",
+        "recastAudioKey": "recast_elephant"
+      },
+      {
+        "id": "qwp_8",
+        "mode": "wipe-reveal",
+        "coating": "frost",
+        "prompt": "Wipe the frost! Who is hiding?",
+        "answer": "dinosaur",
+        "recastText": "Yes! A cute green dinosaur! Rawr!",
+        "recastAudioKey": "recast_dinosaur"
+      },
+      {
+        "id": "qwp_9",
+        "mode": "wipe-reveal",
+        "coating": "frost",
+        "prompt": "Wipe the frost! Who is hiding?",
+        "answer": "apple",
+        "recastText": "Mmm, a yummy red apple! Take a big bite!",
+        "recastAudioKey": "recast_apple"
+      },
+      {
+        "id": "qwp_10",
+        "mode": "wipe-reveal",
+        "coating": "frost",
+        "prompt": "Wipe the frost! Who is hiding?",
+        "answer": "butterfly",
+        "recastText": "Yes! A pretty butterfly flying in the garden!",
+        "recastAudioKey": "recast_butterfly"
+      }
+    ]
+  },
+  {
+    "id": "lvl_spotlight_1",
+    "modeId": "spotlight-search",
+    "title": "Spotlight Search",
+    "tr": "El Feneriyle Bul",
+    "icon": "assets/cards/owl.png",
+    "color": "#E0E7FF",
+    "badge": "🔦 Fener",
+    "questionsPerRun": 6,
+    "questions": [
+      {
+        "id": "qsp_1",
+        "mode": "spotlight-search",
+        "prompt": "Find the lion!",
+        "audioKey": "lion_find",
+        "cards": [
+          "lion",
+          "monkey",
+          "helicopter"
+        ],
+        "answer": "lion",
+        "recastText": "Yes! It is a big lion! Roar like a lion!",
+        "recastAudioKey": "recast_lion"
+      },
+      {
+        "id": "qsp_2",
+        "mode": "spotlight-search",
+        "prompt": "Find the owl!",
+        "audioKey": "owl_find",
+        "cards": [
+          "owl",
+          "whale",
+          "star"
+        ],
+        "answer": "owl",
+        "recastText": "Yes! A brown owl sitting on a branch! Hoo-hoo!",
+        "recastAudioKey": "recast_owl"
+      },
+      {
+        "id": "qsp_3",
+        "mode": "spotlight-search",
+        "prompt": "Find the frog!",
+        "audioKey": "frog_find",
+        "cards": [
+          "frog",
+          "rocket",
+          "flower"
+        ],
+        "answer": "frog",
+        "recastText": "Yes! A green frog! Jump like a frog!",
+        "recastAudioKey": "recast_frog"
+      },
+      {
+        "id": "qsp_4",
+        "mode": "spotlight-search",
+        "prompt": "Find the monkey!",
+        "audioKey": "monkey_find",
+        "cards": [
+          "monkey",
+          "train",
+          "lion"
+        ],
+        "answer": "monkey",
+        "recastText": "Yes! A silly monkey with a yellow banana!",
+        "recastAudioKey": "recast_monkey"
+      },
+      {
+        "id": "qsp_5",
+        "mode": "spotlight-search",
+        "prompt": "Find the whale!",
+        "audioKey": "whale_find",
+        "cards": [
+          "whale",
+          "helicopter",
+          "owl"
+        ],
+        "answer": "whale",
+        "recastText": "Yes! A huge blue whale spouting water!",
+        "recastAudioKey": "recast_whale"
+      },
+      {
+        "id": "qsp_6",
+        "mode": "spotlight-search",
+        "prompt": "Find the rocket!",
+        "audioKey": "rocket_find",
+        "cards": [
+          "rocket",
+          "star",
+          "frog"
+        ],
+        "answer": "rocket",
+        "recastText": "Yes! Three, two, one, blast off! Rocket goes up!",
+        "recastAudioKey": "recast_rocket"
+      },
+      {
+        "id": "qsp_7",
+        "mode": "spotlight-search",
+        "prompt": "Find the train!",
+        "audioKey": "train_find",
+        "cards": [
+          "train",
+          "flower",
+          "monkey"
+        ],
+        "answer": "train",
+        "recastText": "Yes! It is a train! Choo-choo!",
+        "recastAudioKey": "recast_train"
+      },
+      {
+        "id": "qsp_8",
+        "mode": "spotlight-search",
+        "prompt": "Find the helicopter!",
+        "audioKey": "helicopter_find",
+        "cards": [
+          "helicopter",
+          "lion",
+          "whale"
+        ],
+        "answer": "helicopter",
+        "recastText": "Yes! A blue helicopter flying up high!",
+        "recastAudioKey": "recast_helicopter"
+      },
+      {
+        "id": "qsp_9",
+        "mode": "spotlight-search",
+        "prompt": "Find the star!",
+        "audioKey": "star_find",
+        "cards": [
+          "star",
+          "owl",
+          "rocket"
+        ],
+        "answer": "star",
+        "recastText": "Yes! Twinkle, twinkle, little star!",
+        "recastAudioKey": "recast_star"
+      },
+      {
+        "id": "qsp_10",
+        "mode": "spotlight-search",
+        "prompt": "Find the flower!",
+        "audioKey": "flower_find",
+        "cards": [
+          "flower",
+          "frog",
+          "train"
+        ],
+        "answer": "flower",
+        "recastText": "Yes! A pretty colorful flower! Smell the flower!",
+        "recastAudioKey": "recast_flower"
+      }
+    ]
+  },
+  {
+    "id": "lvl_door_1",
+    "modeId": "door-reveal",
+    "title": "Knock & Open",
+    "tr": "Kapının Arkasında Kim Var?",
+    "icon": "assets/cards/door.png",
+    "color": "#FCE7F3",
+    "badge": "🚪 Kapı",
+    "questionsPerRun": 6,
+    "questions": [
+      {
+        "id": "qdr_1",
+        "mode": "door-reveal",
+        "prompt": "Who is behind the door? Find the cow!",
+        "audioKey": "cow_where",
+        "sfxKey": "cow",
+        "cards": [
+          "cow",
+          "cat",
+          "sheep"
+        ],
+        "answer": "cow",
+        "recastText": "Yes! The cow says moo!",
+        "recastAudioKey": "recast_snd_cow"
+      },
+      {
+        "id": "qdr_2",
+        "mode": "door-reveal",
+        "prompt": "Who is behind the door? Find the lion!",
+        "audioKey": "lion_where",
+        "sfxKey": "lion",
+        "cards": [
+          "lion",
+          "bear",
+          "monkey"
+        ],
+        "answer": "lion",
+        "recastText": "Yes! The big lion says roar!",
+        "recastAudioKey": "recast_snd_lion"
+      },
+      {
+        "id": "qdr_3",
+        "mode": "door-reveal",
+        "prompt": "Who is behind the door? Find the fire truck!",
+        "audioKey": "fire_truck_where",
+        "sfxKey": "fire_truck",
+        "cards": [
+          "fire_truck",
+          "car",
+          "bus"
+        ],
+        "answer": "fire_truck",
+        "recastText": "Yes! The red fire truck goes wee-ooo!",
+        "recastAudioKey": "recast_snd_fire_truck"
+      },
+      {
+        "id": "qdr_4",
+        "mode": "door-reveal",
+        "prompt": "Who is behind the door? Find the train!",
+        "audioKey": "train_where",
+        "sfxKey": "train",
+        "cards": [
+          "train",
+          "plane",
+          "boat"
+        ],
+        "answer": "train",
+        "recastText": "Yes! The train goes choo-choo!",
+        "recastAudioKey": "recast_snd_train"
+      },
+      {
+        "id": "qdr_5",
+        "mode": "door-reveal",
+        "prompt": "Who is behind the door? Find the frog!",
+        "audioKey": "frog_where",
+        "sfxKey": "frog",
+        "cards": [
+          "frog",
+          "fish",
+          "turtle"
+        ],
+        "answer": "frog",
+        "recastText": "Yes! The green frog says ribbit! Jump, jump!",
+        "recastAudioKey": "recast_snd_frog"
+      },
+      {
+        "id": "qdr_6",
+        "mode": "door-reveal",
+        "prompt": "Who is behind the door? Find the duck!",
+        "audioKey": "duck_where",
+        "sfxKey": "duck",
+        "cards": [
+          "duck",
+          "chicken",
+          "rabbit"
+        ],
+        "answer": "duck",
+        "recastText": "Yes! The yellow duck says quack, quack!",
+        "recastAudioKey": "recast_snd2_duck"
+      },
+      {
+        "id": "qdr_7",
+        "mode": "door-reveal",
+        "prompt": "Who is behind the door? Find the bee!",
+        "audioKey": "bee_where",
+        "sfxKey": "bee",
+        "cards": [
+          "bee",
+          "butterfly",
+          "ladybug"
+        ],
+        "answer": "bee",
+        "recastText": "Yes! The busy little bee says buzz, buzz!",
+        "recastAudioKey": "recast_snd2_bee"
+      },
+      {
+        "id": "qdr_8",
+        "mode": "door-reveal",
+        "prompt": "Who is behind the door? Find the owl!",
+        "audioKey": "owl_where",
+        "sfxKey": "owl",
+        "cards": [
+          "owl",
+          "bird",
+          "cat"
+        ],
+        "answer": "owl",
+        "recastText": "Yes! The brown owl says hoo-hoo!",
+        "recastAudioKey": "recast_snd2_owl"
+      },
+      {
+        "id": "qdr_9",
+        "mode": "door-reveal",
+        "prompt": "Who is behind the door? Find the dinosaur!",
+        "audioKey": "dinosaur_where",
+        "sfxKey": "dinosaur",
+        "cards": [
+          "dinosaur",
+          "elephant",
+          "giraffe"
+        ],
+        "answer": "dinosaur",
+        "recastText": "Rawr! The green dinosaur says rawr!",
+        "recastAudioKey": "recast_snd2_dino"
+      }
+    ]
   }
 ];

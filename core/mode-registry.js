@@ -13,10 +13,10 @@
   // Single source of truth for all 16 interactive modes (4 groups x 4/5/3)
   const MODES = [
     // Group 1: Discover (Keşfet ve Aç)
-    { id: 'shadow-match', legacyMode: 'shadow_match', group: 'discover', title: 'Shadow Match', tr: 'Gölge Eşleştirme', icon: '👤', implemented: true, defaultEnabled: true },
-    { id: 'wipe-reveal', legacyMode: 'wipe_reveal', group: 'discover', title: 'Wipe & Reveal', tr: 'Sil ve Keşfet', icon: '🧽', implemented: false, defaultEnabled: true },
-    { id: 'spotlight-search', legacyMode: 'spotlight_search', group: 'discover', title: 'Spotlight Search', tr: 'Fenerle Bul', icon: '🔦', implemented: false, defaultEnabled: true },
-    { id: 'door-reveal', legacyMode: 'door_reveal', group: 'discover', title: 'Knock & Open', tr: 'Kapıyı Çal & Aç', icon: '🚪', implemented: false, defaultEnabled: true },
+    { id: 'shadow-match', legacyMode: 'shadow_match', group: 'discover', title: 'Shadow Match', tr: 'Gölge Eşleştirme', icon: '👤', implemented: true, defaultEnabled: true, levelIds: ['lvl_shadow_1', 'lvl_shadow_2'] },
+    { id: 'wipe-reveal', legacyMode: 'wipe_reveal', group: 'discover', title: 'Wipe & Reveal', tr: 'Sil ve Keşfet', icon: '🧽', implemented: true, defaultEnabled: true, levelIds: ['lvl_wipe_1'] },
+    { id: 'spotlight-search', legacyMode: 'spotlight_search', group: 'discover', title: 'Spotlight Search', tr: 'Fenerle Bul', icon: '🔦', implemented: true, defaultEnabled: true, levelIds: ['lvl_spotlight_1'] },
+    { id: 'door-reveal', legacyMode: 'door_reveal', group: 'discover', title: 'Knock & Open', tr: 'Kapıyı Çal & Aç', icon: '🚪', implemented: true, defaultEnabled: true, levelIds: ['lvl_door_1'] },
 
     // Group 2: Match & Sort (Eşleştir ve Sırala)
     { id: 'drag-sort', legacyMode: 'bucket_sort', group: 'match', title: 'Drag & Sort', tr: 'Sepete At', icon: '🧺', implemented: true, defaultEnabled: true },
