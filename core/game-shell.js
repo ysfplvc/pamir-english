@@ -1,6 +1,13 @@
 (function () {
   'use strict';
 
+  let pendingSolveTimer = null;
+
+  function cancelPending() {
+    clearTimeout(pendingSolveTimer);
+    pendingSolveTimer = null;
+  }
+
   // Centralized GameShell helpers for mode lifecycle, context creation, and progress persistence
   function createModeContext(opts) {
     const {
@@ -43,6 +50,7 @@
       markSolved: (feedbackText, feedbackKey) => {
         if (isSolved()) return;
         setSolved(true);
+        cancelPending();
         if (clearRepeatTimer) clearRepeatTimer();
         AQ.playTrink();
         if (onRecordSolved) onRecordSolved(q);
@@ -54,7 +62,7 @@
         setFeedback(fbText ? { text: fbText, audioKey: fbKey } : null);
 
         if (fbText) {
-          setTimeout(async () => {
+          pendingSolveTimer = setTimeout(async () => {
             await AQ.speakPhrase(fbText, fbKey);
             if (isSolved() && isStillOnQuestion()) {
               const nextBtn = document.getElementById('next-btn');
@@ -62,7 +70,7 @@
             }
           }, 300);
         } else {
-          setTimeout(() => {
+          pendingSolveTimer = setTimeout(() => {
             if (isSolved() && isStillOnQuestion()) {
               const nextBtn = document.getElementById('next-btn');
               if (nextBtn) nextBtn.classList.add('visible');
@@ -74,6 +82,7 @@
   }
 
   window.GameShell = {
-    createModeContext
+    createModeContext,
+    cancelPending
   };
 })();

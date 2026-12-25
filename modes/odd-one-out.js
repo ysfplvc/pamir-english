@@ -19,6 +19,7 @@
       let mounted = true;
       let solved = false;
       let tapLock = false;
+      let wiggleTimer = null;
 
       const targetId = q.answer;
       const targetMeta = GE.getCardMeta(targetId);
@@ -63,7 +64,8 @@
             el.classList.add('wiggle');
             const wrongMeta = GE.getCardMeta(cid);
             ctx.speakPhrase(wrongMeta.prompt, wrongMeta.audioKey);
-            setTimeout(() => {
+            clearTimeout(wiggleTimer);
+            wiggleTimer = setTimeout(() => {
               el.classList.remove('wiggle');
               tapLock = false;
             }, 420);
@@ -76,14 +78,17 @@
         cardEls.push(el);
       });
 
-      activeCleanups.push(() => { mounted = false; });
+      activeCleanups.push(() => {
+        mounted = false;
+        clearTimeout(wiggleTimer);
+      });
 
       const promptText = q.prompt || 'Which one is different?';
-      ctx.playPrompt(promptText, q.audioKey || null);
+      ctx.playPrompt(promptText, q.audioKey || 'mode_odd_prompt');
     },
 
     replay(q, ctx) {
-      ctx.playPrompt(q.prompt || 'Which one is different?', q.audioKey || null);
+      ctx.playPrompt(q.prompt || 'Which one is different?', q.audioKey || 'mode_odd_prompt');
     },
 
     cleanup() {

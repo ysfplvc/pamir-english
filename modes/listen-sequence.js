@@ -21,6 +21,7 @@
       let isPlaying = true;
       let stepIdx = 0;
       let seqToken = 0;
+      let hintTimer = null;
 
       const settings = ctx.getSettings ? ctx.getSettings() : {};
       const desiredLen = Number(settings.sequenceLength) === 3 ? 3 : 2;
@@ -125,7 +126,8 @@
               expectedEl.classList.remove('seq-hint');
               void expectedEl.offsetWidth;
               expectedEl.classList.add('seq-hint');
-              setTimeout(() => expectedEl.classList.remove('seq-hint'), 900);
+              clearTimeout(hintTimer);
+              hintTimer = setTimeout(() => expectedEl.classList.remove('seq-hint'), 900);
             }
           }
         };
@@ -147,6 +149,9 @@
         if (document.hidden) {
           seqToken++;
           ctx.cancelAudio();
+          clearHighlights();
+          isPlaying = false;
+          if (!solved) replayBtn.disabled = false;
         }
       };
       document.addEventListener('visibilitychange', onVis);
@@ -156,6 +161,7 @@
       activeCleanups.push(() => {
         mounted = false;
         seqToken++;
+        clearTimeout(hintTimer);
       });
 
       playTargetSequence();

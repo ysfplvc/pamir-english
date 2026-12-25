@@ -21,6 +21,8 @@
       const items = GE.shuffleArray(q.items || []);
       let itemIdx = 0;
       let currentDetach = null;
+      let stepTimer = null;
+      let flashTimer = null;
       const bucketCounts = {};
       (q.buckets || []).forEach((b) => { bucketCounts[b.id] = 0; });
 
@@ -52,10 +54,13 @@
           <div class="sort-bucket-count" id="bcount-${b.id}"></div>
         `;
         // Tapping a basket speaks its category label for learning
-        el.addEventListener('click', () => {
+        const onBucketClick = () => {
+          if (!mounted || solved) return;
           if (b.audioKey) ctx.speakPhrase(b.label, b.audioKey);
           else ctx.speakPhrase(b.label, null);
-        });
+        };
+        el.addEventListener('click', onBucketClick);
+        activeCleanups.push(() => el.removeEventListener('click', onBucketClick));
         bucketsWrap.appendChild(el);
         bucketEls.push(el);
       });
@@ -107,7 +112,8 @@
             cardEl.style.opacity = '0';
 
             zone.classList.add('bucket-flash');
-            setTimeout(() => zone.classList.remove('bucket-flash'), 450);
+            clearTimeout(flashTimer);
+            flashTimer = setTimeout(() => zone.classList.remove('bucket-flash'), 450);
             const countEl = zone.querySelector('.sort-bucket-count');
             if (countEl) countEl.textContent = '⭐'.repeat(bucketCounts[item.bucketId]);
 
@@ -120,13 +126,13 @@
 
             if (itemIdx >= items.length) {
               solved = true;
-              setTimeout(() => {
+              stepTimer = setTimeout(() => {
                 if (!mounted) return;
                 ctx.markSolved(fbText, fbKey);
               }, 320);
             } else {
               ctx.setFeedback(fbText, fbKey);
-              setTimeout(async () => {
+              stepTimer = setTimeout(async () => {
                 if (!mounted) return;
                 await ctx.speakPhrase(fbText, fbKey);
                 if (!mounted || solved) return;
@@ -144,6 +150,8 @@
 
       activeCleanups.push(() => {
         mounted = false;
+        clearTimeout(stepTimer);
+        clearTimeout(flashTimer);
         if (currentDetach) {
           currentDetach();
           currentDetach = null;

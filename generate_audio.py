@@ -32,6 +32,28 @@ def collect_clips(levels):
         "praise_3": ("Great! High five!", VOICE_BUDDY),
         "praise_4": ("Wonderful!", VOICE_BUDDY),
         "sleep_msg": ("Clean up time! Bye-bye Pamir! See you tomorrow!", VOICE_BUDDY),
+        "mode_wipe_mud": ("Wash the mud! Who is hiding?", VOICE_FEMALE_UK),
+        "mode_wipe_frost": ("Wipe the frost! Who is hiding?", VOICE_FEMALE_UK),
+        "mode_odd_prompt": ("Which one is different?", VOICE_MALE_UK),
+        "mode_pattern_next": ("What comes next?", VOICE_FEMALE_UK),
+        "mode_echo_prompt": ("Say it with me!", VOICE_BUDDY),
+        "mode_wheel_spin": ("Spin the wheel!", VOICE_BUDDY),
+        "prep_play_cat_in_box": ("Put the cat in the box!", VOICE_FEMALE_UK),
+        "recast_prep_play_cat_in_box": ("Yes! The cat is in the box!", VOICE_FEMALE_UK),
+        "prep_play_ball_in_box": ("Put the ball in the box!", VOICE_MALE_UK),
+        "recast_prep_play_ball_in_box": ("Yes! The ball is in the box!", VOICE_MALE_UK),
+        "prep_play_apple_on_table": ("Put the apple on the table!", VOICE_FEMALE_UK),
+        "recast_prep_play_apple_on_table": ("Yes! The apple is on the table!", VOICE_FEMALE_UK),
+        "prep_play_teddy_on_box": ("Put the teddy bear on the box!", VOICE_MALE_UK),
+        "recast_prep_play_teddy_on_box": ("Yes! The teddy bear is on the box!", VOICE_MALE_UK),
+        "prep_play_car_under_table": ("Put the car under the table!", VOICE_FEMALE_UK),
+        "recast_prep_play_car_under_table": ("Yes! The car is under the table!", VOICE_FEMALE_UK),
+        "prep_play_dog_under_table": ("Put the dog under the table!", VOICE_MALE_UK),
+        "recast_prep_play_dog_under_table": ("Yes! The dog is under the table!", VOICE_MALE_UK),
+        "prep_play_digger_behind_box": ("Put the digger behind the box!", VOICE_FEMALE_UK),
+        "recast_prep_play_digger_behind_box": ("Yes! The digger is behind the box!", VOICE_FEMALE_UK),
+        "prep_play_duck_behind_table": ("Put the duck behind the table!", VOICE_MALE_UK),
+        "recast_prep_play_duck_behind_table": ("Yes! The duck is behind the table!", VOICE_MALE_UK),
     }
     for lvl_idx, lvl in enumerate(levels):
         is_buddy = lvl.get("id") in BUDDY_LEVELS
@@ -87,7 +109,7 @@ def update_service_worker():
                 if fn.endswith((".png", ".svg", ".jpg", ".webp", ".mp3", ".wav")):
                     assets.append(f"./{folder}/{fn}")
 
-    cache_ver = f"pamir-english-v2-{int(time.time())}"
+    cache_ver = "pamir-english-v20"
     sw_code = f"""const CACHE_NAME = '{cache_ver}';
 const PRECACHE_ASSETS = {json.dumps(assets, indent=2)};
 

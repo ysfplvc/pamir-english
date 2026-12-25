@@ -155,7 +155,7 @@
       // Opening sequence: "Say it with me!" -> <card>.mp3 -> start mic listening
       (async () => {
         const ok = await ctx.playSequence([
-          { type: 'speech', text: q.prompt || 'Say it with me!', audioKey: null },
+          { type: 'speech', text: q.prompt || 'Say it with me!', audioKey: q.audioKey || 'mode_echo_prompt' },
           { type: 'pause', ms: 160 },
           { type: 'speech', text: meta.prompt, audioKey: meta.audioKey }
         ]);
@@ -169,7 +169,7 @@
       const cardId = q.answer || q.cardId;
       const meta = GE.getCardMeta(cardId);
       ctx.playSequence([
-        { type: 'speech', text: q.prompt || 'Say it with me!', audioKey: null },
+        { type: 'speech', text: q.prompt || 'Say it with me!', audioKey: q.audioKey || 'mode_echo_prompt' },
         { type: 'pause', ms: 140 },
         { type: 'speech', text: meta.prompt, audioKey: meta.audioKey }
       ]);

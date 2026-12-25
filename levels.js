@@ -7576,7 +7576,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Wash the mud! Who is hiding?",
         "answer": "digger",
         "recastText": "Yes! The yellow digger is digging! Dig, dig, dig!",
-        "recastAudioKey": "recast_digger"
+        "recastAudioKey": "recast_digger",
+        "audioKey": "mode_wipe_mud"
       },
       {
         "id": "qwp_2",
@@ -7585,7 +7586,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Wash the mud! Who is hiding?",
         "answer": "fire_truck",
         "recastText": "Yes! A red fire truck! Wee-ooo, wee-ooo!",
-        "recastAudioKey": "recast_fire_truck"
+        "recastAudioKey": "recast_fire_truck",
+        "audioKey": "mode_wipe_mud"
       },
       {
         "id": "qwp_3",
@@ -7594,7 +7596,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Wash the mud! Who is hiding?",
         "answer": "dump_truck",
         "recastText": "Yes! A big yellow dump truck! Load the sand!",
-        "recastAudioKey": "recast_dump_truck"
+        "recastAudioKey": "recast_dump_truck",
+        "audioKey": "mode_wipe_mud"
       },
       {
         "id": "qwp_4",
@@ -7603,7 +7606,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Wash the mud! Who is hiding?",
         "answer": "tractor",
         "recastText": "Yes! A big green tractor on the farm!",
-        "recastAudioKey": "recast_tractor"
+        "recastAudioKey": "recast_tractor",
+        "audioKey": "mode_wipe_mud"
       },
       {
         "id": "qwp_5",
@@ -7612,7 +7616,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Wash the mud! Who is hiding?",
         "answer": "bus",
         "recastText": "Yes! A big yellow bus! The wheels go round and round!",
-        "recastAudioKey": "recast_bus"
+        "recastAudioKey": "recast_bus",
+        "audioKey": "mode_wipe_mud"
       },
       {
         "id": "qwp_6",
@@ -7621,7 +7626,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Wipe the frost! Who is hiding?",
         "answer": "cat",
         "recastText": "Yes! It is a cute cat! Meow, meow!",
-        "recastAudioKey": "recast_cat"
+        "recastAudioKey": "recast_cat",
+        "audioKey": "mode_wipe_frost"
       },
       {
         "id": "qwp_7",
@@ -7630,7 +7636,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Wipe the frost! Who is hiding?",
         "answer": "elephant",
         "recastText": "Yes! A big gray elephant! Stomp, stomp!",
-        "recastAudioKey": "recast_elephant"
+        "recastAudioKey": "recast_elephant",
+        "audioKey": "mode_wipe_frost"
       },
       {
         "id": "qwp_8",
@@ -7639,7 +7646,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Wipe the frost! Who is hiding?",
         "answer": "dinosaur",
         "recastText": "Yes! A cute green dinosaur! Rawr!",
-        "recastAudioKey": "recast_dinosaur"
+        "recastAudioKey": "recast_dinosaur",
+        "audioKey": "mode_wipe_frost"
       },
       {
         "id": "qwp_9",
@@ -7648,7 +7656,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Wipe the frost! Who is hiding?",
         "answer": "apple",
         "recastText": "Mmm, a yummy red apple! Take a big bite!",
-        "recastAudioKey": "recast_apple"
+        "recastAudioKey": "recast_apple",
+        "audioKey": "mode_wipe_frost"
       },
       {
         "id": "qwp_10",
@@ -7657,7 +7666,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Wipe the frost! Who is hiding?",
         "answer": "butterfly",
         "recastText": "Yes! A pretty butterfly flying in the garden!",
-        "recastAudioKey": "recast_butterfly"
+        "recastAudioKey": "recast_butterfly",
+        "audioKey": "mode_wipe_frost"
       }
     ]
   },
@@ -7981,7 +7991,8 @@ window.DEFAULT_LEVELS = [
         ],
         "answer": "car",
         "recastText": "Yes! A red car! Beep-beep! Car go fast!",
-        "recastAudioKey": "recast_car"
+        "recastAudioKey": "recast_car",
+        "audioKey": "mode_odd_prompt"
       },
       {
         "id": "qod_2",
@@ -7994,7 +8005,8 @@ window.DEFAULT_LEVELS = [
         ],
         "answer": "digger",
         "recastText": "Yes! The yellow digger is digging! Dig, dig, dig!",
-        "recastAudioKey": "recast_digger"
+        "recastAudioKey": "recast_digger",
+        "audioKey": "mode_odd_prompt"
       },
       {
         "id": "qod_3",
@@ -8007,7 +8019,8 @@ window.DEFAULT_LEVELS = [
         ],
         "answer": "lion",
         "recastText": "Yes! It is a big lion! Roar like a lion!",
-        "recastAudioKey": "recast_lion"
+        "recastAudioKey": "recast_lion",
+        "audioKey": "mode_odd_prompt"
       },
       {
         "id": "qod_4",
@@ -8020,7 +8033,8 @@ window.DEFAULT_LEVELS = [
         ],
         "answer": "frog",
         "recastText": "Yes! A green frog! Jump like a frog!",
-        "recastAudioKey": "recast_frog"
+        "recastAudioKey": "recast_frog",
+        "audioKey": "mode_odd_prompt"
       },
       {
         "id": "qod_5",
@@ -8033,7 +8047,8 @@ window.DEFAULT_LEVELS = [
         ],
         "answer": "elephant",
         "recastText": "Yes! A big gray elephant! Stomp, stomp!",
-        "recastAudioKey": "recast_elephant"
+        "recastAudioKey": "recast_elephant",
+        "audioKey": "mode_odd_prompt"
       },
       {
         "id": "qod_6",
@@ -8046,7 +8061,8 @@ window.DEFAULT_LEVELS = [
         ],
         "answer": "hat",
         "recastText": "Yes! A cute hat for your head!",
-        "recastAudioKey": "recast_hat"
+        "recastAudioKey": "recast_hat",
+        "audioKey": "mode_odd_prompt"
       },
       {
         "id": "qod_7",
@@ -8059,7 +8075,8 @@ window.DEFAULT_LEVELS = [
         ],
         "answer": "duck",
         "recastText": "Yes! A cute yellow duck! Quack, quack!",
-        "recastAudioKey": "recast_duck"
+        "recastAudioKey": "recast_duck",
+        "audioKey": "mode_odd_prompt"
       },
       {
         "id": "qod_8",
@@ -8072,7 +8089,8 @@ window.DEFAULT_LEVELS = [
         ],
         "answer": "rocket",
         "recastText": "Yes! Three, two, one, blast off! Rocket goes up!",
-        "recastAudioKey": "recast_rocket"
+        "recastAudioKey": "recast_rocket",
+        "audioKey": "mode_odd_prompt"
       },
       {
         "id": "qod_9",
@@ -8085,7 +8103,8 @@ window.DEFAULT_LEVELS = [
         ],
         "answer": "banana",
         "recastText": "Yes! A yummy yellow banana! Peel it!",
-        "recastAudioKey": "recast_banana"
+        "recastAudioKey": "recast_banana",
+        "audioKey": "mode_odd_prompt"
       },
       {
         "id": "qod_10",
@@ -8098,7 +8117,8 @@ window.DEFAULT_LEVELS = [
         ],
         "answer": "plane",
         "recastText": "Yes! An airplane up in the sky!",
-        "recastAudioKey": "recast_plane"
+        "recastAudioKey": "recast_plane",
+        "audioKey": "mode_odd_prompt"
       }
     ]
   },
@@ -8315,7 +8335,8 @@ window.DEFAULT_LEVELS = [
           "apple",
           "car"
         ],
-        "answer": "banana"
+        "answer": "banana",
+        "audioKey": "mode_pattern_next"
       },
       {
         "id": "qpt_2",
@@ -8328,7 +8349,8 @@ window.DEFAULT_LEVELS = [
           "cat",
           "bus"
         ],
-        "answer": "dog"
+        "answer": "dog",
+        "audioKey": "mode_pattern_next"
       },
       {
         "id": "qpt_3",
@@ -8341,7 +8363,8 @@ window.DEFAULT_LEVELS = [
           "car",
           "apple"
         ],
-        "answer": "digger"
+        "answer": "digger",
+        "audioKey": "mode_pattern_next"
       },
       {
         "id": "qpt_4",
@@ -8354,7 +8377,8 @@ window.DEFAULT_LEVELS = [
           "red",
           "yellow"
         ],
-        "answer": "blue"
+        "answer": "blue",
+        "audioKey": "mode_pattern_next"
       },
       {
         "id": "qpt_5",
@@ -8367,7 +8391,8 @@ window.DEFAULT_LEVELS = [
           "lion",
           "train"
         ],
-        "answer": "duck"
+        "answer": "duck",
+        "audioKey": "mode_pattern_next"
       },
       {
         "id": "qpt_6",
@@ -8380,7 +8405,8 @@ window.DEFAULT_LEVELS = [
           "star",
           "frog"
         ],
-        "answer": "moon"
+        "answer": "moon",
+        "audioKey": "mode_pattern_next"
       },
       {
         "id": "qpt_7",
@@ -8393,7 +8419,8 @@ window.DEFAULT_LEVELS = [
           "fire_truck",
           "banana"
         ],
-        "answer": "train"
+        "answer": "train",
+        "audioKey": "mode_pattern_next"
       },
       {
         "id": "qpt_8",
@@ -8406,7 +8433,8 @@ window.DEFAULT_LEVELS = [
           "strawberry",
           "digger"
         ],
-        "answer": "grapes"
+        "answer": "grapes",
+        "audioKey": "mode_pattern_next"
       },
       {
         "id": "qpt_9",
@@ -8419,7 +8447,8 @@ window.DEFAULT_LEVELS = [
           "elephant",
           "ball"
         ],
-        "answer": "frog"
+        "answer": "frog",
+        "audioKey": "mode_pattern_next"
       },
       {
         "id": "qpt_10",
@@ -8432,7 +8461,8 @@ window.DEFAULT_LEVELS = [
           "yellow",
           "cat"
         ],
-        "answer": "green"
+        "answer": "green",
+        "audioKey": "mode_pattern_next"
       }
     ]
   },
@@ -8453,7 +8483,9 @@ window.DEFAULT_LEVELS = [
         "scene": "box",
         "targetPosition": "in",
         "prompt": "Put the cat in the box!",
-        "recastText": "Yes! The cat is in the box!"
+        "recastText": "Yes! The cat is in the box!",
+        "audioKey": "prep_play_cat_in_box",
+        "recastAudioKey": "recast_prep_play_cat_in_box"
       },
       {
         "id": "qpp_2",
@@ -8462,7 +8494,9 @@ window.DEFAULT_LEVELS = [
         "scene": "box",
         "targetPosition": "in",
         "prompt": "Put the ball in the box!",
-        "recastText": "Yes! The ball is in the box!"
+        "recastText": "Yes! The ball is in the box!",
+        "audioKey": "prep_play_ball_in_box",
+        "recastAudioKey": "recast_prep_play_ball_in_box"
       },
       {
         "id": "qpp_3",
@@ -8471,7 +8505,9 @@ window.DEFAULT_LEVELS = [
         "scene": "table",
         "targetPosition": "on",
         "prompt": "Put the apple on the table!",
-        "recastText": "Yes! The apple is on the table!"
+        "recastText": "Yes! The apple is on the table!",
+        "audioKey": "prep_play_apple_on_table",
+        "recastAudioKey": "recast_prep_play_apple_on_table"
       },
       {
         "id": "qpp_4",
@@ -8480,7 +8516,9 @@ window.DEFAULT_LEVELS = [
         "scene": "box",
         "targetPosition": "on",
         "prompt": "Put the teddy bear on the box!",
-        "recastText": "Yes! The teddy bear is on the box!"
+        "recastText": "Yes! The teddy bear is on the box!",
+        "audioKey": "prep_play_teddy_on_box",
+        "recastAudioKey": "recast_prep_play_teddy_on_box"
       },
       {
         "id": "qpp_5",
@@ -8489,7 +8527,9 @@ window.DEFAULT_LEVELS = [
         "scene": "table",
         "targetPosition": "under",
         "prompt": "Put the car under the table!",
-        "recastText": "Yes! The car is under the table!"
+        "recastText": "Yes! The car is under the table!",
+        "audioKey": "prep_play_car_under_table",
+        "recastAudioKey": "recast_prep_play_car_under_table"
       },
       {
         "id": "qpp_6",
@@ -8498,7 +8538,9 @@ window.DEFAULT_LEVELS = [
         "scene": "table",
         "targetPosition": "under",
         "prompt": "Put the dog under the table!",
-        "recastText": "Yes! The dog is under the table!"
+        "recastText": "Yes! The dog is under the table!",
+        "audioKey": "prep_play_dog_under_table",
+        "recastAudioKey": "recast_prep_play_dog_under_table"
       },
       {
         "id": "qpp_7",
@@ -8507,7 +8549,9 @@ window.DEFAULT_LEVELS = [
         "scene": "box",
         "targetPosition": "behind",
         "prompt": "Put the digger behind the box!",
-        "recastText": "Yes! The digger is behind the box!"
+        "recastText": "Yes! The digger is behind the box!",
+        "audioKey": "prep_play_digger_behind_box",
+        "recastAudioKey": "recast_prep_play_digger_behind_box"
       },
       {
         "id": "qpp_8",
@@ -8516,7 +8560,9 @@ window.DEFAULT_LEVELS = [
         "scene": "table",
         "targetPosition": "behind",
         "prompt": "Put the duck behind the table!",
-        "recastText": "Yes! The duck is behind the table!"
+        "recastText": "Yes! The duck is behind the table!",
+        "audioKey": "prep_play_duck_behind_table",
+        "recastAudioKey": "recast_prep_play_duck_behind_table"
       }
     ]
   },
@@ -8710,7 +8756,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Say it with me!",
         "answer": "cat",
         "recastText": "Yes! It is a cute cat! Meow, meow!",
-        "recastAudioKey": "recast_cat"
+        "recastAudioKey": "recast_cat",
+        "audioKey": "mode_echo_prompt"
       },
       {
         "id": "qec_2",
@@ -8718,7 +8765,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Say it with me!",
         "answer": "dog",
         "recastText": "Yes! It is a happy dog! Woof, woof!",
-        "recastAudioKey": "recast_dog"
+        "recastAudioKey": "recast_dog",
+        "audioKey": "mode_echo_prompt"
       },
       {
         "id": "qec_3",
@@ -8726,7 +8774,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Say it with me!",
         "answer": "cow",
         "recastText": "Yes! It is a big cow! Moo, moo!",
-        "recastAudioKey": "recast_cow"
+        "recastAudioKey": "recast_cow",
+        "audioKey": "mode_echo_prompt"
       },
       {
         "id": "qec_4",
@@ -8734,7 +8783,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Say it with me!",
         "answer": "lion",
         "recastText": "Yes! It is a big lion! Roar like a lion!",
-        "recastAudioKey": "recast_lion"
+        "recastAudioKey": "recast_lion",
+        "audioKey": "mode_echo_prompt"
       },
       {
         "id": "qec_5",
@@ -8742,7 +8792,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Say it with me!",
         "answer": "duck",
         "recastText": "Yes! A cute yellow duck! Quack, quack!",
-        "recastAudioKey": "recast_duck"
+        "recastAudioKey": "recast_duck",
+        "audioKey": "mode_echo_prompt"
       },
       {
         "id": "qec_6",
@@ -8750,7 +8801,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Say it with me!",
         "answer": "car",
         "recastText": "Yes! A red car! Beep-beep! Car go fast!",
-        "recastAudioKey": "recast_car"
+        "recastAudioKey": "recast_car",
+        "audioKey": "mode_echo_prompt"
       },
       {
         "id": "qec_7",
@@ -8758,7 +8810,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Say it with me!",
         "answer": "bus",
         "recastText": "Yes! A big yellow bus! The wheels go round and round!",
-        "recastAudioKey": "recast_bus"
+        "recastAudioKey": "recast_bus",
+        "audioKey": "mode_echo_prompt"
       },
       {
         "id": "qec_8",
@@ -8766,7 +8819,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Say it with me!",
         "answer": "digger",
         "recastText": "Yes! The yellow digger is digging! Dig, dig, dig!",
-        "recastAudioKey": "recast_digger"
+        "recastAudioKey": "recast_digger",
+        "audioKey": "mode_echo_prompt"
       },
       {
         "id": "qec_9",
@@ -8774,7 +8828,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Say it with me!",
         "answer": "train",
         "recastText": "Yes! It is a train! Choo-choo!",
-        "recastAudioKey": "recast_train"
+        "recastAudioKey": "recast_train",
+        "audioKey": "mode_echo_prompt"
       },
       {
         "id": "qec_10",
@@ -8782,7 +8837,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Say it with me!",
         "answer": "apple",
         "recastText": "Mmm, a yummy red apple! Take a big bite!",
-        "recastAudioKey": "recast_apple"
+        "recastAudioKey": "recast_apple",
+        "audioKey": "mode_echo_prompt"
       },
       {
         "id": "qec_11",
@@ -8790,7 +8846,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Say it with me!",
         "answer": "banana",
         "recastText": "Yes! A yummy yellow banana! Peel it!",
-        "recastAudioKey": "recast_banana"
+        "recastAudioKey": "recast_banana",
+        "audioKey": "mode_echo_prompt"
       },
       {
         "id": "qec_12",
@@ -8798,7 +8855,8 @@ window.DEFAULT_LEVELS = [
         "prompt": "Say it with me!",
         "answer": "blue",
         "recastText": "Yes! It is blue! A little blue bird!",
-        "recastAudioKey": "recast_blue"
+        "recastAudioKey": "recast_blue",
+        "audioKey": "mode_echo_prompt"
       }
     ]
   },
@@ -8847,7 +8905,8 @@ window.DEFAULT_LEVELS = [
             "audioKey": "feel_silly",
             "prompt": "Silly!"
           }
-        ]
+        ],
+        "audioKey": "mode_wheel_spin"
       },
       {
         "id": "qwh_2",
@@ -8884,7 +8943,8 @@ window.DEFAULT_LEVELS = [
             "audioKey": "feel_surprised",
             "prompt": "Surprised!"
           }
-        ]
+        ],
+        "audioKey": "mode_wheel_spin"
       },
       {
         "id": "qwh_3",
@@ -8921,7 +8981,8 @@ window.DEFAULT_LEVELS = [
             "audioKey": "feel_surprised",
             "prompt": "Surprised!"
           }
-        ]
+        ],
+        "audioKey": "mode_wheel_spin"
       },
       {
         "id": "qwh_4",
@@ -8958,7 +9019,8 @@ window.DEFAULT_LEVELS = [
             "audioKey": "feel_surprised",
             "prompt": "Surprised!"
           }
-        ]
+        ],
+        "audioKey": "mode_wheel_spin"
       },
       {
         "id": "qwh_5",
@@ -8995,7 +9057,8 @@ window.DEFAULT_LEVELS = [
             "audioKey": "feel_silly",
             "prompt": "Silly!"
           }
-        ]
+        ],
+        "audioKey": "mode_wheel_spin"
       },
       {
         "id": "qwh_6",
@@ -9032,7 +9095,8 @@ window.DEFAULT_LEVELS = [
             "audioKey": "feel_surprised",
             "prompt": "Surprised!"
           }
-        ]
+        ],
+        "audioKey": "mode_wheel_spin"
       }
     ]
   }

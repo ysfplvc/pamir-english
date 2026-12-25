@@ -157,9 +157,22 @@
       rotor.addEventListener('pointerdown', startSpin);
       doneBtn.addEventListener('pointerdown', onDoneTap);
 
+      const onVis = () => {
+        if (document.hidden && spinning) {
+          if (rafId) {
+            cancelAnimationFrame(rafId);
+            rafId = null;
+          }
+          spinning = false;
+          spinBtn.disabled = false;
+        }
+      };
+      document.addEventListener('visibilitychange', onVis);
+
       activeCleanups.push(() => {
         mounted = false;
         if (rafId) cancelAnimationFrame(rafId);
+        document.removeEventListener('visibilitychange', onVis);
         spinBtn.removeEventListener('pointerdown', startSpin);
         rotor.removeEventListener('pointerdown', startSpin);
         doneBtn.removeEventListener('pointerdown', onDoneTap);
@@ -168,7 +181,7 @@
       this._getLanded = () => landedItem;
       this._speakLanded = speakLandedItem;
 
-      ctx.playPrompt(q.prompt || 'Spin the wheel!', q.audioKey || null);
+      ctx.playPrompt(q.prompt || 'Spin the wheel!', q.audioKey || 'mode_wheel_spin');
     },
 
     replay(q, ctx) {
@@ -176,7 +189,7 @@
       if (landed && this._speakLanded) {
         this._speakLanded(landed);
       } else {
-        ctx.playPrompt(q.prompt || 'Spin the wheel!', q.audioKey || null);
+        ctx.playPrompt(q.prompt || 'Spin the wheel!', q.audioKey || 'mode_wheel_spin');
       }
     },
 

@@ -11,7 +11,14 @@
     rate: 0.85,
     timeLimitMin: 15,
     micAllowed: true,
-    sequenceLength: 2
+    sequenceLength: 2,
+    showDailyPicks: true
+  };
+
+  const MODE_PROFILES = {
+    starter: ['shadow-match', 'wipe-reveal', 'drag-sort', 'count-together'],
+    active: ['shadow-match', 'wipe-reveal', 'drag-sort', 'line-match', 'count-together', 'odd-one-out', 'listen-sequence', 'action-wheel'],
+    all: null
   };
 
   function safeParse(key, fallback) {
@@ -113,6 +120,17 @@
         if (m.group === groupId) {
           state.enabledModes[m.id] = !!enabled;
         }
+      });
+      saveState(state);
+      notify();
+    },
+    applyModeProfile(profileId) {
+      const catalog = (window.ModeRegistry && window.ModeRegistry.MODES) || [];
+      const allowList = MODE_PROFILES[profileId];
+      if (allowList === undefined) return;
+      const allowSet = allowList ? new Set(allowList) : null;
+      catalog.forEach((m) => {
+        state.enabledModes[m.id] = allowSet ? allowSet.has(m.id) : true;
       });
       saveState(state);
       notify();

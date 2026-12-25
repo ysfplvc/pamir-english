@@ -2120,6 +2120,86 @@
       .wheel-result-card {
         max-height: 175px;
       }
+      .daily-picks-bar {
+        padding: 4px 10px;
+        gap: 6px;
+        margin-bottom: 4px;
+      }
+      .daily-picks-label {
+        font-size: 0.78rem;
+      }
+      .daily-chip {
+        padding: 4px 10px;
+        font-size: 0.78rem;
+      }
+    }
+
+    /* DAILY PICKS BAR ("Bugün Ne Oynayalım?") */
+    .daily-picks-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 8px 14px;
+      margin: 0 auto 8px;
+      width: 100%;
+      max-width: 960px;
+      background: linear-gradient(135deg, #FEF9C3 0%, #E0F2FE 100%);
+      border: 2px solid #FDE68A;
+      border-radius: 18px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+      flex-shrink: 0;
+    }
+    .daily-picks-label {
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: #92400E;
+      white-space: nowrap;
+    }
+    .daily-picks-chips {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+    }
+    .daily-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 2px solid #FFFFFF;
+      background: #FFFFFF;
+      color: #1E293B;
+      font-size: 0.88rem;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(15, 23, 42, 0.08);
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+    }
+    .daily-chip:active {
+      transform: scale(0.95);
+    }
+
+    /* PARENT MODE PRESETS */
+    .parent-preset-bar {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+      background: #F1F5F9;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    .parent-preset-title {
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: #334155;
+      margin-right: 4px;
     }
 
     /* BOTTOM CENTER NEXT BUTTON */
@@ -2361,7 +2441,7 @@
         <div class="brand">
           <img src="./assets/icons/icon-192.png" alt="Pamir English" />
           <span>Pamir English</span>
-          <span class="version-tag">v19</span>
+          <span class="version-tag">v20</span>
         </div>
         <div id="timer-badge" class="timer-pill">⏱ <span id="timer-text">15:00</span></div>
         <button id="lock-btn" class="lock-btn" title="Ebeveyn Paneli (2.5 sn basılı tutun)">
@@ -2369,6 +2449,7 @@
           <span>🔒</span>
         </button>
       </header>
+      <div id="daily-picks-bar" class="daily-picks-bar"></div>
       <div id="mode-group-tabs" class="mode-group-tabs"></div>
       <div class="level-grid-wrap">
         <div id="level-grid" class="level-grid"></div>
@@ -2409,7 +2490,7 @@
   <div id="parent-modal" class="modal-backdrop">
     <div class="modal">
       <div class="modal-header">
-        <h2>Ebeveyn Kontrolü & Stüdyo (v19)</h2>
+        <h2>Ebeveyn Kontrolü & Stüdyo (v20)</h2>
         <button id="close-modal-btn" class="btn">Kapat ✕</button>
       </div>
       <div class="tabs">
@@ -2494,6 +2575,13 @@
               <option value="2" selected>2 Kart (Kolay)</option>
               <option value="3">3 Kart (Orta)</option>
             </select>
+          </div>
+          <div class="setting-row">
+            <div>
+              <strong>"Bugün Ne Oynayalım?" Şeridi</strong><br/>
+              <small style="color:var(--muted)">Ana ekranda her gün 3 aktif mod önerir</small>
+            </div>
+            <input id="daily-picks-toggle" type="checkbox" checked style="width:22px;height:22px;" />
           </div>
           <div class="setting-row" style="border-bottom:none;">
             <div>
@@ -2681,6 +2769,7 @@
     let qIndex = 0;
     let questionSolved = false;
     let repeatTimer = null;
+    let standardSolveTimer = null;
     let sessionEndTimestamp = null;
     let countdownInterval = null;
     let lastFeedback = null;
@@ -2820,6 +2909,10 @@
     }
 
     function cleanupActiveMode() {
+      clearTimeout(standardSolveTimer);
+      if (window.GameShell && typeof window.GameShell.cancelPending === 'function') {
+        window.GameShell.cancelPending();
+      }
       if (activeModeInstance && typeof activeModeInstance.cleanup === 'function') {
         try { activeModeInstance.cleanup(); } catch (_) {}
       }
@@ -2973,14 +3066,14 @@
       lastFeedback = feedbackText ? { text: feedbackText, audioKey: feedbackKey } : null;
 
       if (feedbackText) {
-        setTimeout(async () => {
+        standardSolveTimer = setTimeout(async () => {
           await speakPhrase(feedbackText, feedbackKey);
           if (questionSolved && currentLevel && currentLevel.questions[qIndex] === q) {
             document.getElementById('next-btn').classList.add('visible');
           }
         }, 340);
       } else {
-        setTimeout(() => {
+        standardSolveTimer = setTimeout(() => {
           if (questionSolved && currentLevel && currentLevel.questions[qIndex] === q) {
             document.getElementById('next-btn').classList.add('visible');
           }
@@ -3010,6 +3103,12 @@
       showScreen('home-screen');
     };
     document.getElementById('next-btn').onclick = () => {
+      const nextBtn = document.getElementById('next-btn');
+      if (!currentLevel || !nextBtn.classList.contains('visible')) return;
+      nextBtn.classList.remove('visible');
+      clearTimeout(repeatTimer);
+      clearTimeout(standardSolveTimer);
+      window.AudioQueueManager.cancelAll();
       if (qIndex + 1 < currentLevel.questions.length) {
         qIndex++;
         renderQuestion();
@@ -3023,11 +3122,21 @@
         };
         window.SettingsStore.persist();
 
+        cleanupActiveMode();
         currentLevel = null;
         renderHome();
         showScreen('home-screen');
       }
     };
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        clearTimeout(repeatTimer);
+        clearTimeout(standardSolveTimer);
+        if (window.GameShell) window.GameShell.cancelPending();
+        if (window.AudioQueueManager) window.AudioQueueManager.cancelAll();
+      }
+    });
 
     // --- LONG PRESS PARENT LOCK (2.5s) ---
     function bindLongPressLock(btnId, barId, onUnlock) {
@@ -3075,6 +3184,8 @@
     // --- SCREEN TIME & SLEEP CLOSURE ---
     function triggerSleepScreen() {
       clearTimeout(repeatTimer);
+      clearTimeout(standardSolveTimer);
+      if (window.AudioQueueManager) window.AudioQueueManager.cancelAll();
       cleanupActiveMode();
       clearInterval(countdownInterval);
       document.getElementById('parent-modal').classList.remove('open');
@@ -3113,6 +3224,7 @@
       document.getElementById('time-limit-select').value = String(settings.timeLimitMin);
       document.getElementById('mic-allowed-toggle').checked = settings.micAllowed !== false;
       document.getElementById('seq-length-select').value = String(settings.sequenceLength || 2);
+      document.getElementById('daily-picks-toggle').checked = settings.showDailyPicks !== false;
       if (window.ParentPanelUI) {
         window.ParentPanelUI.renderParentModesTab(renderHome);
       }
@@ -3130,6 +3242,7 @@
       settings.rate = parseFloat(document.getElementById('rate-select').value);
       settings.micAllowed = document.getElementById('mic-allowed-toggle').checked;
       settings.sequenceLength = parseInt(document.getElementById('seq-length-select').value, 10) || 2;
+      settings.showDailyPicks = document.getElementById('daily-picks-toggle').checked;
       window.SettingsStore.persist();
       renderHome();
       document.getElementById('parent-modal').classList.remove('open');

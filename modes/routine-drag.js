@@ -18,6 +18,7 @@
       runCleanup();
       let mounted = true;
       let solved = false;
+      let revealTimer = null;
 
       stageEl.className = 'cards-stage custom-mode routine-stage';
       stageEl.innerHTML = `
@@ -75,7 +76,7 @@
             draggedEl.style.opacity = '0';
 
             // Swap target image to success state & celebrate
-            setTimeout(() => {
+            revealTimer = setTimeout(() => {
               if (!mounted) return;
               if (q.taskSuccessImage) {
                 targetImg.src = ctx.getCardImageSrc(q.taskSuccessImage);
@@ -98,7 +99,10 @@
         optionsWrap.appendChild(cardEl);
       });
 
-      activeCleanups.push(() => { mounted = false; });
+      activeCleanups.push(() => {
+        mounted = false;
+        clearTimeout(revealTimer);
+      });
       ctx.playPrompt(q.prompt, q.audioKey);
     },
 

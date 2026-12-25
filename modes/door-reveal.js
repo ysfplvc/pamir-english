@@ -25,6 +25,8 @@
       let mounted = true;
       let solved = false;
       let busy = false;
+      let pulseTimer = null;
+      let busyTimer = null;
 
       const targetId = q.answer;
       const targetMeta = GE.getCardMeta(targetId);
@@ -51,7 +53,8 @@
         const playBtn = document.getElementById('play-btn');
         if (playBtn) {
           playBtn.classList.add('pulse');
-          setTimeout(() => playBtn.classList.remove('pulse'), 1400);
+          clearTimeout(pulseTimer);
+          pulseTimer = setTimeout(() => playBtn.classList.remove('pulse'), 1400);
         }
         ctx.playSequence(seq);
       };
@@ -99,7 +102,8 @@
             // Errorless learning: friendly reveal of card name, door stays open so child doesn't repeat
             const otherMeta = GE.getCardMeta(cid);
             ctx.speakPhrase(otherMeta.prompt, otherMeta.audioKey);
-            setTimeout(() => { busy = false; }, 260);
+            clearTimeout(busyTimer);
+            busyTimer = setTimeout(() => { busy = false; }, 260);
           }
         };
 
@@ -108,7 +112,11 @@
         row.appendChild(slot);
       });
 
-      activeCleanups.push(() => { mounted = false; });
+      activeCleanups.push(() => {
+        mounted = false;
+        clearTimeout(pulseTimer);
+        clearTimeout(busyTimer);
+      });
       playOpeningCue();
     },
 

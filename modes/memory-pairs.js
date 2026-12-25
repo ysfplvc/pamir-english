@@ -22,6 +22,8 @@
       let firstCard = null;
       let matchedPairs = 0;
       let flipBackTimer = null;
+      let unlockTimer = null;
+      let solvedTimer = null;
 
       const pairIds = q.pairCards || [];
       const totalPairs = pairIds.length;
@@ -97,13 +99,13 @@
               const praise = GE.pickRandomPraise();
               const fbText = meta.recastText || praise.text;
               const fbKey = meta.recastAudioKey || praise.key;
-              setTimeout(() => {
+              solvedTimer = setTimeout(() => {
                 if (!mounted) return;
                 ctx.markSolved(fbText, fbKey);
               }, 550);
             } else {
               // Brief pause before unlocking next pair
-              setTimeout(() => {
+              unlockTimer = setTimeout(() => {
                 if (!mounted) return;
                 isLocked = false;
               }, 480);
@@ -122,6 +124,8 @@
       activeCleanups.push(() => {
         mounted = false;
         clearTimeout(flipBackTimer);
+        clearTimeout(unlockTimer);
+        clearTimeout(solvedTimer);
       });
 
       if (q.prompt) {

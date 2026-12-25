@@ -87,8 +87,8 @@
         highlightWagon(-1);
         if (!mounted || solved || mySeq !== introSeq) return;
         targetWagon.classList.add('speaking');
-        await ctx.speakPhrase(q.prompt || 'What comes next?', q.audioKey || null);
-        targetWagon.classList.remove('speaking');
+        await ctx.speakPhrase(q.prompt || 'What comes next?', q.audioKey || 'mode_pattern_next');
+        if (mounted) targetWagon.classList.remove('speaking');
       };
 
       const handleSuccess = async (sourceEl) => {

@@ -19,6 +19,7 @@
       let mounted = true;
       let solved = false;
       let tapLock = false;
+      let hintTimer = null;
 
       const targetId = q.answer;
       const targetMeta = GE.getCardMeta(targetId);
@@ -56,7 +57,8 @@
             el.classList.add('tap-hint');
             const wrongMeta = GE.getCardMeta(cid);
             ctx.speakPhrase(wrongMeta.prompt, wrongMeta.audioKey);
-            setTimeout(() => {
+            clearTimeout(hintTimer);
+            hintTimer = setTimeout(() => {
               el.classList.remove('tap-hint');
               tapLock = false;
             }, 380);
@@ -69,7 +71,10 @@
         cardEls.push(el);
       });
 
-      activeCleanups.push(() => { mounted = false; });
+      activeCleanups.push(() => {
+        mounted = false;
+        clearTimeout(hintTimer);
+      });
 
       const promptKey = q.audioKey || targetMeta.whereKey || targetMeta.audioKey;
       const promptText = q.prompt || `Find the ${targetId.replace(/_/g, ' ')}!`;

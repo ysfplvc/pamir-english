@@ -253,13 +253,15 @@
       });
 
       const introText = q.prompt || (theme === 'mud' ? 'Wash the mud! Who is hiding?' : 'Wipe the frost! Who is hiding?');
-      ctx.playPrompt(introText, q.audioKey || null);
+      const defaultKey = theme === 'mud' ? 'mode_wipe_mud' : 'mode_wipe_frost';
+      ctx.playPrompt(introText, q.audioKey || defaultKey);
     },
 
     replay(q, ctx) {
       const theme = q.coating === 'mud' ? 'mud' : 'frost';
       const introText = q.prompt || (theme === 'mud' ? 'Wash the mud! Who is hiding?' : 'Wipe the frost! Who is hiding?');
-      ctx.playPrompt(introText, q.audioKey || null);
+      const defaultKey = theme === 'mud' ? 'mode_wipe_mud' : 'mode_wipe_frost';
+      ctx.playPrompt(introText, q.audioKey || defaultKey);
     },
 
     cleanup() {
