@@ -7959,5 +7959,565 @@ window.DEFAULT_LEVELS = [
         "recastAudioKey": "recast_snd2_dino"
       }
     ]
+  },
+  {
+    "id": "lvl_odd_1",
+    "modeId": "odd-one-out",
+    "title": "Odd One Out",
+    "tr": "Hangisi Farklı?",
+    "icon": "assets/cards/rocket.png",
+    "color": "#FEF3C7",
+    "badge": "🔎 Farklı",
+    "questionsPerRun": 6,
+    "questions": [
+      {
+        "id": "qod_1",
+        "mode": "odd-one-out",
+        "prompt": "Which one is different?",
+        "cards": [
+          "cat",
+          "dog",
+          "car"
+        ],
+        "answer": "car",
+        "recastText": "Yes! A red car! Beep-beep! Car go fast!",
+        "recastAudioKey": "recast_car"
+      },
+      {
+        "id": "qod_2",
+        "mode": "odd-one-out",
+        "prompt": "Which one is different?",
+        "cards": [
+          "apple",
+          "banana",
+          "digger"
+        ],
+        "answer": "digger",
+        "recastText": "Yes! The yellow digger is digging! Dig, dig, dig!",
+        "recastAudioKey": "recast_digger"
+      },
+      {
+        "id": "qod_3",
+        "mode": "odd-one-out",
+        "prompt": "Which one is different?",
+        "cards": [
+          "bus",
+          "train",
+          "lion"
+        ],
+        "answer": "lion",
+        "recastText": "Yes! It is a big lion! Roar like a lion!",
+        "recastAudioKey": "recast_lion"
+      },
+      {
+        "id": "qod_4",
+        "mode": "odd-one-out",
+        "prompt": "Which one is different?",
+        "cards": [
+          "t_shirt",
+          "shoes",
+          "frog"
+        ],
+        "answer": "frog",
+        "recastText": "Yes! A green frog! Jump like a frog!",
+        "recastAudioKey": "recast_frog"
+      },
+      {
+        "id": "qod_5",
+        "mode": "odd-one-out",
+        "prompt": "Which one is different?",
+        "cards": [
+          "circle",
+          "square",
+          "elephant"
+        ],
+        "answer": "elephant",
+        "recastText": "Yes! A big gray elephant! Stomp, stomp!",
+        "recastAudioKey": "recast_elephant"
+      },
+      {
+        "id": "qod_6",
+        "mode": "odd-one-out",
+        "prompt": "Which one is different?",
+        "cards": [
+          "strawberry",
+          "watermelon",
+          "hat"
+        ],
+        "answer": "hat",
+        "recastText": "Yes! A cute hat for your head!",
+        "recastAudioKey": "recast_hat"
+      },
+      {
+        "id": "qod_7",
+        "mode": "odd-one-out",
+        "prompt": "Which one is different?",
+        "cards": [
+          "fire_truck",
+          "helicopter",
+          "duck"
+        ],
+        "answer": "duck",
+        "recastText": "Yes! A cute yellow duck! Quack, quack!",
+        "recastAudioKey": "recast_duck"
+      },
+      {
+        "id": "qod_8",
+        "mode": "odd-one-out",
+        "prompt": "Which one is different?",
+        "cards": [
+          "jacket",
+          "pants",
+          "rocket"
+        ],
+        "answer": "rocket",
+        "recastText": "Yes! Three, two, one, blast off! Rocket goes up!",
+        "recastAudioKey": "recast_rocket"
+      },
+      {
+        "id": "qod_9",
+        "mode": "odd-one-out",
+        "prompt": "Which one is different?",
+        "cards": [
+          "triangle",
+          "heart",
+          "banana"
+        ],
+        "answer": "banana",
+        "recastText": "Yes! A yummy yellow banana! Peel it!",
+        "recastAudioKey": "recast_banana"
+      },
+      {
+        "id": "qod_10",
+        "mode": "odd-one-out",
+        "prompt": "Which one is different?",
+        "cards": [
+          "cow",
+          "horse",
+          "plane"
+        ],
+        "answer": "plane",
+        "recastText": "Yes! An airplane up in the sky!",
+        "recastAudioKey": "recast_plane"
+      }
+    ]
+  },
+  {
+    "id": "lvl_matrix_1",
+    "modeId": "matrix-2x2",
+    "title": "Color + Object 2x2",
+    "tr": "Renk + Araç Matrisi",
+    "icon": "assets/cards/red_bus.png",
+    "color": "#DBEAFE",
+    "badge": "🟦 2×2",
+    "questionsPerRun": 6,
+    "questions": [
+      {
+        "id": "qmx_1",
+        "mode": "matrix-2x2",
+        "prompt": "Find the red car!",
+        "audioKey": "red_car_find",
+        "cards": [
+          "red_car",
+          "red_bus",
+          "yellow_car",
+          "yellow_bus"
+        ],
+        "answer": "red_car",
+        "recastText": "Yes! A fast red car! Drive the red car!",
+        "recastAudioKey": "recast_red_car"
+      },
+      {
+        "id": "qmx_2",
+        "mode": "matrix-2x2",
+        "prompt": "Find the red bus!",
+        "audioKey": "red_bus_where",
+        "cards": [
+          "red_car",
+          "red_bus",
+          "yellow_car",
+          "yellow_bus"
+        ],
+        "answer": "red_bus",
+        "recastText": "Yes! A big red bus! Red light, stop!",
+        "recastAudioKey": "recast_red_bus"
+      },
+      {
+        "id": "qmx_3",
+        "mode": "matrix-2x2",
+        "prompt": "Find the yellow car!",
+        "audioKey": "yellow_car_find",
+        "cards": [
+          "red_car",
+          "red_bus",
+          "yellow_car",
+          "yellow_bus"
+        ],
+        "answer": "yellow_car",
+        "recastText": "Yes! A shiny yellow car!",
+        "recastAudioKey": "recast_yellow_car"
+      },
+      {
+        "id": "qmx_4",
+        "mode": "matrix-2x2",
+        "prompt": "Find the yellow bus!",
+        "audioKey": "yellow_bus_where",
+        "cards": [
+          "red_car",
+          "red_bus",
+          "yellow_car",
+          "yellow_bus"
+        ],
+        "answer": "yellow_bus",
+        "recastText": "Yes! It is a big yellow bus!",
+        "recastAudioKey": "recast_yellow_bus"
+      },
+      {
+        "id": "qmx_5",
+        "mode": "matrix-2x2",
+        "prompt": "Find the blue car!",
+        "audioKey": "blue_car_find",
+        "cards": [
+          "blue_car",
+          "blue_digger",
+          "yellow_car",
+          "yellow_digger"
+        ],
+        "answer": "blue_car",
+        "recastText": "Yes! Park the blue car in the garage!",
+        "recastAudioKey": "recast_blue_car"
+      },
+      {
+        "id": "qmx_6",
+        "mode": "matrix-2x2",
+        "prompt": "Find the blue digger!",
+        "audioKey": "blue_digger_where",
+        "cards": [
+          "blue_car",
+          "blue_digger",
+          "yellow_car",
+          "yellow_digger"
+        ],
+        "answer": "blue_digger",
+        "recastText": "Yes! A cool blue digger!",
+        "recastAudioKey": "recast_blue_digger"
+      },
+      {
+        "id": "qmx_7",
+        "mode": "matrix-2x2",
+        "prompt": "Find the yellow car!",
+        "audioKey": "yellow_car_find",
+        "cards": [
+          "blue_car",
+          "blue_digger",
+          "yellow_car",
+          "yellow_digger"
+        ],
+        "answer": "yellow_car",
+        "recastText": "Yes! A shiny yellow car!",
+        "recastAudioKey": "recast_yellow_car"
+      },
+      {
+        "id": "qmx_8",
+        "mode": "matrix-2x2",
+        "prompt": "Find the yellow digger!",
+        "audioKey": "yellow_digger_where",
+        "cards": [
+          "blue_car",
+          "blue_digger",
+          "yellow_car",
+          "yellow_digger"
+        ],
+        "answer": "yellow_digger",
+        "recastText": "Yes! A big yellow digger! Dig, dig, dig!",
+        "recastAudioKey": "recast_yellow_digger"
+      },
+      {
+        "id": "qmx_9",
+        "mode": "matrix-2x2",
+        "prompt": "Find the green bus!",
+        "audioKey": "green_bus_find",
+        "cards": [
+          "green_bus",
+          "green_digger",
+          "yellow_bus",
+          "yellow_digger"
+        ],
+        "answer": "green_bus",
+        "recastText": "Yes! Green bus! Green light, go!",
+        "recastAudioKey": "recast_green_bus"
+      },
+      {
+        "id": "qmx_10",
+        "mode": "matrix-2x2",
+        "prompt": "Find the green digger!",
+        "audioKey": "green_digger_where",
+        "cards": [
+          "green_bus",
+          "green_digger",
+          "yellow_bus",
+          "yellow_digger"
+        ],
+        "answer": "green_digger",
+        "recastText": "Yes! A green digger digging the sand!",
+        "recastAudioKey": "recast_green_digger"
+      },
+      {
+        "id": "qmx_11",
+        "mode": "matrix-2x2",
+        "prompt": "Find the yellow bus!",
+        "audioKey": "yellow_bus_find",
+        "cards": [
+          "green_bus",
+          "green_digger",
+          "yellow_bus",
+          "yellow_digger"
+        ],
+        "answer": "yellow_bus",
+        "recastText": "Yes! It is a big yellow bus!",
+        "recastAudioKey": "recast_yellow_bus"
+      },
+      {
+        "id": "qmx_12",
+        "mode": "matrix-2x2",
+        "prompt": "Find the yellow digger!",
+        "audioKey": "yellow_digger_where",
+        "cards": [
+          "green_bus",
+          "green_digger",
+          "yellow_bus",
+          "yellow_digger"
+        ],
+        "answer": "yellow_digger",
+        "recastText": "Yes! A big yellow digger! Dig, dig, dig!",
+        "recastAudioKey": "recast_yellow_digger"
+      }
+    ]
+  },
+  {
+    "id": "lvl_pattern_1",
+    "modeId": "pattern-train",
+    "title": "Pattern Train",
+    "tr": "Örüntü Treni (ABAB)",
+    "icon": "assets/cards/train.png",
+    "color": "#DCFCE7",
+    "badge": "🚂 Örüntü",
+    "questionsPerRun": 6,
+    "questions": [
+      {
+        "id": "qpt_1",
+        "mode": "pattern-train",
+        "prompt": "What comes next?",
+        "patternA": "apple",
+        "patternB": "banana",
+        "options": [
+          "banana",
+          "apple",
+          "car"
+        ],
+        "answer": "banana"
+      },
+      {
+        "id": "qpt_2",
+        "mode": "pattern-train",
+        "prompt": "What comes next?",
+        "patternA": "cat",
+        "patternB": "dog",
+        "options": [
+          "dog",
+          "cat",
+          "bus"
+        ],
+        "answer": "dog"
+      },
+      {
+        "id": "qpt_3",
+        "mode": "pattern-train",
+        "prompt": "What comes next?",
+        "patternA": "car",
+        "patternB": "digger",
+        "options": [
+          "digger",
+          "car",
+          "apple"
+        ],
+        "answer": "digger"
+      },
+      {
+        "id": "qpt_4",
+        "mode": "pattern-train",
+        "prompt": "What comes next?",
+        "patternA": "red",
+        "patternB": "blue",
+        "options": [
+          "blue",
+          "red",
+          "yellow"
+        ],
+        "answer": "blue"
+      },
+      {
+        "id": "qpt_5",
+        "mode": "pattern-train",
+        "prompt": "What comes next?",
+        "patternA": "lion",
+        "patternB": "duck",
+        "options": [
+          "duck",
+          "lion",
+          "train"
+        ],
+        "answer": "duck"
+      },
+      {
+        "id": "qpt_6",
+        "mode": "pattern-train",
+        "prompt": "What comes next?",
+        "patternA": "star",
+        "patternB": "moon",
+        "options": [
+          "moon",
+          "star",
+          "frog"
+        ],
+        "answer": "moon"
+      },
+      {
+        "id": "qpt_7",
+        "mode": "pattern-train",
+        "prompt": "What comes next?",
+        "patternA": "fire_truck",
+        "patternB": "train",
+        "options": [
+          "train",
+          "fire_truck",
+          "banana"
+        ],
+        "answer": "train"
+      },
+      {
+        "id": "qpt_8",
+        "mode": "pattern-train",
+        "prompt": "What comes next?",
+        "patternA": "strawberry",
+        "patternB": "grapes",
+        "options": [
+          "grapes",
+          "strawberry",
+          "digger"
+        ],
+        "answer": "grapes"
+      },
+      {
+        "id": "qpt_9",
+        "mode": "pattern-train",
+        "prompt": "What comes next?",
+        "patternA": "elephant",
+        "patternB": "frog",
+        "options": [
+          "frog",
+          "elephant",
+          "ball"
+        ],
+        "answer": "frog"
+      },
+      {
+        "id": "qpt_10",
+        "mode": "pattern-train",
+        "prompt": "What comes next?",
+        "patternA": "yellow",
+        "patternB": "green",
+        "options": [
+          "green",
+          "yellow",
+          "cat"
+        ],
+        "answer": "green"
+      }
+    ]
+  },
+  {
+    "id": "lvl_prep_play_1",
+    "modeId": "preposition-play",
+    "title": "Preposition Play",
+    "tr": "Nerede Duruyor? (Sürükle)",
+    "icon": "assets/cards/box.png",
+    "color": "#EDE9FE",
+    "badge": "📦 Yer & Yön",
+    "questionsPerRun": 6,
+    "questions": [
+      {
+        "id": "qpp_1",
+        "mode": "preposition-play",
+        "cardId": "cat",
+        "scene": "box",
+        "targetPosition": "in",
+        "prompt": "Put the cat in the box!",
+        "recastText": "Yes! The cat is in the box!"
+      },
+      {
+        "id": "qpp_2",
+        "mode": "preposition-play",
+        "cardId": "ball",
+        "scene": "box",
+        "targetPosition": "in",
+        "prompt": "Put the ball in the box!",
+        "recastText": "Yes! The ball is in the box!"
+      },
+      {
+        "id": "qpp_3",
+        "mode": "preposition-play",
+        "cardId": "apple",
+        "scene": "table",
+        "targetPosition": "on",
+        "prompt": "Put the apple on the table!",
+        "recastText": "Yes! The apple is on the table!"
+      },
+      {
+        "id": "qpp_4",
+        "mode": "preposition-play",
+        "cardId": "teddy_bear",
+        "scene": "box",
+        "targetPosition": "on",
+        "prompt": "Put the teddy bear on the box!",
+        "recastText": "Yes! The teddy bear is on the box!"
+      },
+      {
+        "id": "qpp_5",
+        "mode": "preposition-play",
+        "cardId": "car",
+        "scene": "table",
+        "targetPosition": "under",
+        "prompt": "Put the car under the table!",
+        "recastText": "Yes! The car is under the table!"
+      },
+      {
+        "id": "qpp_6",
+        "mode": "preposition-play",
+        "cardId": "dog",
+        "scene": "table",
+        "targetPosition": "under",
+        "prompt": "Put the dog under the table!",
+        "recastText": "Yes! The dog is under the table!"
+      },
+      {
+        "id": "qpp_7",
+        "mode": "preposition-play",
+        "cardId": "digger",
+        "scene": "box",
+        "targetPosition": "behind",
+        "prompt": "Put the digger behind the box!",
+        "recastText": "Yes! The digger is behind the box!"
+      },
+      {
+        "id": "qpp_8",
+        "mode": "preposition-play",
+        "cardId": "duck",
+        "scene": "table",
+        "targetPosition": "behind",
+        "prompt": "Put the duck behind the table!",
+        "recastText": "Yes! The duck is behind the table!"
+      }
+    ]
   }
 ];

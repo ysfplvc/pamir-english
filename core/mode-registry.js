@@ -25,11 +25,11 @@
     { id: 'mini-memory', legacyMode: 'memory_pairs', group: 'match', title: 'Mini Memory', tr: 'Mini Hafıza Kartları', icon: '🃏', implemented: true, defaultEnabled: true },
 
     // Group 3: Think & Count (Düşün ve Say)
-    { id: 'count-together', legacyMode: 'count_together', group: 'logic', title: 'Count Together', tr: 'Birlikte Say (1-5)', icon: '🔢', implemented: true, defaultEnabled: true },
-    { id: 'odd-one-out', legacyMode: 'odd_one_out', group: 'logic', title: 'Odd One Out', tr: 'Farklı Olanı Bul', icon: '🔎', implemented: false, defaultEnabled: true },
-    { id: 'matrix-2x2', legacyMode: 'matrix_2x2', group: 'logic', title: 'Color + Object 2x2', tr: '2x2 Matris', icon: '🟦', implemented: false, defaultEnabled: true },
-    { id: 'pattern-train', legacyMode: 'pattern_train', group: 'logic', title: 'Pattern Train', tr: 'Örüntü Treni (ABAB)', icon: '🚂', implemented: false, defaultEnabled: true },
-    { id: 'preposition-play', legacyMode: 'preposition_play', group: 'logic', title: 'Preposition Play', tr: 'Yer & Yön Oyunu', icon: '📦', implemented: false, defaultEnabled: true },
+    { id: 'count-together', legacyMode: 'count_together', group: 'logic', title: 'Count Together', tr: 'Birlikte Say (1-5)', icon: '🔢', implemented: true, defaultEnabled: true, levelIds: ['lvl_count_1'] },
+    { id: 'odd-one-out', legacyMode: 'odd_one_out', group: 'logic', title: 'Odd One Out', tr: 'Farklı Olanı Bul', icon: '🔎', implemented: true, defaultEnabled: true, levelIds: ['lvl_odd_1'] },
+    { id: 'matrix-2x2', legacyMode: 'matrix_2x2', group: 'logic', title: 'Color + Object 2x2', tr: '2x2 Matris', icon: '🟦', implemented: true, defaultEnabled: true, levelIds: ['lvl_matrix_1'] },
+    { id: 'pattern-train', legacyMode: 'pattern_train', group: 'logic', title: 'Pattern Train', tr: 'Örüntü Treni (ABAB)', icon: '🚂', implemented: true, defaultEnabled: true, levelIds: ['lvl_pattern_1'] },
+    { id: 'preposition-play', legacyMode: 'preposition_play', group: 'logic', title: 'Preposition Play', tr: 'Yer & Yön Oyunu', icon: '📦', implemented: true, defaultEnabled: true, levelIds: ['lvl_prep_play_1'] },
 
     // Group 4: Listen, Speak & Move (Dinle, Konuş ve Hareket)
     { id: 'listen-sequence', legacyMode: 'listen_sequence', group: 'active', title: 'Listen Sequence', tr: 'Sırayla Dokun', icon: '🎧', implemented: false, defaultEnabled: true },
@@ -92,9 +92,20 @@
     return true;
   }
 
+  // Canonical category map for logic modes (excludes ambiguous items like tomato)
+  const CARD_CATEGORIES = {
+    animals: ['cat', 'dog', 'cow', 'sheep', 'horse', 'rabbit', 'lion', 'elephant', 'monkey', 'bear', 'frog', 'duck', 'owl', 'dinosaur', 'turtle', 'whale', 'giraffe', 'zebra', 'tiger', 'butterfly', 'bee'],
+    vehicles: ['car', 'bus', 'digger', 'truck', 'train', 'plane', 'fire_truck', 'boat', 'helicopter', 'tractor', 'police_car', 'ambulance', 'rocket', 'submarine', 'bicycle', 'dump_truck', 'bulldozer'],
+    fruits: ['apple', 'banana', 'strawberry', 'orange', 'watermelon', 'grapes', 'pear', 'cherry', 'pineapple', 'blueberry', 'lemon', 'peach', 'avocado'],
+    clothes: ['t_shirt', 'shoes', 'hat', 'jacket', 'pants', 'socks', 'pajamas'],
+    body: ['head', 'eyes', 'nose', 'mouth', 'ears', 'hair', 'teeth', 'hands', 'feet', 'knees', 'tummy'],
+    shapes: ['circle', 'square', 'triangle', 'heart']
+  };
+
   window.ModeRegistry = {
     GROUPS,
     MODES,
+    CARD_CATEGORIES,
     resolveModeMeta,
     registerHandler,
     getHandler,
