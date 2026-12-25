@@ -17,11 +17,18 @@
   function registerMode(name, definition) {
     if (!name || !definition) return;
     modeRegistry.set(name, definition);
+    if (window.ModeRegistry && typeof window.ModeRegistry.registerHandler === 'function') {
+      window.ModeRegistry.registerHandler(name, definition);
+    }
   }
 
   function getMode(name) {
     if (!name) return null;
-    return modeRegistry.get(name) || null;
+    if (modeRegistry.has(name)) return modeRegistry.get(name);
+    if (window.ModeRegistry && typeof window.ModeRegistry.getHandler === 'function') {
+      return window.ModeRegistry.getHandler(name);
+    }
+    return null;
   }
 
   function getCardMeta(cardId) {

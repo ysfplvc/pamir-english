@@ -55,6 +55,10 @@ def update_service_worker():
         "./",
         "./index.html",
         "./levels.js",
+        "./core/mode-registry.js",
+        "./core/settings-store.js",
+        "./core/audio-queue.js",
+        "./core/game-shell.js",
         "./game-engine.js",
         "./modes/shadow-match.js",
         "./modes/line-match.js",
@@ -62,6 +66,8 @@ def update_service_worker():
         "./modes/routine-drag.js",
         "./modes/count-together.js",
         "./modes/memory-pairs.js",
+        "./ui/mode-selector.js",
+        "./ui/parent-panel.js",
         "./manifest.json",
     ]
     for folder in ["assets/icons", "assets/cards", "assets/audio", "assets/sfx"]:

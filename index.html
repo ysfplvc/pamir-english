@@ -130,6 +130,86 @@
     }
 
     /* LEVEL GRID */
+    .mode-group-tabs {
+      display: flex;
+      gap: 10px;
+      padding: 6px 4px 10px;
+      overflow-x: auto;
+      flex-shrink: 0;
+      scrollbar-width: none;
+    }
+    .mode-group-tabs::-webkit-scrollbar {
+      display: none;
+    }
+    .group-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 15px;
+      border-radius: 999px;
+      border: 2px solid var(--border);
+      background: #FFFFFF;
+      color: #334155;
+      font-weight: 800;
+      font-size: 0.92rem;
+      cursor: pointer;
+      white-space: nowrap;
+      box-shadow: 0 4px 10px rgba(15, 23, 42, 0.05);
+      transition: transform 0.14s ease, background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+    .group-pill:active {
+      transform: scale(0.95);
+    }
+    .group-pill.active {
+      background: var(--pill-color, #1E293B);
+      border-color: var(--pill-color, #1E293B);
+      color: #FFFFFF;
+      box-shadow: 0 8px 18px rgba(15, 23, 42, 0.16);
+    }
+    .group-pill-icon {
+      font-size: 1.05rem;
+    }
+    .group-pill-count {
+      font-size: 0.76rem;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.08);
+    }
+    .group-pill.active .group-pill-count {
+      background: rgba(255, 255, 255, 0.24);
+      color: #FFFFFF;
+    }
+    .parent-mode-group {
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #F1F5F9;
+    }
+    .parent-mode-group-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+    .btn-sm {
+      padding: 5px 10px;
+      font-size: 0.78rem;
+      border-radius: 8px;
+    }
+    .soon-tag {
+      display: inline-block;
+      margin-left: 6px;
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: #FEF3C7;
+      color: #92400E;
+      vertical-align: middle;
+    }
+    .filter-item.mode-soon {
+      opacity: 0.72;
+    }
     .level-grid-wrap {
       flex: 1;
       overflow-y: auto;
@@ -1309,7 +1389,7 @@
         <div class="brand">
           <img src="./assets/icons/icon-192.png" alt="Pamir English" />
           <span>Pamir English</span>
-          <span class="version-tag">v15</span>
+          <span class="version-tag">v16</span>
         </div>
         <div id="timer-badge" class="timer-pill">⏱ <span id="timer-text">15:00</span></div>
         <button id="lock-btn" class="lock-btn" title="Ebeveyn Paneli (2.5 sn basılı tutun)">
@@ -1317,6 +1397,7 @@
           <span>🔒</span>
         </button>
       </header>
+      <div id="mode-group-tabs" class="mode-group-tabs"></div>
       <div class="level-grid-wrap">
         <div id="level-grid" class="level-grid"></div>
       </div>
@@ -1356,17 +1437,24 @@
   <div id="parent-modal" class="modal-backdrop">
     <div class="modal">
       <div class="modal-header">
-        <h2>Ebeveyn Kontrolü & Stüdyo (v15)</h2>
+        <h2>Ebeveyn Kontrolü & Stüdyo (v16)</h2>
         <button id="close-modal-btn" class="btn">Kapat ✕</button>
       </div>
       <div class="tabs">
         <button class="tab-btn active" data-tab="tab-settings">Ayarlar & Süre</button>
+        <button class="tab-btn" data-tab="tab-modes">Oyun Modları (16)</button>
         <button class="tab-btn" data-tab="tab-levels">Aktif Bölümler</button>
         <button class="tab-btn" data-tab="tab-progress">Gelişim Günlüğü</button>
         <button class="tab-btn" data-tab="tab-voice">Ses Kaydı</button>
         <button class="tab-btn" data-tab="tab-editor">Bölüm Editörü</button>
       </div>
       <div class="modal-body">
+        <!-- TAB: 16 GAME MODES -->
+        <div id="tab-modes" class="tab-pane">
+          <p style="margin-top:0;color:var(--muted);font-size:0.9rem;">Oyun modlarını grup bazında veya tek tek açıp kapatabilirsiniz. Kapalı veya henüz yakında olan modlar çocuğun ana ekranında gizlenir.</p>
+          <div id="modes-toggle-container"></div>
+        </div>
+
         <!-- TAB 1: SETTINGS -->
         <div id="tab-settings" class="tab-pane active">
           <div class="setting-row">
@@ -1508,6 +1596,10 @@
   </div>
 
   <script src="./levels.js"></script>
+  <script src="./core/mode-registry.js"></script>
+  <script src="./core/settings-store.js"></script>
+  <script src="./core/audio-queue.js"></script>
+  <script src="./core/game-shell.js"></script>
   <script src="./game-engine.js"></script>
   <script src="./modes/shadow-match.js"></script>
   <script src="./modes/line-match.js"></script>
@@ -1515,6 +1607,8 @@
   <script src="./modes/routine-drag.js"></script>
   <script src="./modes/count-together.js"></script>
   <script src="./modes/memory-pairs.js"></script>
+  <script src="./ui/mode-selector.js"></script>
+  <script src="./ui/parent-panel.js"></script>
   <script>
     // --- SERVICE WORKER REGISTRATION ---
     if ('serviceWorker' in navigator) {
@@ -1569,19 +1663,19 @@
       });
     }
 
-    // --- STATE ---
-    let customLevels = JSON.parse(localStorage.getItem('pamir_custom_levels') || '[]');
-    let stars = JSON.parse(localStorage.getItem('pamir_stars') || '{}');
-    let hiddenLevels = JSON.parse(localStorage.getItem('pamir_hidden_levels') || '[]');
-    let progressLog = JSON.parse(localStorage.getItem('pamir_progress') || '{}');
-    let recentQuestions = JSON.parse(localStorage.getItem('pamir_recent_q') || '{}');
-    let settings = Object.assign({
-      recast: true,
-      praise: true,
-      autoRepeat: true,
-      rate: 0.85,
-      timeLimitMin: 15
-    }, JSON.parse(localStorage.getItem('pamir_settings') || '{}'));
+    // --- STATE (Backed by versioned SettingsStore) ---
+    const appState = window.SettingsStore.getState();
+    let customLevels = appState.customLevels;
+    let stars = appState.stars;
+    let hiddenLevels = appState.hiddenLevels;
+    let progressLog = appState.progressLog;
+    let recentQuestions = appState.recentQuestions;
+    let settings = appState.settings;
+
+    window.AudioQueueManager.configure({
+      getRecording,
+      getRate: () => settings.rate
+    });
 
     let currentLevel = null;
     let qIndex = 0;
@@ -1589,8 +1683,6 @@
     let repeatTimer = null;
     let sessionEndTimestamp = null;
     let countdownInterval = null;
-    let currentAudioObj = null;
-    let playSeqId = 0;
     let lastFeedback = null;
     let activeModeInstance = null;
 
@@ -1599,161 +1691,34 @@
     }
 
     function visibleLevels() {
-      return allLevels().filter(l => !hiddenLevels.includes(l.id));
+      return allLevels().filter((l) => {
+        if (hiddenLevels.includes(l.id)) return false;
+        if (window.ModeRegistry && !window.ModeRegistry.isLevelAllowedByMode(l)) return false;
+        return true;
+      });
     }
 
-    // --- WEB AUDIO CRYSTAL TRINK CHIME ---
-    let audioCtx = null;
+    // Audio helpers delegated to AudioQueueManager
     function playTrink() {
-      try {
-        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-        if (audioCtx.state === 'suspended') audioCtx.resume();
-        const now = audioCtx.currentTime;
-        [1046.5, 1318.5, 1568.0].forEach((freq, idx) => {
-          const osc = audioCtx.createOscillator();
-          const gain = audioCtx.createGain();
-          osc.type = 'sine';
-          osc.frequency.setValueAtTime(freq, now + idx * 0.07);
-          gain.gain.setValueAtTime(0.001, now + idx * 0.07);
-          gain.gain.exponentialRampToValueAtTime(0.22, now + idx * 0.07 + 0.02);
-          gain.gain.exponentialRampToValueAtTime(0.0001, now + idx * 0.07 + 0.55);
-          osc.connect(gain);
-          gain.connect(audioCtx.destination);
-          osc.start(now + idx * 0.07);
-          osc.stop(now + idx * 0.07 + 0.6);
-        });
-      } catch (e) {}
+      return window.AudioQueueManager.playTrink();
     }
-
-    // --- OPTIONAL SFX PLAYER (for sound_match mode) ---
     function playOptionalSfx(sfxKey) {
-      if (!sfxKey) return Promise.resolve();
-      const seq = ++playSeqId;
-      if (currentAudioObj) {
-        currentAudioObj.pause();
-        currentAudioObj = null;
-      }
-      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-      return new Promise((resolve) => {
-        const audio = new Audio(`./assets/sfx/${sfxKey}.mp3`);
-        currentAudioObj = audio;
-        let settled = false;
-        const done = () => {
-          if (settled) return;
-          settled = true;
-          clearTimeout(guard);
-          resolve();
-        };
-        const guard = setTimeout(done, 4500);
-        audio.onended = done;
-        audio.onerror = done;
-        audio.oncanplaythrough = () => {
-          if (seq !== playSeqId) { done(); return; }
-          audio.play().catch(done);
-        };
-      });
+      return window.AudioQueueManager.playOptionalSfx(sfxKey);
+    }
+    function speakPhrase(text, audioKey) {
+      return window.AudioQueueManager.speakPhrase(text, audioKey);
     }
 
-    function playLocalMp3(key, waitForEnd = true) {
-      return new Promise((resolve) => {
-        const audio = new Audio(`./assets/audio/${key}.mp3`);
-        currentAudioObj = audio;
-        let settled = false;
-        const finish = (ok) => {
-          if (settled) return;
-          settled = true;
-          clearTimeout(guard);
-          resolve(ok);
-        };
-        const guard = setTimeout(() => finish(true), 8000);
-        if (waitForEnd) {
-          audio.onended = () => finish(true);
-        }
-        audio.oncanplaythrough = () => {
-          audio.play().then(() => {
-            if (!waitForEnd) finish(true);
-          }).catch(() => finish(false));
-        };
-        audio.onerror = () => finish(false);
-      });
-    }
-
-    // --- SPEECH & AUDIO PLAYER (Priority: Parent DB -> local MP3 -> Web Speech API) ---
-    async function speakPhrase(text, audioKey) {
-      const seq = ++playSeqId;
-      if (currentAudioObj) {
-        currentAudioObj.pause();
-        currentAudioObj = null;
-      }
-      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-
-      // 1. Check parent recording in IndexedDB
-      if (audioKey) {
-        const blob = await getRecording(audioKey);
-        if (seq !== playSeqId) return;
-        if (blob) {
-          await new Promise((resolve) => {
-            const url = URL.createObjectURL(blob);
-            const audio = new Audio(url);
-            currentAudioObj = audio;
-            const guard = setTimeout(resolve, 8000);
-            audio.onended = () => { clearTimeout(guard); resolve(); };
-            audio.onerror = () => { clearTimeout(guard); resolve(); };
-            audio.play().catch(() => { clearTimeout(guard); resolve(); });
-          });
-          return;
-        }
-      }
-
-      // 2. Try local studio MP3 in assets/audio/<audioKey>.mp3
-      if (audioKey && !audioKey.startsWith('cq_')) {
-        const playedMp3 = await playLocalMp3(audioKey, true);
-        if (seq !== playSeqId || playedMp3) return;
-      }
-
-      // 3. Fallback to browser Web Speech API
-      if ('speechSynthesis' in window && text) {
-        await new Promise((resolve) => {
-          const utter = new SpeechSynthesisUtterance(text);
-          utter.lang = 'en-US';
-          utter.rate = parseFloat(settings.rate) || 0.85;
-          utter.pitch = 1.08;
-          const voices = window.speechSynthesis.getVoices();
-          const preferred = voices.find(v => v.lang.startsWith('en') && (v.name.includes('Jenny') || v.name.includes('Aria') || v.name.includes('Samantha') || v.name.includes('Google US English')));
-          if (preferred) utter.voice = preferred;
-          const guard = setTimeout(resolve, 6000);
-          utter.onend = () => { clearTimeout(guard); resolve(); };
-          utter.onerror = () => { clearTimeout(guard); resolve(); };
-          window.speechSynthesis.speak(utter);
+    // --- RENDER HOME GRID (Grouped Mode Selector) ---
+    function renderHome() {
+      if (window.ModeSelectorUI) {
+        window.ModeSelectorUI.renderHomeView({
+          allLevels: allLevels(),
+          hiddenLevels,
+          stars,
+          onStartLevel: startLevel
         });
       }
-    }
-
-    // --- RENDER HOME GRID ---
-    function renderHome() {
-      const grid = document.getElementById('level-grid');
-      grid.innerHTML = '';
-      const list = visibleLevels();
-      if (!list.length) {
-        grid.innerHTML = '<p style="color:var(--muted);padding:20px;">Tüm bölümler gizli. Ebeveyn Panelinden (🔒) aktif bölümleri açabilirsiniz.</p>';
-        return;
-      }
-      list.forEach((lvl, idx) => {
-        const card = document.createElement('div');
-        card.className = 'level-card';
-        const starCount = stars[lvl.id] || 0;
-        card.innerHTML = `
-          ${lvl.badge ? `<span class="level-badge">${lvl.badge}</span>` : ''}
-          <div class="level-icon-box" style="background:${lvl.color || '#E0F2FE'}">
-            <img src="${lvl.icon}" alt="${lvl.title}" />
-          </div>
-          <div class="level-num">Bölüm ${idx + 1}</div>
-          <div class="level-title">${lvl.title}</div>
-          <div class="level-stars">${starCount > 0 ? '⭐'.repeat(Math.min(starCount, 3)) : ''}</div>
-        `;
-        card.onclick = () => startLevel(lvl);
-        grid.appendChild(card);
-      });
     }
 
     function showScreen(id) {
@@ -1872,50 +1837,17 @@
     }
 
     function createModeContext(q) {
-      return {
+      return window.GameShell.createModeContext({
+        q,
         getCardImageSrc,
-        speakPhrase,
-        playOptionalSfx,
-        playTrink,
         getSettings: () => settings,
         isSolved: () => questionSolved,
-        setFeedback: (text, key) => {
-          lastFeedback = text ? { text, audioKey: key || null } : null;
-        },
-        playPrompt: (text, key) => {
-          clearTimeout(repeatTimer);
-          const playBtn = document.getElementById('play-btn');
-          playBtn.classList.add('pulse');
-          setTimeout(() => playBtn.classList.remove('pulse'), 1400);
-          speakPhrase(text, key);
-        },
-        markSolved: (feedbackText, feedbackKey) => {
-          if (questionSolved) return;
-          questionSolved = true;
-          clearTimeout(repeatTimer);
-          playTrink();
-          recordSolvedQuestion(q);
-
-          const fbText = feedbackText || (settings.praise ? window.GameEngine.pickRandomPraise().text : null);
-          const fbKey = feedbackKey || null;
-          lastFeedback = fbText ? { text: fbText, audioKey: fbKey } : null;
-
-          if (fbText) {
-            setTimeout(async () => {
-              await speakPhrase(fbText, fbKey);
-              if (questionSolved && currentLevel && currentLevel.questions[qIndex] === q) {
-                document.getElementById('next-btn').classList.add('visible');
-              }
-            }, 300);
-          } else {
-            setTimeout(() => {
-              if (questionSolved && currentLevel && currentLevel.questions[qIndex] === q) {
-                document.getElementById('next-btn').classList.add('visible');
-              }
-            }, 320);
-          }
-        }
-      };
+        setSolved: (v) => { questionSolved = !!v; },
+        setFeedback: (fb) => { lastFeedback = fb; },
+        onRecordSolved: recordSolvedQuestion,
+        clearRepeatTimer: () => clearTimeout(repeatTimer),
+        isStillOnQuestion: () => !!(currentLevel && currentLevel.questions[qIndex] === q)
+      });
     }
 
     function renderQuestion() {
@@ -2071,6 +2003,7 @@
     };
     document.getElementById('home-btn').onclick = () => {
       clearTimeout(repeatTimer);
+      window.AudioQueueManager.cancelAll();
       cleanupActiveMode();
       currentLevel = null;
       renderHome();
@@ -2083,14 +2016,12 @@
       } else {
         // Record stars & progress log
         stars[currentLevel.id] = Math.min(3, (stars[currentLevel.id] || 0) + 1);
-        localStorage.setItem('pamir_stars', JSON.stringify(stars));
-
         const prev = progressLog[currentLevel.id] || { count: 0, lastDate: '' };
         progressLog[currentLevel.id] = {
           count: prev.count + 1,
           lastDate: new Date().toLocaleDateString('tr-TR')
         };
-        localStorage.setItem('pamir_progress', JSON.stringify(progressLog));
+        window.SettingsStore.persist();
 
         currentLevel = null;
         renderHome();
@@ -2180,6 +2111,9 @@
       document.getElementById('autorepeat-toggle').checked = settings.autoRepeat;
       document.getElementById('rate-select').value = String(settings.rate);
       document.getElementById('time-limit-select').value = String(settings.timeLimitMin);
+      if (window.ParentPanelUI) {
+        window.ParentPanelUI.renderParentModesTab(renderHome);
+      }
       renderLevelsFilter();
       renderProgressLog();
       populateVoiceStudio();
@@ -2192,7 +2126,7 @@
       settings.praise = document.getElementById('praise-toggle').checked;
       settings.autoRepeat = document.getElementById('autorepeat-toggle').checked;
       settings.rate = parseFloat(document.getElementById('rate-select').value);
-      localStorage.setItem('pamir_settings', JSON.stringify(settings));
+      window.SettingsStore.persist();
       renderHome();
       document.getElementById('parent-modal').classList.remove('open');
     };
@@ -2216,10 +2150,11 @@
 
     document.getElementById('test-sleep-btn').onclick = () => triggerSleepScreen();
     document.getElementById('reset-stars-btn').onclick = () => {
-      stars = {};
-      progressLog = {};
-      localStorage.setItem('pamir_stars', '{}');
-      localStorage.setItem('pamir_progress', '{}');
+      window.SettingsStore.resetProgress();
+      const st = window.SettingsStore.getState();
+      stars = st.stars;
+      progressLog = st.progressLog;
+      recentQuestions = st.recentQuestions;
       renderHome();
       renderProgressLog();
     };

@@ -1,8 +1,12 @@
-const CACHE_NAME = 'pamir-english-v15';
+const CACHE_NAME = 'pamir-english-v16';
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
   "./levels.js",
+  "./core/mode-registry.js",
+  "./core/settings-store.js",
+  "./core/audio-queue.js",
+  "./core/game-shell.js",
   "./game-engine.js",
   "./modes/shadow-match.js",
   "./modes/line-match.js",
@@ -10,6 +14,8 @@ const PRECACHE_ASSETS = [
   "./modes/routine-drag.js",
   "./modes/count-together.js",
   "./modes/memory-pairs.js",
+  "./ui/mode-selector.js",
+  "./ui/parent-panel.js",
   "./manifest.json",
   "./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png",
