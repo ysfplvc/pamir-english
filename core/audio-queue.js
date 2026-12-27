@@ -83,7 +83,10 @@
         clearTimeout(guard);
         resolve(ok);
       };
-      const guard = setTimeout(() => done(true), 4500);
+      const guard = setTimeout(() => {
+        try { audio.pause(); } catch (_) {}
+        done(true);
+      }, 4200);
       audio.onended = () => done(true);
       audio.onerror = () => done(false);
       audio.oncanplaythrough = () => {

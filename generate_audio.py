@@ -109,7 +109,7 @@ def update_service_worker():
                 if fn.endswith((".png", ".svg", ".jpg", ".webp", ".mp3", ".wav")):
                     assets.append(f"./{folder}/{fn}")
 
-    cache_ver = "pamir-english-v20"
+    cache_ver = "pamir-english-v21"
     sw_code = f"""const CACHE_NAME = '{cache_ver}';
 const PRECACHE_ASSETS = {json.dumps(assets, indent=2)};
 

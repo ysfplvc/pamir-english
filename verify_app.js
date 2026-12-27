@@ -227,25 +227,41 @@ for (const cid of cardIds) {
 }
 if (missingCards === 0) ok(`All ${cardIds.size} referenced card PNGs exist on disk (${totalQuestions} questions).`);
 
+function isValidMp3File(filePath) {
+  const buf = fs.readFileSync(filePath);
+  if (buf.length < 512) return false;
+  const isId3 = buf[0] === 0x49 && buf[1] === 0x44 && buf[2] === 0x33;
+  const isFrame = buf[0] === 0xFF && (buf[1] & 0xE0) === 0xE0;
+  return isId3 || isFrame;
+}
+
 let missingSfx = 0;
+let corruptSfx = 0;
 for (const sk of sfxKeys) {
   const p = path.join(ROOT, 'assets', 'sfx', `${sk}.mp3`);
   if (!fs.existsSync(p)) {
     fail(`Missing SFX MP3: assets/sfx/${sk}.mp3`);
     missingSfx++;
+  } else if (!isValidMp3File(p)) {
+    fail(`Corrupt/zero SFX MP3: assets/sfx/${sk}.mp3`);
+    corruptSfx++;
   }
 }
-if (missingSfx === 0) ok(`All ${sfxKeys.size} referenced SFX MP3s exist on disk.`);
+if (missingSfx === 0 && corruptSfx === 0) ok(`All ${sfxKeys.size} referenced SFX MP3s exist and have valid headers.`);
 
 let missingAudio = 0;
+let corruptAudio = 0;
 for (const ak of audioKeys) {
   const p = path.join(ROOT, 'assets', 'audio', `${ak}.mp3`);
   if (!fs.existsSync(p)) {
     fail(`Missing Audio MP3: assets/audio/${ak}.mp3`);
     missingAudio++;
+  } else if (!isValidMp3File(p)) {
+    fail(`Corrupt/zero Audio MP3: assets/audio/${ak}.mp3`);
+    corruptAudio++;
   }
 }
-if (missingAudio === 0) ok(`All ${audioKeys.size} referenced Audio MP3s exist on disk.`);
+if (missingAudio === 0 && corruptAudio === 0) ok(`All ${audioKeys.size} referenced Audio MP3s exist and have valid headers.`);
 
 // 4. Service Worker & Version Sync Check
 console.log('\n4. Auditing sw.js precache and version sync...');
