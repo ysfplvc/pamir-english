@@ -5987,11 +5987,12 @@ window.DEFAULT_LEVELS = [
             "left": {
               "type": "card",
               "cardId": "big_1",
-              "audioKey": "opp_big_1"
+              "audioKey": "big"
             },
             "right": {
               "type": "card",
-              "cardId": "small_1"
+              "cardId": "small_1",
+              "audioKey": "small"
             },
             "recastText": "Yes! The bear is big, and the mouse is small!",
             "recastAudioKey": "recast_opp_big_1"
@@ -6001,11 +6002,12 @@ window.DEFAULT_LEVELS = [
             "left": {
               "type": "card",
               "cardId": "fast_1",
-              "audioKey": "opp_fast_1"
+              "audioKey": "fast"
             },
             "right": {
               "type": "card",
-              "cardId": "slow_1"
+              "cardId": "slow_1",
+              "audioKey": "slow"
             },
             "recastText": "Vroom! The sport car goes super fast! The snail is slow!",
             "recastAudioKey": "recast_opp_fast_1"
@@ -6015,11 +6017,12 @@ window.DEFAULT_LEVELS = [
             "left": {
               "type": "card",
               "cardId": "dirty_1",
-              "audioKey": "opp_dirty_1"
+              "audioKey": "dirty"
             },
             "right": {
               "type": "card",
-              "cardId": "clean_1"
+              "cardId": "clean_1",
+              "audioKey": "clean"
             },
             "recastText": "Oh no! The puppy played in the mud and got dirty! Let us wash him!",
             "recastAudioKey": "recast_opp_dirty_1"
@@ -6036,12 +6039,12 @@ window.DEFAULT_LEVELS = [
             "left": {
               "type": "card",
               "cardId": "big_2",
-              "audioKey": "co2_big_small"
+              "audioKey": "big"
             },
             "right": {
               "type": "card",
               "cardId": "small_2",
-              "audioKey": "opp_small_2"
+              "audioKey": "small"
             },
             "recastText": "Yes! A tiny small chick! The elephant is big!",
             "recastAudioKey": "recast_opp_small_2"
@@ -6050,12 +6053,13 @@ window.DEFAULT_LEVELS = [
             "id": "op5",
             "left": {
               "type": "card",
-              "cardId": "fast_2"
+              "cardId": "fast_2",
+              "audioKey": "fast"
             },
             "right": {
               "type": "card",
               "cardId": "slow_2",
-              "audioKey": "opp_slow_2"
+              "audioKey": "slow"
             },
             "recastText": "Yes! The turtle walks slow, and the rabbit runs fast!",
             "recastAudioKey": "recast_opp_slow_2"
@@ -6064,12 +6068,13 @@ window.DEFAULT_LEVELS = [
             "id": "op6",
             "left": {
               "type": "card",
-              "cardId": "dirty_2"
+              "cardId": "dirty_2",
+              "audioKey": "dirty"
             },
             "right": {
               "type": "card",
               "cardId": "clean_2",
-              "audioKey": "opp_clean_2"
+              "audioKey": "clean"
             },
             "recastText": "Sparkle, sparkle! The blue car is clean!",
             "recastAudioKey": "recast_opp_clean_2"
@@ -6086,11 +6091,12 @@ window.DEFAULT_LEVELS = [
             "left": {
               "type": "card",
               "cardId": "full_1",
-              "audioKey": "opp_full_1"
+              "audioKey": "full"
             },
             "right": {
               "type": "card",
-              "cardId": "empty_1"
+              "cardId": "empty_1",
+              "audioKey": "empty"
             },
             "recastText": "Yes! This glass is full of yummy berries! That one is empty!",
             "recastAudioKey": "recast_opp_full_1"
@@ -6099,12 +6105,13 @@ window.DEFAULT_LEVELS = [
             "id": "op8",
             "left": {
               "type": "card",
-              "cardId": "hot_1"
+              "cardId": "hot_1",
+              "audioKey": "hot"
             },
             "right": {
               "type": "card",
               "cardId": "cold_1",
-              "audioKey": "opp_cold_1"
+              "audioKey": "cold"
             },
             "recastText": "Brrr! Ice is cold! Hot cocoa is hot!",
             "recastAudioKey": "recast_opp_cold_1"
@@ -6113,12 +6120,13 @@ window.DEFAULT_LEVELS = [
             "id": "op9",
             "left": {
               "type": "card",
-              "cardId": "open_1"
+              "cardId": "open_1",
+              "audioKey": "open"
             },
             "right": {
               "type": "card",
               "cardId": "close_1",
-              "audioKey": "opp_close_1"
+              "audioKey": "close"
             },
             "recastText": "Yes! The treasure box is closed! Can you open it?",
             "recastAudioKey": "recast_opp_close_1"
@@ -6134,12 +6142,13 @@ window.DEFAULT_LEVELS = [
             "id": "op10",
             "left": {
               "type": "card",
-              "cardId": "full_2"
+              "cardId": "full_2",
+              "audioKey": "full"
             },
             "right": {
               "type": "card",
               "cardId": "empty_2",
-              "audioKey": "opp_empty_2"
+              "audioKey": "empty"
             },
             "recastText": "Yes! The wagon is empty! All the toys are out!",
             "recastAudioKey": "recast_opp_empty_2"
@@ -6149,11 +6158,12 @@ window.DEFAULT_LEVELS = [
             "left": {
               "type": "card",
               "cardId": "hot_2",
-              "audioKey": "opp_hot_2"
+              "audioKey": "hot"
             },
             "right": {
               "type": "card",
-              "cardId": "cold_2"
+              "cardId": "cold_2",
+              "audioKey": "cold"
             },
             "recastText": "Careful, the soup is hot! Blow on it!",
             "recastAudioKey": "recast_opp_hot_2"
@@ -6163,11 +6173,12 @@ window.DEFAULT_LEVELS = [
             "left": {
               "type": "card",
               "cardId": "open_2",
-              "audioKey": "opp_open_2"
+              "audioKey": "open"
             },
             "right": {
               "type": "card",
-              "cardId": "close_2"
+              "cardId": "close_2",
+              "audioKey": "close"
             },
             "recastText": "Yes! The storybook is open! Let us read!",
             "recastAudioKey": "recast_opp_open_2"
@@ -6183,12 +6194,13 @@ window.DEFAULT_LEVELS = [
             "id": "op13",
             "left": {
               "type": "card",
-              "cardId": "wet_1"
+              "cardId": "wet_1",
+              "audioKey": "wet"
             },
             "right": {
               "type": "card",
               "cardId": "dry_1",
-              "audioKey": "opp_dry_1"
+              "audioKey": "dry"
             },
             "recastText": "Yes! Under the warm sun, the umbrella is dry!",
             "recastAudioKey": "recast_opp_dry_1"
@@ -6198,11 +6210,12 @@ window.DEFAULT_LEVELS = [
             "left": {
               "type": "card",
               "cardId": "wet_2",
-              "audioKey": "opp_wet_2"
+              "audioKey": "wet"
             },
             "right": {
               "type": "card",
-              "cardId": "dry_2"
+              "cardId": "dry_2",
+              "audioKey": "dry"
             },
             "recastText": "Splash! Wet in the rain! And sunny is dry!",
             "recastAudioKey": "recast_opp_wet_2"
@@ -6212,11 +6225,12 @@ window.DEFAULT_LEVELS = [
             "left": {
               "type": "card",
               "cardId": "big_1",
-              "audioKey": "opp_big_1"
+              "audioKey": "big"
             },
             "right": {
               "type": "card",
-              "cardId": "small_1"
+              "cardId": "small_1",
+              "audioKey": "small"
             },
             "recastText": "Yes! The bear is big, and the mouse is small!",
             "recastAudioKey": "recast_opp_big_1"

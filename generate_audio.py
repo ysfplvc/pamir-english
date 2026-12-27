@@ -54,6 +54,20 @@ def collect_clips(levels):
         "recast_prep_play_digger_behind_box": ("Yes! The digger is behind the box!", VOICE_FEMALE_UK),
         "prep_play_duck_behind_table": ("Put the duck behind the table!", VOICE_MALE_UK),
         "recast_prep_play_duck_behind_table": ("Yes! The duck is behind the table!", VOICE_MALE_UK),
+        "big": ("Big", VOICE_FEMALE_UK),
+        "small": ("Small", VOICE_MALE_UK),
+        "fast": ("Fast", VOICE_BUDDY),
+        "slow": ("Slow", VOICE_FEMALE_UK),
+        "dirty": ("Dirty", VOICE_MALE_UK),
+        "clean": ("Clean", VOICE_BUDDY),
+        "full": ("Full", VOICE_FEMALE_UK),
+        "empty": ("Empty", VOICE_MALE_UK),
+        "hot": ("Hot", VOICE_BUDDY),
+        "cold": ("Cold", VOICE_FEMALE_UK),
+        "open": ("Open", VOICE_MALE_UK),
+        "close": ("Close", VOICE_BUDDY),
+        "wet": ("Wet", VOICE_FEMALE_UK),
+        "dry": ("Dry", VOICE_MALE_UK),
     }
     for lvl_idx, lvl in enumerate(levels):
         is_buddy = lvl.get("id") in BUDDY_LEVELS
@@ -109,7 +123,7 @@ def update_service_worker():
                 if fn.endswith((".png", ".svg", ".jpg", ".webp", ".mp3", ".wav")):
                     assets.append(f"./{folder}/{fn}")
 
-    cache_ver = "pamir-english-v21"
+    cache_ver = "pamir-english-v22"
     sw_code = f"""const CACHE_NAME = '{cache_ver}';
 const PRECACHE_ASSETS = {json.dumps(assets, indent=2)};
 
